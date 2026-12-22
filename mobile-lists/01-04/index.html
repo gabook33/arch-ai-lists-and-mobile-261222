@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#15191c">
+<title>01-04_목록_건축AI전환_데이터 수집_261222_휴대폰용</title>
+<style>@charset "UTF-8";
+
+
+
+
+
+
+
+:root{
+ --paper:#EAEEEC;--card:#ffffff;--ink:#14171a;--muted:#59635f;--line:#d4dad7;--soft:#f2f5f4;
+ --graphite:#15191c;--graphite-2:#1f262a;--panel-line:#38454a;
+ --accent:#1E6FA8;--accent-soft:#7FC4E8;--accent-bg:#e7f0f7;
+ --ov:#1E6FA8;--ov-bg:#e7f0f7;--kr:#C05621;--kr-bg:#f8ece4;--gm:#2E7D51;--gm-bg:#e6f2ec;
+ --ok:#1E7A55;--warn:#B26A12;--bad:#C0392B;
+ --display:'Archivo','Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+ --mono:'Roboto Mono','Pretendard',ui-monospace,Menlo,Consolas,monospace;
+ --body:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕','Noto Sans KR',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.68;font-size:16px;
+ -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+.wrap.wide{max-width:1180px}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+
+/* ── 상단 막대 ── */
+.topbar{background:var(--graphite);border-bottom:1px solid #262f33;position:relative;z-index:5}
+.tb-in{max-width:1180px;margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap;min-height:50px}
+.topbar a{color:#cfd7db;text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent}
+.topbar a:hover{color:#fff}
+.topbar a.on{color:#fff;border-bottom-color:var(--accent-soft)}
+.topbar .brand{color:#fff;font-family:var(--display);font-weight:900;font-size:15px;letter-spacing:-.01em;margin-right:auto}
+.topbar .brand small{font-family:var(--mono);font-weight:500;font-size:11px;color:#8fa0a6;letter-spacing:.04em;margin-left:8px}
+
+/* ── 히어로(다크) ── */
+.hero{background:var(--graphite);color:#eef1f4;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+ background:radial-gradient(110% 90% at 88% 0%,color-mix(in srgb,var(--accent) 42%,transparent),transparent 58%)}
+.hero-inner{max-width:900px;margin:0 auto;padding:46px 22px 40px;position:relative;z-index:1}
+.hero.wide .hero-inner{max-width:1180px}
+.hero-eyebrow{font-family:var(--mono);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:11.5px;
+ color:var(--accent-soft);margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.hero-eyebrow .sep{width:18px;height:1px;background:var(--panel-line)}
+.hero h1{font-family:var(--display);font-weight:900;font-size:clamp(26px,4.4vw,38px);line-height:1.18;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.hero h1.long{font-size:clamp(22px,3.3vw,30px);line-height:1.3}
+.hero .sub{color:#b7c3c7;font-size:15px;margin:0;max-width:72ch}
+.hero .org{display:inline-block;vertical-align:middle;font-family:var(--body);font-size:.52em;font-weight:700;letter-spacing:0;
+ color:#fff;background:color-mix(in srgb,var(--accent) 55%,#1f262a);border:1px solid color-mix(in srgb,var(--accent-soft) 60%,transparent);
+ padding:4px 12px;border-radius:999px;margin-left:10px;white-space:nowrap;position:relative;top:-.12em}
+.hero .org b{font-weight:500;color:var(--accent-soft);margin-right:6px;font-family:var(--mono);font-size:.86em}
+.fact-row{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.fact{font-family:var(--mono);font-size:11.5px;color:#dfe5ea;background:rgba(255,255,255,.05);
+ border:1px solid var(--panel-line);padding:6px 12px;border-radius:20px;line-height:1.45}
+.fact b{color:var(--accent-soft);font-weight:500;margin-right:6px}
+.statusline{margin:14px 0 0;font-size:12.5px;color:#9fb0b6;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+
+/* ── 섹션 머리 ── */
+section.sec{padding:40px 0 8px}
+.eyebrow{font-family:var(--mono);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:11.5px;
+ color:var(--accent);display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent)}
+h2{font-family:var(--display);font-weight:900;font-size:clamp(22px,3vw,27px);letter-spacing:-.015em;line-height:1.2;margin:0 0 6px}
+h2 .sub-en{display:block;font-family:var(--mono);font-size:12px;font-weight:500;color:var(--muted);letter-spacing:.04em;margin-top:6px}
+h3{font-family:var(--display);font-weight:800;font-size:17px;margin:0;letter-spacing:-.005em}
+.lead{color:#39423f;font-size:15px;margin:10px 0 0;max-width:80ch}
+
+/* ── 대시보드 ── */
+.dash-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 0}
+.dtile{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;
+ padding:20px 22px 18px;position:relative;overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
+.dtile::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--c)}
+.dtile:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,23,26,.09);border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
+.dtile .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:700}
+.dtile .t{font-family:var(--display);font-weight:900;font-size:20px;margin:6px 0 0;letter-spacing:-.01em}
+.dtile .n{font-family:var(--display);font-weight:900;font-size:52px;line-height:1;letter-spacing:-.04em;color:var(--c);margin:14px 0 6px;font-variant-numeric:tabular-nums}
+.dtile .n small{font-family:var(--body);font-size:15px;font-weight:700;color:var(--muted);letter-spacing:0;margin-left:4px}
+.dtile ul{list-style:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-size:13.5px;color:#39423f}
+.dtile li{padding:2px 0;display:flex;justify-content:space-between;gap:10px}
+.dtile li b{font-family:var(--mono);font-weight:700;color:var(--ink);font-size:13px}
+.dtile .go{font-family:var(--mono);font-size:12px;color:var(--c);font-weight:700;margin-top:12px;display:block}
+
+.matrix{margin:18px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.matrix table{width:100%;border-collapse:collapse;font-size:14.5px}
+.matrix th,.matrix td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.matrix thead th{background:var(--soft);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.matrix thead th.ov{color:var(--ov)}.matrix thead th.kr{color:var(--kr)}.matrix thead th.gm{color:var(--gm)}
+.matrix tbody th{font-family:var(--display);font-weight:800;font-size:15px;white-space:nowrap;width:200px}
+.matrix tr:last-child td,.matrix tr:last-child th{border-bottom:0}
+.matrix tfoot td,.matrix tfoot th{background:var(--soft);font-family:var(--mono);font-weight:700;font-size:13px;border-top:1px solid var(--line);border-bottom:0}
+.cell{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);border-radius:8px;padding:3px 4px;margin:-3px -4px}
+a.cell:hover{background:var(--soft)}
+.cell .v{font-family:var(--mono);font-weight:700;font-size:14px;width:28px;text-align:right;font-variant-numeric:tabular-nums}
+.cell .bar{flex:1;height:10px;background:#edf1ef;border-radius:5px;overflow:hidden;min-width:40px}
+.cell .bar i{display:block;height:100%;border-radius:5px;background:var(--c)}
+.cell.zero .v{color:#a7b0ac;font-weight:500}
+.mx-note{font-size:12.5px;color:var(--muted);margin:10px 2px 0}
+
+/* ── 목록 탐색 ── */
+.toolbar{position:sticky;top:0;z-index:4;background:rgba(234,238,236,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+ border-bottom:1px solid var(--line);margin:26px 0 0}
+.toolbar .wrap{padding-top:12px;padding-bottom:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 14px 8px 12px;
+ display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:14.5px}
+.tabs button .n{font-family:var(--mono);font-size:12.5px;font-weight:700;color:#fff;background:var(--c);border-radius:8px;padding:2px 8px;min-width:34px;text-align:center}
+.tabs button.on{border-color:var(--c);box-shadow:inset 0 -3px 0 var(--c);background:color-mix(in srgb,var(--c) 7%,#fff)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.filters input,.filters select{font:inherit;font-size:14px;padding:7px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.filters input{flex:1 1 300px;min-width:220px}
+body[data-tab=gm] .case-only{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+
+.pane{display:none;padding:6px 0 10px}.pane.on{display:block}
+.grp{margin:22px 0 0;scroll-margin-top:150px}
+.grp-hd{display:flex;align-items:baseline;gap:12px;margin:0 0 10px;padding:0 2px}
+.grp-hd h3{font-size:18px}
+.grp-hd .c{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:700}
+.grp-hd::after{content:"";flex:1;height:1px;background:var(--line);align-self:center}
+.grp.flash .grp-hd h3{color:var(--accent)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top;color:#33403c}
+thead th{background:var(--soft);font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;white-space:nowrap}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+td b{color:var(--ink)}
+.lst{table-layout:fixed}.lst td{padding:10px 14px}
+.lst td.vic{width:96px;white-space:nowrap}
+.lst td.id{width:118px;white-space:nowrap;font-family:var(--mono);font-size:12px}
+.lst td.id a{color:var(--muted);text-decoration:none}
+.lst td.tt a{color:var(--ink);font-weight:700;text-decoration:none}
+.lst td.tt a:hover,.lst td.id a:hover{color:var(--accent);text-decoration:underline}
+.lst td.sm{font-size:13.5px;color:var(--muted)}
+.lst td.st{white-space:nowrap;font-size:13px}
+.lst tbody tr:hover td{background:#fafcfb}
+.vi{display:inline-block;font-size:11.5px;border-radius:6px;padding:2px 7px;white-space:nowrap;font-weight:700;line-height:1.5}
+.vi.f{background:var(--graphite);color:#fff}
+.vi.e{background:#fff;color:var(--graphite);border:1px solid var(--graphite)}
+.vi.d{background:#e4e9e7;color:#4d5753}
+
+/* 공모 목록 */
+.glist{display:grid;gap:10px}
+a.gitem{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gm);
+ border-radius:12px;padding:14px 18px 12px;transition:box-shadow .15s,border-color .15s}
+a.gitem:hover{box-shadow:0 8px 20px rgba(20,23,26,.08);border-color:color-mix(in srgb,var(--gm) 40%,var(--line));border-left-color:var(--gm)}
+.gname{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.gname b{font-family:var(--body);font-weight:800;font-size:17px;line-height:1.45;color:var(--ink);letter-spacing:-.01em}
+.gorg{font-size:13px;font-weight:700;color:var(--gm);background:var(--gm-bg);border:1px solid color-mix(in srgb,var(--gm) 30%,transparent);
+ border-radius:999px;padding:2px 10px;white-space:nowrap}
+.gorg i{font-style:normal;font-family:var(--mono);font-weight:500;font-size:11px;color:color-mix(in srgb,var(--gm) 75%,#000);margin-right:5px}
+.gmeta{margin-top:8px;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:3px 0;line-height:1.6}
+.gmeta>span{white-space:normal}
+.gmeta>span+span::before{content:"·";margin:0 8px;color:#b5bdb9}
+.gmeta .gid{font-family:var(--mono);font-weight:700;color:#7a847f}
+.gmeta em{font-style:normal;color:#7a847f}
+.stb{display:inline-block;font-family:var(--body);font-size:11px;font-weight:700;padding:0 7px;border-radius:999px;border:1px solid var(--line);color:#4d5753;background:#f6f8f7;line-height:1.7}
+.stb.pre{color:#1E6FA8;border-color:#bcd6ea;background:#eef5fb}
+.stb.fix{color:#1E7A55;border-color:#b6ddc8;background:#e9f5ee}
+.stb.end{color:#7a847f;border-color:#d4dad7;background:#f1f3f2}
+.stb.run{color:#B26A12;border-color:#f0dbb4;background:#fdf6ea}
+.none{background:transparent;border:1px dashed #c3cbc7;border-radius:12px;padding:12px 16px;color:#7a847f;font-size:13.5px;margin:0}
+
+/* ── 상세: 영상 ── */
+.media-fig{margin:18px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;overflow:hidden}
+.vbox{position:relative;width:100%;aspect-ratio:16/9;background:#0d1114;border-radius:12px;overflow:hidden}
+.vbox video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;background:#0d1114}
+.vbox.crop video{object-fit:cover}
+.media-fig figcaption{font-size:13px;color:var(--muted);margin:12px 4px 2px;line-height:1.7}
+.media-fig figcaption b{color:var(--ink);font-family:var(--mono);font-size:11px;letter-spacing:.08em;margin-right:6px}
+.media-fig.portrait{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:20px;align-items:start}
+.media-fig.portrait .vbox{max-height:560px}
+.media-fig.portrait figcaption{margin:2px 0 0}
+.vmeta{list-style:none;margin:0;padding:0;font-size:13.5px;color:#39423f}
+.vmeta li{padding:6px 0;border-bottom:1px solid var(--line)}
+.vmeta li:last-child{border-bottom:0}
+.embed{position:relative;width:100%;aspect-ratio:16/9;background:var(--graphite);border-radius:12px;overflow:hidden;color:#e9edf1;
+ display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
+.embed::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(80% 70% at 85% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 60%)}
+.embed .et{position:relative;z-index:1;font-family:var(--display);font-weight:800;font-size:18px;max-width:40ch;margin:0 0 6px}
+.embed .es{position:relative;z-index:1;font-size:13px;color:#a9b5b9;margin:0 0 18px}
+.embed .play{position:relative;z-index:1;font:inherit;font-size:15px;font-weight:800;cursor:pointer;background:#c4302b;color:#fff;border:0;border-radius:12px;padding:12px 22px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+
+/* ── 상세: 다크 사슬(핵심 도해 1개) ── */
+.chain{background:var(--graphite);border-radius:20px;padding:28px 28px 26px;color:#e9edf1;margin:18px 0 0;position:relative;overflow:hidden}
+.chain::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(90% 70% at 92% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 58%)}
+.chain-hd{position:relative;z-index:1;font-family:var(--mono);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:var(--accent-soft);margin:0 0 6px}
+.chain-tt{position:relative;z-index:1;font-family:var(--display);font-weight:800;font-size:18px;color:#fff;margin:0 0 20px}
+.steps{list-style:none;margin:0;padding:0;display:grid;position:relative;z-index:1}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:16px;padding:0 0 18px;position:relative}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:"";position:absolute;left:16.5px;top:34px;bottom:0;width:2px;background:linear-gradient(180deg,var(--panel-line),rgba(56,69,74,.25))}
+.steps li:last-child::before{display:none}
+.steps .n{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-family:var(--mono);font-weight:700;font-size:14px;display:grid;place-items:center;z-index:1}
+.steps .t{font-weight:700;font-size:17px;line-height:1.5;color:#fff;margin:4px 0 0}
+.chain .cfoot{position:relative;z-index:1;margin:20px 0 0;padding:14px 0 0;border-top:1px solid var(--panel-line);font-size:13px;color:#a9b5b9;display:grid;gap:4px}
+.chain .cfoot b{color:var(--accent-soft);font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.08em;margin-right:8px}
+
+/* ── 상세: 표·카드 ── */
+.kv{margin:16px 0 0}
+.kv th{width:150px;background:var(--soft);font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:none;color:var(--muted);font-weight:700;white-space:nowrap}
+.kv td{font-size:15px;color:#2c3532}
+.kv td ul,.card ul{margin:0;padding-left:18px}
+.kv td li,.card li{margin:1px 0}
+.kv td li ul{padding-left:16px;margin:2px 0 4px;list-style:"– "}
+.kv td li ul li{color:#3f4a46;font-size:14.5px}
+.kv td ul.one{list-style:none;padding-left:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.card h4{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px;font-weight:700}
+.card li{font-size:15px;color:#2c3532;line-height:1.6}
+.card .num li{font-weight:700;color:var(--ink)}
+.card .tag{display:inline-block;margin-top:10px;font-size:12px;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.note{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.6}.note b{color:var(--ink);margin-right:6px}
+.apply{margin:16px 0 0;background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line));border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px}
+.apply .row{display:grid;grid-template-columns:100px 1fr;gap:12px;padding:4px 0}
+.apply .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--accent);font-weight:700;padding-top:3px}
+.apply ul{margin:0;padding-left:18px}
+.apply li{font-size:15.5px;font-weight:600;color:#22302b}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.ck{font-weight:800;text-align:center;width:44px;font-size:15px}
+.ck.y{color:var(--ok)}.ck.p{color:var(--warn)}.ck.n{color:var(--bad)}
+.ckb{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;font-weight:800}
+.ckb.y{background:#e3f2ea;color:var(--ok)}.ckb.p{background:#fdf3e3;color:var(--warn)}.ckb.n{background:#fbe9e7;color:var(--bad)}
+.src td a{word-break:break-all}
+.src .d{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.pager{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:34px 0 0;padding:16px 0;border-top:1px solid var(--line);font-size:14px}
+.pager a{text-decoration:none;font-weight:700}
+.pager .nx{text-align:right}
+.pager .up{font-family:var(--mono);font-size:12px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--ink)}
+.pager small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.callout{margin:16px 0 0;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 14px 14px 0}
+.callout .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px;font-weight:700}
+.callout ul{margin:0 0 6px;padding-left:18px;font-size:14.5px;color:#33403c}
+.callout ul:last-child{margin-bottom:0}
+.cnt{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.chk td.nm a{font-weight:700;color:var(--ink);text-decoration:none}
+.chk td.nm a:hover{color:var(--accent);text-decoration:underline}
+.chk td.nm small{display:block;color:var(--gm);font-weight:700;font-size:12px;margin-top:2px}
+.fld{display:inline-block;font-size:12px;font-weight:700;color:#33403c;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:1px 9px;white-space:nowrap}
+
+footer.foot{margin:44px 0 0;border-top:1px solid var(--line);padding:22px 0 46px;color:#6f7975;font-family:var(--mono);font-size:11.5px;line-height:1.9}
+@media (max-width:860px){
+ .dash-tiles{grid-template-columns:1fr}.pair{grid-template-columns:1fr}
+ .media-fig.portrait{grid-template-columns:1fr}.media-fig.portrait .vbox{max-width:300px;margin:0 auto}
+ .matrix tbody th{width:auto;white-space:normal}.kv th{width:96px;white-space:normal}
+ .hero .org{display:inline-block;margin:8px 0 0;font-size:.55em}
+}
+@media print{
+ .topbar,.toolbar,.pager{display:none}.pane{display:block!important}body{background:#fff}
+ .hero{background:#fff;color:#000}.hero::after,.chain::after{display:none}.hero h1{color:#000}
+ .chain{background:#fff;color:#000;border:1px solid #999}.steps .t{color:#000}
+ a{color:#000;text-decoration:none}.grp,.card,.media-fig{break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ── 04판: 목록 파일 갈래 전환·분야 바로가기·파일 안내 ── */
+.tabs a.tab{text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 14px 8px 12px;
+ display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:14.5px}
+.tabs a.tab .n{font-family:var(--mono);font-size:12.5px;font-weight:700;color:#fff;background:var(--c);border-radius:8px;padding:2px 8px;min-width:34px;text-align:center}
+.tabs a.tab:hover{border-color:color-mix(in srgb,var(--c) 50%,var(--line))}
+.tabs a.tab.on{border-color:var(--c);box-shadow:inset 0 -3px 0 var(--c);background:color-mix(in srgb,var(--c) 7%,#fff)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.chip b{font-family:var(--mono);font-size:11.5px;color:#fff;background:var(--c);border-radius:999px;padding:0 7px;min-width:22px;text-align:center}
+.chip:hover{border-color:var(--c)}
+.tbl-wrap.files td.fn{font-weight:700;width:42%;word-break:keep-all}
+.tbl-wrap.files td.fn a{text-decoration:none}
+.tbl-wrap.files td.fn a:hover{text-decoration:underline}
+.tbl-wrap.files tbody tr:first-child td{background:color-mix(in srgb,var(--accent) 6%,#fff)}
+.grp{scroll-margin-top:250px}
+@media print{.chips{display:none}}
+
+/* ── 05판 측면 메뉴: 목록 바로 가기(01~05) + 갈래별 건수 — 왼쪽 고정 ── */
+:root{--snw:276px;--snh:0px}
+body{padding-left:var(--snw)}
+.sidenav{position:fixed;top:0;left:0;bottom:0;width:var(--snw);z-index:6;background:var(--graphite);border-right:1px solid #262f33;
+ overflow-y:auto;overscroll-behavior:contain;padding:24px 16px 28px;display:flex;flex-direction:column;color:#cfd7db}
+.sn-brand{color:#fff;font-family:var(--display);font-weight:900;font-size:19px;line-height:1.25;letter-spacing:-.01em;padding:0 10px 18px;border-bottom:1px solid var(--panel-line)}
+.sn-brand small{display:block;margin-top:6px;font-family:var(--mono);font-weight:500;font-size:11.5px;line-height:1.5;color:#8fa0a6;letter-spacing:.02em}
+.sn-hd{margin:20px 10px 8px;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.06em;color:#8fa0a6}
+.sn-links{display:flex;flex-direction:column;gap:4px}
+.sn-links a{display:flex;align-items:center;gap:12px;color:#cfd7db;text-decoration:none;font-size:16px;font-weight:700;line-height:1.3;
+ padding:11px 12px 11px 10px;border-radius:10px;border-left:4px solid transparent}
+.sn-links a .k{font-family:var(--mono);font-size:13px;font-weight:700;color:#8fa0a6;min-width:22px}
+.sn-links a:hover{background:var(--graphite-2);color:#fff}
+.sn-links a.on{background:color-mix(in srgb,var(--accent) 42%,var(--graphite-2));color:#fff;border-left-color:var(--accent-soft)}
+.sn-links a.on .k{color:var(--accent-soft)}
+.sn-links a.on::after,.sn-card.on::after{content:"현재";margin-left:auto;font-size:11px;font-weight:700;line-height:1;padding:4px 7px;border-radius:999px;white-space:nowrap}
+.sn-links a.on::after{color:var(--graphite);background:var(--accent-soft)}
+.sn-cards{display:flex;flex-direction:column;gap:8px}
+.sn-card{display:flex;align-items:center;gap:12px;text-decoration:none;background:var(--card);color:var(--ink);border:1px solid var(--line);
+ border-radius:12px;padding:10px 12px;font-weight:700;font-size:15px;line-height:1.3}
+.sn-card .n{font-family:var(--mono);font-size:18px;font-weight:700;color:#fff;background:var(--c);border-radius:8px;padding:4px 8px;min-width:54px;text-align:center}
+.sn-card:hover{border-color:color-mix(in srgb,var(--c) 50%,var(--line))}
+.sn-card.on{border-color:var(--c);box-shadow:inset 0 -3px 0 var(--c),0 0 0 3px color-mix(in srgb,var(--c) 55%,#fff);background:color-mix(in srgb,var(--c) 9%,#fff)}
+.sn-card.on::after{color:#fff;background:var(--c)}
+.toolbar .chips:first-child{margin-top:0}
+.sidenav a:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px}
+@media (min-width:1200px) and (max-width:1439px){:root{--snw:248px}.sn-links a{font-size:15px}.sn-card{font-size:14px}}
+/* 좁은 화면(1199px 이하): 측면 메뉴 → 위쪽 고정 2줄(목록 바로 가기 / 갈래별 건수) */
+@media (max-width:1199px){
+ :root{--snw:0px;--snh:104px}
+ .sidenav{position:sticky;bottom:auto;width:auto;height:var(--snh);overflow:hidden;padding:8px 16px;border-right:0;border-bottom:1px solid #262f33;
+  display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:42px 42px;gap:4px 16px;align-items:center}
+ .sn-hd,.sn-brand small{display:none}
+ .sn-brand{grid-column:1;grid-row:1;font-size:15px;padding:0;border:0;white-space:nowrap}
+ .sn-links{grid-column:2;grid-row:1;flex-direction:row;gap:4px;overflow-x:auto;scrollbar-width:none}
+ .sn-cards{grid-column:1/-1;grid-row:2;flex-direction:row;gap:8px;overflow-x:auto;scrollbar-width:none}
+ .sn-links::-webkit-scrollbar,.sn-cards::-webkit-scrollbar{display:none}
+ .sn-links a{flex:0 0 auto;font-size:14px;padding:8px 10px;border-left:0;border-bottom:3px solid transparent;border-radius:8px;gap:6px;white-space:nowrap}
+ .sn-links a.on{border-bottom-color:var(--accent-soft)}
+ .sn-links a .k{min-width:0;font-size:12px}
+ .sn-card{flex:0 0 auto;padding:5px 10px 5px 6px;font-size:13.5px;gap:8px;white-space:nowrap}
+ .sn-card .n{font-size:14px;min-width:40px;padding:2px 6px}
+ .sn-links a.on::after,.sn-card.on::after{font-size:10px;padding:3px 6px}
+ .toolbar{top:var(--snh)}
+ .grp{scroll-margin-top:calc(250px + var(--snh))}
+}
+@media (max-width:1199px) and (max-height:700px){.toolbar{position:static}.grp{scroll-margin-top:calc(16px + var(--snh))}}
+@media print{.sidenav{display:none}body{padding-left:0}}
+</style><style>
+:root{--bg:#EEF2F1;--card:#fff;--ink:#14171a;--mut:#56605c;--line:#d4dad7;--acc:#1E6FA8;--top:#15191c}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg)!important;color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif!important;
+ font-size:15px;line-height:1.55;-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere;padding-left:0!important}
+.mt{position:sticky;top:0;z-index:30;background:var(--top);color:#fff;padding:10px 12px 8px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.mt .r1{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.mt h1{margin:0;font-size:16px;line-height:1.3;font-weight:800;flex:1;min-width:0;word-break:break-all}
+.mt h1 small{display:block;font-size:13px;font-weight:600;color:#aebbc0;word-break:keep-all}
+.mt .r1 a{color:#cfe6ff;font-size:14px;text-decoration:none;border:1px solid #3a4a52;border-radius:8px;padding:5px 9px;white-space:nowrap}
+.mt input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:0;background:#fff;color:#111}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:9px 0 2px;margin:0;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding:0 12px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;white-space:nowrap;font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1px solid #3a4a52;background:#222b30;color:#e8eef0;padding:6px 12px}
+.chips button b{font-weight:800;color:#7FC4E8;margin-left:5px}
+.chips button.on{background:#fff;color:#111;border-color:#fff}
+.chips button.on b{color:var(--acc)}
+.sel{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:7px}
+.sel select{width:100%;min-width:0;font:inherit;font-size:14px;padding:7px 8px;border-radius:9px;border:1px solid #3a4a52;background:#222b30;color:#fff}
+.cnt{padding:10px 14px 2px;font-size:14px;color:var(--mut);display:flex;justify-content:space-between;gap:8px}
+.cnt button{font:inherit;font-size:14px;border:0;background:none;color:var(--acc);font-weight:700;padding:0}
+.ls{padding:6px 10px 40px}
+.gh{margin:16px 4px 8px;font-size:15px;font-weight:800;color:#2a3338;display:flex;gap:8px;align-items:baseline}
+.gh small{font-size:13px;color:var(--mut);font-weight:600}
+.mc{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 9px;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.mc:active{background:#f2f7fb}
+.mc .h{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px}
+.mc .id{font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px}
+.mc .tg{font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;background:#e7eef2;color:#33414a}
+.mc .tg.v{background:#fde9d5;color:#8a3d0c}.mc .tg.op{background:#dff3ea;color:#11623f}
+.mc .t{display:block;font-size:16px;font-weight:800;line-height:1.42;color:#111}
+.mc .m{display:block;margin-top:4px;font-size:14px;color:var(--mut);line-height:1.5}
+.mc .m2{display:block;margin-top:4px;font-size:14px;color:#33414a;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.empty{padding:30px 14px;text-align:center;color:var(--mut)}
+.foot2{padding:0 14px 30px;font-size:13px;color:var(--mut);text-align:center}
+/* 바텀시트 */
+.sh{position:fixed;inset:0;z-index:100;display:none}
+.sh.on{display:block}
+.sh .bk{position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.sh .pn{position:absolute;left:0;right:0;bottom:0;max-height:92vh;height:92vh;background:#EAEEEC;border-radius:18px 18px 0 0;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 -6px 30px rgba(0,0,0,.3)}
+.sh .ph{flex:none;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 14px;background:#15191c;color:#fff}
+.sh .ph .grab{position:absolute;left:50%;top:5px;width:44px;height:4px;border-radius:2px;background:#5a666b;transform:translateX(-50%)}
+.sh .ph b{flex:1;min-width:0;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-top:6px}
+.sh .ph a,.sh .ph button{font:inherit;font-size:14px;color:#fff;border:1px solid #4a5a62;border-radius:8px;background:#222b30;padding:6px 10px;text-decoration:none;white-space:nowrap;margin-top:6px}
+.sh .bd{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.sh .nv{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.sh .nv button{font:inherit;font-size:15px;font-weight:700;padding:10px;border-radius:10px;border:1px solid var(--line);background:#f4f7f8;color:#111}
+.sh .nv button:disabled{opacity:.4}
+/* 상세 본문(원본 상세 화면 표시 규칙 위에 휴대폰 보정) */
+.bd .hero{padding:16px 14px!important;margin:0!important}
+.bd .hero h1{font-size:20px!important;line-height:1.4!important}
+.bd .wrap{padding-left:12px!important;padding-right:12px!important;max-width:100%!important}
+.bd .sec{padding-top:14px!important;padding-bottom:6px!important}
+.bd h2{font-size:18px!important}
+.bd p,.bd li,.bd td,.bd th,.bd dd,.bd .note{font-size:15px!important}
+.bd .tbl-wrap{overflow-x:auto;max-width:100%}
+.bd table{max-width:100%}
+.bd .kv table,.bd .kv tbody,.bd .kv tr{display:block;width:100%}
+.bd .kv th,.bd .kv td{display:block;width:100%!important;text-align:left}
+.bd .kv th{padding-bottom:0!important;border-bottom:0!important}
+.bd img,.bd video,.bd svg,.bd iframe{max-width:100%!important;height:auto}
+.bd .vbox{max-width:100%}
+.bd .vbox video{width:100%;height:100%}
+.bd *{min-width:0}
+.bd .grid2,.bd .cards,.bd .flow{grid-template-columns:minmax(0,1fr)!important}
+.dg{padding:14px}
+.dg h2{margin:2px 0 10px;font-size:19px;line-height:1.4}
+.dg dl{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dg dl>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px;padding:10px 12px;border-bottom:1px solid #edf0ef}
+.dg dt{font-weight:800;color:#3f4b50;font-size:14px}
+.dg dd{margin:0;font-size:15px}
+</style></head>
+<body>
+<header class="mt"><div class="r1"><h1>01-04_목록_건축AI전환_데이터 수집_261222_휴대폰용<small>대구 도시·건축 수집 데이터 177종</small></h1><a href="https://gabook33.github.io/arch-ai-lists-and-mobile-261222/">메뉴</a><a href="https://gabook33.github.io/arch-ai-lists-and-mobile-261222/lists/01-04/">PC판</a></div>
+<input id="q" type="search" placeholder="검색 (여러 단어는 띄어쓰기)" aria-label="검색" autocomplete="off">
+<div class="chips" id="chips" role="group" aria-label="분야"><button type="button" data-c="" class="on">전체<b>177</b></button><button type="button" data-c="공간·지도">공간·지도<b>11</b></button><button type="button" data-c="부동산·주택시장">부동산·주택시장<b>47</b></button><button type="button" data-c="건축 인허가·건축물">건축 인허가·건축물<b>10</b></button><button type="button" data-c="산업·상권">산업·상권<b>48</b></button><button type="button" data-c="인구·생활인구">인구·생활인구<b>9</b></button><button type="button" data-c="기반시설·교통·환경">기반시설·교통·환경<b>17</b></button><button type="button" data-c="정책·계획·개발사업">정책·계획·개발사업<b>23</b></button><button type="button" data-c="금융·재정·거시경제">금융·재정·거시경제<b>12</b></button></div><div class="sel"><select id="s1" aria-label="수집 방식"><option value="">수집 방식 전체</option><option>-</option><option>API(자동 조회)</option><option>API·웹 화면 수집</option><option>신청·승인 후 제공</option><option>웹 화면 수집</option><option>파일 내려받기</option></select><select id="s2" aria-label="수집 상태"><option value="">수집 상태 전체</option><option>수집 완료</option><option>정기 갱신</option></select></div></header>
+<div class="cnt"><span id="cnt"></span><button type="button" id="clr">초기화</button></div>
+<main class="ls" id="ls"></main>
+<p class="foot2">항목 누르면 상세 · 영상·원문 링크는 인터넷 필요 · PC판 https://gabook33.github.io/arch-ai-lists-and-mobile-261222/lists/01-04/</p>
+<div class="sh" id="sh" role="dialog" aria-modal="true" aria-label="상세"><div class="bk"></div><div class="pn"><div class="ph"><span class="grab"></span><b></b><a target="_blank" rel="noopener">PC판 ↗</a><button type="button">닫기</button></div><div class="bd"></div><div class="nv"><button type="button" id="pv">◀ 이전 항목</button><button type="button" id="nx">다음 항목 ▶</button></div></div></div>
+<script>window.__D={"code": "01-04", "f1": "h_", "f2": "st", "items": [{"id": "001", "t": "관광특구·도시재생지역 경계 공간자료", "a": "국토교통부", "f": "2026.11 조회", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "구역·경계", "d": "국토교통부 공간정보 누리집(브이월드) 대구 중구 관광특구·도시재생지역 등 구역 경계 자료", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 6개 · 1.55 MB", "r": "5행", "v": "", "vl": ""}, {"id": "002", "t": "군사시설·공항 이전지·제2국가산단 경계 공간자료", "a": "환경영향평가 자료(제공기관 미표기)", "f": "-", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "구역·경계", "d": "환경영향평가 활용 군사시설·공항 이전 주변지·후적지·제2국가산업단지 경계 공간자료", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 62개 · 246.79 KB", "r": "", "v": "", "vl": ""}, {"id": "003", "t": "대구 도시재생활성화지역 지정 현황·구역 경계", "a": "대구광역시", "f": "2026.12.03 수집", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "구역·경계", "d": "대구시 홈페이지 도시재생활성화지역 지정 현황표·구역 경계 자료", "h_": "파일 내려받기", "y": "-", "z": "파일 3개 · 208.32 KB", "r": "", "v": "", "vl": ""}, {"id": "004", "t": "대구 집계구 경계·집계구 통계", "a": "통계청", "f": "경계 2025년 2분기 · 통계 2024", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "구역·경계", "d": "통계청 통계지리정보서비스(SGIS) 집계구(가장 작은 통계 구역) 경계·대구 집계구 통계 (동보다 작은 단위 인구·주택 등 구분 분석)", "h_": "파일 내려받기", "y": "-", "z": "파일 2개 · 5.38 MB", "r": "", "v": "", "vl": ""}, {"id": "005", "t": "도로명주소 전자지도(전국)·위치정보 요약 자료", "a": "행정안전부", "f": "전자지도 2026.10 · 위치정보 2025.11", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "구역·경계", "d": "행정안전부 주소기반산업지원서비스 전국 시도별 도로명주소 전자지도·위치정보 요약 자료 (건물·주소 좌표 연결)", "h_": "신청·승인 후 제공", "y": "월", "z": "파일 66개 · 4.81 GB", "r": "", "v": "", "vl": ""}, {"id": "006", "t": "도시재생 뉴딜·인정사업 구역 경계", "a": "국토교통부", "f": "-", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "구역·경계", "d": "도시재생 뉴딜사업·인정사업 사업 구역 경계 공간자료 (재생사업 위치·범위 지도 표시)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 13개 · 13.75 KB", "r": "", "v": "", "vl": ""}, {"id": "007", "t": "토지이음 도시계획 정보", "a": "국토교통부", "f": "2026.03~2026.04", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "도시계획", "d": "국토교통부 토지이음 도시계획 정보 묶음 (용도지역·도시계획시설 등 계획 규제 현황 파악)", "h_": "파일 내려받기", "y": "연", "z": "파일 17개 · 3.12 GB", "r": "", "v": "", "vl": ""}, {"id": "008", "t": "대구 중구 연속지적도", "a": "국토교통부", "f": "2026.10 기준", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "지적·건물 공간자료", "d": "브이월드 대구 중구 전체 필지 경계(연속지적도) (필지 단위 분석 바탕 지도)", "h_": "-", "y": "연", "z": "파일 1개 · 19.96 MB", "r": "", "v": "", "vl": ""}, {"id": "009", "t": "서성로 일대 지적·건물 공간자료", "a": "국토교통부", "f": "2025 (2026.10 수집)", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "지적·건물 공간자료", "d": "브이월드 서성로 등 도심 일원 연속지적도·건물 외곽선·수치지형도 (필지·건물 배치 지도 확인)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 75개 · 63.03 MB", "r": "", "v": "", "vl": ""}, {"id": "010", "t": "도심 수치지형도(국토지리정보원)", "a": "국토지리정보원", "f": "2025년판 (구·군별 정리 2026.12)", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "지형도", "d": "국토지리정보원 수치지도 도엽·구·군별 정리본 (도심 지형·건물·도로 현황도 작성 바탕 자료)", "h_": "파일 내려받기", "y": "-", "z": "파일 25개 · 207.63 MB", "r": "", "v": "", "vl": ""}, {"id": "011", "t": "수치지형도 1:5,000(대구 구·군별)", "a": "국토지리정보원", "f": "2025년판 (2026.11 정리)", "st": "수집 완료", "g": "공간·지도", "gc": "공간·지도", "m": "지형도", "d": "국토지리정보원 1:5,000 수치지형도(2025년판, 캐드 도면 형식) 구·군별 모음 (지형·건물·도로 정밀 바탕도)", "h_": "파일 내려받기", "y": "-", "z": "파일 711개 · 2.56 GB", "r": "", "v": "", "vl": ""}, {"id": "012", "t": "대구 부동산 실거래·미분양·인허가 정리본", "a": "국토교통부", "f": "1990.01~2026.09", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "실거래", "d": "국토교통부 실거래가 공개시스템(RTMS) 대구 실거래가·미분양·인허가 정리 표 (주택 거래·공급 흐름 분석 기본 자료)", "h_": "API(자동 조회)", "y": "월", "z": "파일 85개 · 334.04 MB", "r": "2,437,890행", "v": "", "vl": ""}, {"id": "013", "t": "대구 상업·업무용 부동산 실거래가", "a": "국토교통부", "f": "2006.01~2026.09", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "실거래", "d": "국토교통부 상업·업무용 건물 실거래가 자료 (상가·사무실 거래 가격·건수 확인)", "h_": "API(자동 조회)", "y": "월", "z": "파일 39개 · 20.12 MB", "r": "143,443행", "v": "", "vl": ""}, {"id": "014", "t": "동성로 공시지가·상업업무용 실거래가", "a": "국토교통부", "f": "2010~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "실거래", "d": "동성로 일대 공시지가·상업·업무용 부동산 실거래가 모음", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 2개 · 51.24 KB", "r": "432행", "v": "", "vl": ""}, {"id": "015", "t": "부동산 실거래가 원본 응답", "a": "국토교통부", "f": "2006.01~2026.09", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "실거래", "d": "국토교통부 실거래가 공개시스템 조회 실거래 원본 응답 파일 묶음 (가공 전 원자료)", "h_": "API(자동 조회)", "y": "월", "z": "파일 7,479개 · 646.14 MB", "r": "7,827행", "v": "", "vl": ""}, {"id": "016", "t": "실거래가·공시지가(군공항 종전부지 검토용)", "a": "국토교통부", "f": "2023~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "실거래", "d": "대구 군공항 종전부지 개발 검토 근거 실거래가·공시지가 자료", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 4개 · 3.03 MB", "r": "11,592행", "v": "", "vl": ""}, {"id": "017", "t": "아파트 매매·전월세 실거래가(매일 자동 수집)", "a": "국토교통부", "f": "2026.11.11~ 매일 수집", "st": "정기 갱신", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "실거래", "d": "국토교통부 실거래가 공개시스템 대구 아파트 매매·전월세 실거래 매일 자동 수집·누적 자료", "h_": "API(자동 조회)", "y": "매일", "z": "파일 1,927개 · 247.33 MB", "r": "4,229행", "v": "", "vl": ""}, {"id": "018", "t": "KB부동산 주택가격지수·소득 대비 집값(PIR)", "a": "KB국민은행", "f": "1986.01~2026.10", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "KB국민은행 KB부동산 데이터허브 주택가격지수·소득 대비 주택가격 비율(PIR) 자료", "h_": "웹 화면 수집", "y": "월", "z": "파일 76개 · 28.80 MB", "r": "90,243행", "v": "", "vl": ""}, {"id": "019", "t": "공공임대주택 공급 호수(대구)", "a": "한국토지주택공사", "f": "2020~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국토지주택공사 대구 공공임대주택 공급 호수", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 2.01 KB", "r": "16행", "v": "", "vl": ""}, {"id": "020", "t": "공동주택 공시가격(대구)", "a": "국토교통부", "f": "2005.01~2026.01 (매년 1월 기준)", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통부 대구 공동주택(아파트 등) 호별 공시가격 (매년 1월 1일 기준 가격 수준 확인)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 22개 · 1.89 GB", "r": "12,235,034행", "v": "", "vl": ""}, {"id": "021", "t": "공동주택 단지 목록·기본·상세정보(대구)", "a": "국토교통부", "f": "2026 (2026.10 수집)", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통부 공동주택관리정보시스템(K-아파트) 대구 아파트 단지 목록·기본·상세 정보", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 3개 · 1.21 MB", "r": "3,585행", "v": "", "vl": ""}, {"id": "022", "t": "구별 빈집 등급·동별 현황", "a": "대구 구·군", "f": "2021~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "대구 구·군 공개 빈집 등급·동별 빈집 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 45.31 KB", "r": "393행", "v": "", "vl": ""}, {"id": "023", "t": "국가통계포털 주택 통계(미분양·인구이동 등)", "a": "통계청", "f": "1965~2052 (추계 포함)", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국가통계포털(KOSIS) 미분양·인구이동 등 주택 관련 통계 묶음 (장래 추계 포함)", "h_": "API(자동 조회)", "y": "월", "z": "파일 775개 · 517.77 MB", "r": "636,945행", "v": "", "vl": ""}, {"id": "024", "t": "기타 기관 주택시장 자료(한국은행·법원경매·금융위원회 등)", "a": "한국은행·법원·금융위원회 등 여러 기관", "f": "1995~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "여러 기관 주택시장 관련 자료 묶음 (한국은행, 법원경매 매각통계, 금융위원회 PF 보도자료, 금융투자협회, 대한건설협회, 국토연구원 시장조사 등)", "h_": "웹 화면 수집", "y": "월(항목별 상이)", "z": "파일 1,302개 · 2.97 GB", "r": "24,698행", "v": "", "vl": ""}, {"id": "025", "t": "단독·다가구·오피스텔·분양권 매매·전월세 실거래가", "a": "국토교통부", "f": "2006.01~2026.10", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통부 대구 단독·다가구주택·오피스텔·분양권 매매·전월세 실거래 내역", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 10개 · 57.38 MB", "r": "606,202행", "v": "", "vl": ""}, {"id": "026", "t": "대구 공동주택 단지별 미분양", "a": "대구광역시", "f": "2020.04~2026.09", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "대구광역시 공개 공동주택 단지별 미분양 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 2.95 MB", "r": "21,384행", "v": "", "vl": ""}, {"id": "027", "t": "등기정보광장 부동산 등기 통계", "a": "법원행정처", "f": "~2026 (목록 2010~2026)", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "법원행정처 등기정보광장 소유권이전(매매) 매수인 현황·근저당 설정·확정일자·임차권등기명령 등 등기 통계 (거래 주체·임대차 위험 확인)", "h_": "-", "y": "월", "z": "파일 683개 · 165.27 MB", "r": "1,441,720행", "v": "", "vl": ""}, {"id": "028", "t": "등록 민간임대주택(대구)", "a": "국토교통부", "f": "2021.12~2026.06", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통부 대구 등록 민간임대주택 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 22.70 MB", "r": "92,869행", "v": "", "vl": ""}, {"id": "029", "t": "미분양 주택 통계(월 2회 자동 수집)", "a": "국토교통부", "f": "2026.11.11~ 월 2회 수집", "st": "정기 갱신", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국가통계포털 미분양 주택 통계 매월 정기 자동 수집·누적 자료", "h_": "API(자동 조회)", "y": "월 2회", "z": "파일 61개 · 1.75 MB", "r": "1,178행", "v": "", "vl": ""}, {"id": "030", "t": "민간아파트 분양가격(대구)", "a": "주택도시보증공사", "f": "2015.10~2026.07", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "주택도시보증공사 대구 민간아파트 평균 분양가격 시계열", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 91.01 KB", "r": "650행", "v": "", "vl": ""}, {"id": "031", "t": "분양·미분양·준공 통계(종전부지 재무 검토용)", "a": "국토교통부", "f": "2010.07~2026.05", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통 통계누리·주택도시보증공사 분양·미분양·준공 통계 모음 (군공항 종전부지 재무 검토용)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 12개 · 4.75 MB", "r": "66,175행", "v": "", "vl": ""}, {"id": "032", "t": "분양보증·PF보증·분양이력(대구)", "a": "주택도시보증공사", "f": "2000~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "주택도시보증공사 대구 분양보증 금액·세대수·프로젝트파이낸싱(PF) 보증 건수·분양 이력", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 5개 · 132.25 KB", "r": "602행", "v": "", "vl": ""}, {"id": "033", "t": "시군구별 주거급여 수급 가구", "a": "사회보장정보원", "f": "2012.12~2025.12", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "사회보장정보원 대구 시군구별 복지사업 수급권자(주거급여 포함) 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 242.77 KB", "r": "1,092행", "v": "", "vl": ""}, {"id": "034", "t": "시도별 주택시장 지표 원자료(가격지수·인허가·미분양·대출 등)", "a": "여러 기관(한국부동산원·한국은행·국토교통부 등)", "f": "2026.12 수집", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "17개 시도 매매·전세가격지수·인허가·착공·미분양·세대 수·시도 주택대출·대구 건축물 철거·멸실 대장(34,662행) 원자료 모음", "h_": "API(자동 조회)", "y": "1회 수집", "z": "파일 493개 · 46.50 MB", "r": "68,506행", "v": "", "vl": ""}, {"id": "035", "t": "아파트 입주예정 물량(대구)", "a": "한국부동산원", "f": "2026.10~2028.04", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국부동산원 대구 아파트 입주예정 물량 (향후 공급 부담 가늠)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 2.35 KB", "r": "13행", "v": "", "vl": ""}, {"id": "036", "t": "아파트 입주예정 물량·청약홈 분양 정보", "a": "한국부동산원", "f": "2020.02~2028.06", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국부동산원 입주예정 물량·청약홈 분양 정보 (향후 공급 일정 확인)", "h_": "API(자동 조회)", "y": "분기", "z": "파일 18개 · 359.21 KB", "r": "2,641행", "v": "", "vl": ""}, {"id": "037", "t": "아파트 입주예정 지표(매주 자동 수집)", "a": "한국부동산원", "f": "2026.11.11~ 매주 수집", "st": "정기 갱신", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "청약홈 자료 대체 입주예정 지표 매주 자동 수집·누적 자료", "h_": "API(자동 조회)", "y": "매주", "z": "파일 29개 · 2.72 MB", "r": "194행", "v": "", "vl": ""}, {"id": "038", "t": "읍면동별 지가변동률(대구)", "a": "국토교통부", "f": "2005.01~2026.06", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "대구 읍면동 단위 땅값 변동률 시계열", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 33.94 KB", "r": "198행", "v": "", "vl": ""}, {"id": "039", "t": "임대동향·공실률(종전부지 재무 검토용)", "a": "한국부동산원", "f": "2002~2024", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국부동산원 임대동향·공실률 통계 모음 (군공항 종전부지 재무 검토용)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 42개 · 287.70 KB", "r": "5,112행", "v": "", "vl": ""}, {"id": "040", "t": "임대주택 통계", "a": "국토교통부", "f": "2000~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통 통계누리 임대주택 통계", "h_": "웹 화면 수집", "y": "월", "z": "파일 32개 · 6.27 MB", "r": "3,049행", "v": "", "vl": ""}, {"id": "041", "t": "전세보증 발급 현황(대구)", "a": "주택도시보증공사", "f": "2016.01~2026.09", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "주택도시보증공사 전세보증금 반환보증 발급 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 68.22 KB", "r": "445행", "v": "", "vl": ""}, {"id": "042", "t": "전세보증 사고 현황(대구)", "a": "주택도시보증공사", "f": "2024.05~2026.08", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "주택도시보증공사 전세보증금 반환보증 사고 현황 (전세 위험 추이 확인)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 6.21 KB", "r": "30행", "v": "", "vl": ""}, {"id": "043", "t": "주거실태조사 통계", "a": "국토교통부", "f": "2000~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통 통계누리 주거실태조사 통계", "h_": "웹 화면 수집", "y": "월", "z": "파일 86개 · 208.57 MB", "r": "57,966행", "v": "", "vl": ""}, {"id": "044", "t": "주거유형별 주거급여 수급 가구", "a": "보건복지부", "f": "2024.01~2024.12", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "보건복지부 대구 주거유형별 주거급여 수급 가구 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 324.95 KB", "r": "2,383행", "v": "", "vl": ""}, {"id": "045", "t": "주택 매매·전세 가격지수(주간·월간 자동 수집)", "a": "한국부동산원", "f": "2026.11.11~ 주간·월간 수집", "st": "정기 갱신", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국부동산원 부동산통계정보(R-ONE) 주간·월간 주택가격지수 정해진 날짜별 자동 수집·누적 자료", "h_": "API(자동 조회)", "y": "매주·매월", "z": "파일 129개 · 16.09 MB", "r": "10,692행", "v": "", "vl": ""}, {"id": "046", "t": "주택건설 실적 통계(분양)", "a": "국토교통부", "f": "2000~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "국토교통 통계누리 주택건설 실적(분양) 통계", "h_": "웹 화면 수집", "y": "월", "z": "파일 85개 · 325.84 MB", "r": "28,509행", "v": "", "vl": ""}, {"id": "047", "t": "주택도시보증공사 분양보증·분양가", "a": "주택도시보증공사", "f": "2000~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "주택도시보증공사(HUG) 분양보증 실적·분양가 자료 (신규 분양 물량·가격 흐름 확인)", "h_": "API(자동 조회)", "y": "월", "z": "파일 217개 · 37.06 MB", "r": "91,128행", "v": "", "vl": ""}, {"id": "048", "t": "청약홈 아파트 분양정보·경쟁률·특별공급·당첨가점", "a": "한국부동산원", "f": "2020.02~2026.10", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국부동산원 청약홈 대구 아파트 분양 정보·청약 경쟁률·특별공급 신청·당첨 가점", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 4개 · 921.99 KB", "r": "5,233행", "v": "", "vl": ""}, {"id": "049", "t": "토지 매매 실거래가(대구)", "a": "국토교통부", "f": "2006.01~2026.10", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "대구 토지 매매 실거래 내역 (땅 거래 가격·건수 흐름 확인)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 4개 · 17.49 MB", "r": "162,722행", "v": "", "vl": ""}, {"id": "050", "t": "토지이음 고시 목록(대구)", "a": "국토교통부", "f": "1955.07~2026.06", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "토지이음 게시 대구 도시계획 관련 고시 목록 (결정·변경 고시 내용·시기 확인)", "h_": "파일 내려받기", "y": "월(항목별 상이)", "z": "파일 1개 · 4.21 MB", "r": "16,978행", "v": "", "vl": ""}, {"id": "051", "t": "한국부동산원 부동산정보시스템 자료(2022)", "a": "한국부동산원", "f": "2022", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국부동산원 부동산정보시스템 2022년 자료", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 2개 · 13.67 MB", "r": "326행", "v": "", "vl": ""}, {"id": "052", "t": "한국부동산원 주택가격지수", "a": "한국부동산원", "f": "1980~2026.09", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "주택시장", "d": "한국부동산원 부동산통계정보(R-ONE) 주택 매매·전세 가격지수 시계열", "h_": "API(자동 조회)", "y": "월", "z": "파일 62개 · 62.56 MB", "r": "124,050행", "v": "", "vl": ""}, {"id": "053", "t": "달서구 개별공시지가 공개 표본", "a": "대구광역시 달서구", "f": "2026.01.01 기준", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "토지이용·공시지가", "d": "공공데이터포털 공개 대구 달서구 개별공시지가 표본 자료", "h_": "파일 내려받기", "y": "-", "z": "파일 2개 · 1.76 MB", "r": "37,690행", "v": "", "vl": ""}, {"id": "054", "t": "대구 구·군 공시지가 등 공간정보 레이어", "a": "국토교통부", "f": "1990~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "토지이용·공시지가", "d": "브이월드 공간정보 레이어 대구 구·군 공시지가 등 대용량 자료 (지역별 땅값 분포 지도 분석)", "h_": "API(자동 조회)", "y": "연", "z": "파일 21개 · 3.72 GB", "r": "27,309,853행", "v": "", "vl": ""}, {"id": "055", "t": "대구 전역 필지 지도(공시지가 포함)·표준지 특성", "a": "한국국토정보공사", "f": "필지 2026.10판 · 표준지 2024", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "토지이용·공시지가", "d": "한국국토정보공사 LX맵 대구 9개 구·군 필지 공간자료(개별공시지가 포함)·대구 표준지 특성·위치 자료", "h_": "파일 내려받기", "y": "월", "z": "파일 22개 · 1.06 GB", "r": "17,664행", "v": "", "vl": ""}, {"id": "056", "t": "대구 중구 필지별 개별공시지가", "a": "국토교통부", "f": "1990~2026", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "토지이용·공시지가", "d": "브이월드 대구 중구 필지별 개별공시지가 이력 (필지 단위 땅값 수준·연도별 변화 확인)", "h_": "-", "y": "연", "z": "파일 299개 · 142.91 MB", "r": "1,088,058행", "v": "", "vl": ""}, {"id": "057", "t": "시군구별 용도지역·이용상황별 지가변동률", "a": "한국부동산원", "f": "2026.07 조회", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "토지이용·공시지가", "d": "한국부동산원 시군구별·용도지역별·이용상황별 지가변동률 표 (땅값 상승률 가정)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 1개 · 8.49 KB", "r": "81행", "v": "", "vl": ""}, {"id": "058", "t": "원도심 개별공시지가·지가변동률·실거래가", "a": "한국부동산원·국토교통부", "f": "2011~2022.05", "st": "수집 완료", "g": "부동산·주택시장", "gc": "부동산·주택시장", "m": "토지이용·공시지가", "d": "원도심 개별공시지가·지가변동률 통계·토지·주택 실거래가 내려받은 자료 모음 (땅값·거래 흐름 확인)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 21개 · 11.39 MB", "r": "65,989행", "v": "", "vl": ""}, {"id": "059", "t": "건설업체 공시 정보(대구)", "a": "국토교통부", "f": "2003.09~2026.10", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건설업", "d": "국토교통부 건설산업지식정보시스템(키스콘) 대구 건설업체 공시 정보", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 6.42 MB", "r": "22,457행", "v": "", "vl": ""}, {"id": "060", "t": "건축 인허가 기본 개요(대구)", "a": "국토교통부", "f": "1967.04~2026.09", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축 인허가", "d": "건축HUB 대구 건축 인허가 기본 개요 (건축 허가·착공·사용승인 흐름 확인)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 50.31 MB", "r": "202,515행", "v": "", "vl": ""}, {"id": "061", "t": "건축 허가·착공·준공 통계", "a": "국토교통부", "f": "2000~2026", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축 인허가", "d": "국토교통 통계누리 건축 허가·착공·준공 통계(원천: 세움터) (건축 경기 흐름 확인)", "h_": "웹 화면 수집", "y": "월", "z": "파일 703개 · 504.08 MB", "r": "1,960,879행", "v": "", "vl": ""}, {"id": "062", "t": "대수선 인허가(대구)", "a": "국토교통부", "f": "2022.11~2026.09", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축 인허가", "d": "건축HUB 대구 대수선 인허가 자료 (기존 건물 개보수 흐름 확인)", "h_": "API(자동 조회)", "y": "월", "z": "파일 3개 · 784.61 KB", "r": "4,891행", "v": "", "vl": ""}, {"id": "063", "t": "주택 인허가 기본 개요(대구)", "a": "국토교통부", "f": "1994.08~2026.09", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축 인허가", "d": "국토교통부 건축데이터 민간개방 시스템(건축HUB) 대구 주택 인허가 기본 개요 (주택 공급 계획 단계 파악)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 1.85 MB", "r": "12,566행", "v": "", "vl": ""}, {"id": "064", "t": "주택사업 번지별 건축 인허가 단계 조회 결과", "a": "국토교통부", "f": "2026.12 수집", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축 인허가", "d": "대구 주택 관련 사업 124건 번지별 건축 인허가 단계 건축HUB 조회 결과 (4개 조회 항목)", "h_": "API(자동 조회)", "y": "1회 수집", "z": "파일 6개 · 1.85 MB", "r": "4,000행", "v": "", "vl": ""}, {"id": "065", "t": "건물에너지 사용량·건축물대장 층별개요·전유부(대구)", "a": "국토교통부", "f": "2026.08~2026.11", "st": "정기 갱신", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축물대장", "d": "건축HUB 대구 건물 지번별 월별 전기 55,159건·가스 16,378건 사용량 · 건축물대장 층별개요 884,256행 · 전유부 876,301행", "h_": "파일 내려받기", "y": "월", "z": "파일 5개 · 473.91 MB", "r": "1,832,094행", "v": "", "vl": ""}, {"id": "066", "t": "건축물대장 표제부·총괄표제부(대구 전역)", "a": "국토교통부", "f": "~2026.09 (2026.10 수집)", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축물대장", "d": "건축HUB 대구 전역 건축물대장 표제부·총괄표제부 (건물 용도·규모·사용승인일 등 건물 현황 전수 자료)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 2개 · 131.46 MB", "r": "292,280행", "v": "", "vl": ""}, {"id": "067", "t": "대구 전역 건축물대장 표제부", "a": "국토교통부", "f": "2026.11 수집", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축물대장", "d": "건축HUB 대구 전역 건축물대장 표제부 전수 자료 (구·군별 정리 포함)", "h_": "API(자동 조회)", "y": "월", "z": "파일 3,121개 · 736.46 MB", "r": "674,265행", "v": "", "vl": ""}, {"id": "068", "t": "서성로 일원 건축물대장 표제부", "a": "국토교통부", "f": "2026.10 수집", "st": "수집 완료", "g": "건축 인허가·건축물", "gc": "건축 인허가·건축물", "m": "건축물대장", "d": "건축HUB 서성로 일원 건축물대장 표제부 (건물 용도·구조·면적·사용승인일 등)", "h_": "API(자동 조회)", "y": "월", "z": "파일 1,970개 · 25.29 MB", "r": "417행", "v": "", "vl": ""}, {"id": "069", "t": "경제총조사(대구 중구)", "a": "통계청", "f": "2010~2015", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "통계청 경제총조사 대구 중구 사업체·종사자·매출 자료", "h_": "API(자동 조회)", "y": "1회 수집(시점 고정)", "z": "파일 64개 · 63.63 MB", "r": "88,932행", "v": "", "vl": ""}, {"id": "070", "t": "국세청 100대 생활업종 사업자 수(대구 중구)", "a": "국세청", "f": "2017.09~2026.09", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "국세청 100대 생활업종 사업자 수 통계 대구 중구 자료 (업종별 창업·폐업 흐름 확인)", "h_": "API(자동 조회)", "y": "1회 수집(시점 고정)", "z": "파일 104개 · 75.96 MB", "r": "1,697,169행", "v": "", "vl": ""}, {"id": "071", "t": "네이버 검색어 트렌드(도심 거점)", "a": "네이버", "f": "2016.01~2026.10", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "네이버 데이터랩 검색어 트렌드 기반 도심 거점 지명 월별 관심도 변화 자료", "h_": "API(자동 조회)", "y": "월", "z": "파일 48개 · 40.28 MB", "r": "300,578행", "v": "", "vl": ""}, {"id": "072", "t": "대구 경제동향 보고서", "a": "대구정책연구원", "f": "2023.12~2025.12 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구정책연구원 대구 경제동향 보고서", "h_": "파일 내려받기", "y": "-", "z": "파일 4개 · 104.09 MB", "r": "", "v": "", "vl": ""}, {"id": "073", "t": "동성로 등 상권 공실률·임대료", "a": "통계청", "f": "2022년 1분기~2026년 2분기", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "국가통계포털 대구 상권별 소규모·중대형 상가 공실률·임대료 분기 시계열", "h_": "-", "y": "1회 수집(시점 고정)", "z": "파일 7개 · 96.12 KB", "r": "443행", "v": "", "vl": ""}, {"id": "074", "t": "동성로 상가 업소·음식점 인허가", "a": "소상공인시장진흥공단·행정안전부", "f": "상가 2026.06 기준 · 인허가 2026.10.08 조회", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "소상공인시장진흥공단 상가업소(대구 중구)·행정안전부 일반·휴게음식점 인허가 이력", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 3개 · 12.24 MB", "r": "29,757행", "v": "", "vl": ""}, {"id": "075", "t": "상가(상권) 정보 공개 API 조회(대구 주요 상권)", "a": "소상공인시장진흥공단", "f": "상가업소 2026.09 기준", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "공공데이터포털 소상공인시장진흥공단 상가(상권) 정보 API 대구 주요 상권·상가업소 조회 자료", "h_": "API(자동 조회)", "y": "월·반기", "z": "파일 5개 · 1.92 MB", "r": "165행", "v": "", "vl": ""}, {"id": "076", "t": "상가(상권) 정보 분기별 전국 자료", "a": "소상공인시장진흥공단", "f": "2015.12~2026.09 (분기)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "소상공인시장진흥공단 상가(상권) 정보 분기별 업소 목록 (업종·위치별 점포 분포·변화 확인)", "h_": "API(자동 조회)", "y": "분기", "z": "파일 97개 · 14.29 GB", "r": "4,851,069행", "v": "", "vl": ""}, {"id": "077", "t": "상가업소(대구 전체)·일반·휴게음식점 인허가", "a": "소상공인시장진흥공단·행정안전부", "f": "상가 2026.09 기준 · 인허가 2026.12 조회", "st": "정기 갱신", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 전체 상가업소 116,628곳 · 일반음식점 67,099건 · 휴게음식점(카페 등) 25,278건 영업·폐업 이력", "h_": "API(자동 조회)", "y": "분기(상가)·일(인허가)", "z": "파일 7개 · 105.08 MB", "r": "209,005행", "v": "", "vl": ""}, {"id": "078", "t": "소상공인365 SNS 분석(연관 키워드)", "a": "소상공인시장진흥공단", "f": "2026.06.07~2026.12.07", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "SNS 상권 키워드 동시 언급 연관어 분석 자료", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 34.40 KB", "r": "114행", "v": "", "vl": ""}, {"id": "079", "t": "소상공인365 메뉴·원천자료·이용 명세", "a": "소상공인시장진흥공단", "f": "2026.12.07 조회", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "소상공인365 자료 이용 안내 문서 (메뉴 구성, 원천자료 17종, 약관·저작권, 공개 API 명세 등)", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 10개 · 1.36 MB", "r": "161행", "v": "", "vl": ""}, {"id": "080", "t": "소상공인365 배달 매출지수·배달 분석", "a": "소상공인시장진흥공단", "f": "지수 2020.01~2026.09 · 분석 2025.09·2026.09", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "배달 매출지수 시계열·행정동별 배달 분석 자료", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 5개 · 10.30 MB", "r": "13,995행", "v": "", "vl": ""}, {"id": "081", "t": "소상공인365 사성로 구간 상권 자료", "a": "소상공인시장진흥공단", "f": "2025.08~2026.08", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "소상공인시장진흥공단 상권정보 서비스(소상공인365) 사성로 구간 업소·매출 등 상권 자료", "h_": "웹 화면 수집", "y": "1회 수집(시점 고정)", "z": "파일 146개 · 32.34 MB", "r": "86,963행", "v": "", "vl": ""}, {"id": "082", "t": "소상공인365 상권 지도(주요 상권 경계·창업지표)", "a": "소상공인시장진흥공단", "f": "상권 2024.01.01 기준 · 창업지표 2026.09", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 주요 상권 목록·상권 경계(폴리곤)·블록별 창업지표 순위", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 7개 · 413.14 MB", "r": "395,955행", "v": "", "vl": ""}, {"id": "083", "t": "소상공인365 업력 현황(영업 기간별 업소 비중)", "a": "소상공인시장진흥공단", "f": "2026년 하반기·상반기 (사이트 표기)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 업소 영업 기간(업력) 구간별 비중", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 2.05 MB", "r": "8,400행", "v": "", "vl": ""}, {"id": "084", "t": "소상공인365 업소 현황(업종별 업소 수·반기 증감)", "a": "소상공인시장진흥공단", "f": "2026년 상반기 대 2025년 하반기 · 상가업소 2026.09", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 업종별 업소 수·반기 평균 업소 수 증감률", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 8.38 MB", "r": "34,743행", "v": "", "vl": ""}, {"id": "085", "t": "소상공인365 업종·입지 분석 블록", "a": "소상공인시장진흥공단", "f": "조회 시점 최신 (2026.12 수집)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "업종 분석 기초 단위 블록·입지 분석 추천 블록 자료", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 4개 · 50.33 MB", "r": "26,863행", "v": "", "vl": ""}, {"id": "086", "t": "소상공인365 유동인구 현황(성·연령별)", "a": "소상공인시장진흥공단", "f": "유동인구 2026.09 · 업소 2026.09", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 지역 성·연령별 유동인구(통신사 자료)·업소 수", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 888.89 KB", "r": "3,157행", "v": "", "vl": ""}, {"id": "087", "t": "소상공인365 인기 상권 순위", "a": "소상공인시장진흥공단", "f": "조회 전월 기준 (2026.12 수집)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "전월 상세분석 조회 상위 행정동·업종 순위", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 4개 · 25.18 KB", "r": "75행", "v": "", "vl": ""}, {"id": "088", "t": "소상공인365 점포당 매출액 추이", "a": "소상공인시장진흥공단", "f": "2025.09~2026.09 (13개월)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 지역 점포당 월 매출액 추이 (카드사 자료)", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 61.65 KB", "r": "270행", "v": "", "vl": ""}, {"id": "089", "t": "소상공인365 주거인구 현황(인구·세대·시설)", "a": "소상공인시장진흥공단", "f": "주거인구 2026.07 · 공동주택·집객시설 2025.12 · 업소 2026.09", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 지역 주거인구·세대·공동주택·집객시설·업소 수", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 991.45 KB", "r": "2,837행", "v": "", "vl": ""}, {"id": "090", "t": "소상공인365 직장인구 현황(성·연령별)", "a": "소상공인시장진흥공단", "f": "직장인구 2026.06 · 업소 2026.09", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "대구 지역 성·연령별 직장인구(신용평가사 자료)·업소 수", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 832.99 KB", "r": "2,997행", "v": "", "vl": ""}, {"id": "091", "t": "소상공인365 창업기상도(구·군별)", "a": "소상공인시장진흥공단", "f": "2026.09 기준", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "구·군별 창업 여건 평가 자료 (종합·경쟁력·생존 가능성·성장 전망·고객 관심도)", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 5개 · 24.09 MB", "r": "96,330행", "v": "", "vl": ""}, {"id": "092", "t": "소상공인365 통계 대시보드 4종·소상공인 통계", "a": "소상공인시장진흥공단", "f": "대부분 최근 13개월(월별)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "주요·매출·업소·인구 통계 대시보드 4종·국가승인 소상공인 통계", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 4개 · 3.03 MB", "r": "8,303행", "v": "", "vl": ""}, {"id": "093", "t": "소상공인365 행정동 요약 카드", "a": "소상공인시장진흥공단", "f": "대부분 2026.09 기준", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "행정동별 「우리 동네」 요약 카드 11종 (업소·매출·인구 등)", "h_": "웹 화면 수집", "y": "월·반기", "z": "파일 3개 · 5.24 MB", "r": "20,493행", "v": "", "vl": ""}, {"id": "094", "t": "일반·휴게음식점 인허가(대구)", "a": "행정안전부", "f": "1963.10~2026.10", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "행정안전부 지방행정 인허가 자료 중 대구 일반·휴게음식점 개업·폐업 이력", "h_": "API(자동 조회)", "y": "월", "z": "파일 7개 · 58.18 MB", "r": "181,886행", "v": "", "vl": ""}, {"id": "095", "t": "전국사업체조사(대구 중구)", "a": "통계청", "f": "2007~2024", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "통계청 전국사업체조사 대구 중구 사업체·종사자 수 자료", "h_": "파일 내려받기", "y": "연", "z": "파일 42개 · 52.23 MB", "r": "87,105행", "v": "", "vl": ""}, {"id": "096", "t": "추가 업종 인허가(대구 중구)", "a": "행정안전부", "f": "2026.11 수집", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "행정안전부 인허가 자료 중 숙박·관광숙박·세탁·이용·담배소매 등 추가 업종 대구 중구 인허가 이력", "h_": "API(자동 조회)", "y": "1회 수집(시점 고정)", "z": "파일 19개 · 29.59 MB", "r": "94,793행", "v": "", "vl": ""}, {"id": "097", "t": "한국부동산원 상가 공실률·임대료", "a": "한국부동산원", "f": "2002~현재 (2026.10 수집)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "경제 및 상권", "d": "한국부동산원 부동산통계정보(R-ONE) 대구 상가 공실률·임대료·임대가격지수·투자수익률", "h_": "-", "y": "분기", "z": "파일 290개 · 153.15 MB", "r": "16,627행", "v": "", "vl": ""}, {"id": "098", "t": "AI·로봇 산업 연구 문헌", "a": "대구정책연구원", "f": "2023.06~2025.12 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구정책연구원 대구 AI·로봇 산업 전략 정책브리프·연구보고서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 5개 · 189.66 MB", "r": "", "v": "", "vl": ""}, {"id": "099", "t": "국민연금 가입 사업장 내역(대구)", "a": "국민연금공단", "f": "2026.10 기준", "st": "정기 갱신", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "국민연금 가입 대구 사업장 19,309곳 (사업장명·업종·가입자 수 등, 사업자번호 앞 6자리만 공개)", "h_": "파일 내려받기", "y": "월", "z": "파일 4개 · 5.14 MB", "r": "19,309행", "v": "", "vl": ""}, {"id": "100", "t": "글로벌 산업 동향 보고서(로봇·AI·에너지·반도체)", "a": "국제로봇연맹(IFR) 등 국제기관", "f": "2023.09~2026.05 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "국제로봇연맹·국제에너지기구·스탠퍼드대 인공지능연구소·세계반도체시장통계기구 등 글로벌 동향 보고서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 22개 · 204.24 MB", "r": "", "v": "", "vl": ""}, {"id": "101", "t": "기업 유치·일자리 연구 문헌", "a": "대구정책연구원", "f": "2024.02~2025.12 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "기업 유치·일자리 관련 정책브리프 (대기업 연계 창업 모델, 신공항 연계 프리존, 청년 인구 유출 등)", "h_": "파일 내려받기", "y": "발간본", "z": "파일 3개 · 9.07 MB", "r": "", "v": "", "vl": ""}, {"id": "102", "t": "대구 비상장 법인 감사보고서 재무 항목(전자공시)", "a": "금융감독원", "f": "2022~2026 공시분", "st": "정기 갱신", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "전자공시 대구 소재 비상장 법인 1,307곳 중 감사보고서 제출 1,087곳 · 재무 6개 항목 추출 931곳", "h_": "API(자동 조회)", "y": "연(감사보고서 제출 3~4월)", "z": "파일 5개 · 1.01 MB", "r": "2,650행", "v": "", "vl": ""}, {"id": "103", "t": "대구 산업단지·공장 기업 명부", "a": "대구광역시·한국산업단지공단·대구성서산업단지관리공단", "f": "2025.05~2026.08", "st": "정기 갱신", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구 산업단지 입주기업·등록 공장 기업 명부 4종·보조 자료 8종 (기업명·업종·소재지 등, 개인정보 열 제외)", "h_": "파일 내려받기", "y": "연·분기", "z": "파일 27개 · 40.92 MB", "r": "283,083행", "v": "", "vl": ""}, {"id": "104", "t": "대구 소재 기업 개황·주요 재무지표(전자공시)", "a": "금융감독원", "f": "재무 2023~2025 · 개황 2026.12 조회", "st": "정기 갱신", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "금융감독원 전자공시시스템(OpenDART) 대구 소재 기업 1,367곳 개황 · 상장사 등 61곳 3개년 주요 재무지표", "h_": "API(자동 조회)", "y": "월(개황)·연(재무)", "z": "파일 10개 · 1.79 MB", "r": "6,544행", "v": "", "vl": ""}, {"id": "105", "t": "대구시 산업정책 자료", "a": "대구광역시", "f": "2025", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구시 산업정책 자료 (지역공약, 행정사무감사 업무보고, 기업지원 통합가이드, 투자유치 가이드북 등)", "h_": "파일 내려받기", "y": "발간본", "z": "파일 4개 · 97.26 MB", "r": "", "v": "", "vl": ""}, {"id": "106", "t": "로봇 산업 실태조사·이슈 리포트", "a": "한국로봇산업진흥원", "f": "2023.12~2026.03 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "한국로봇산업진흥원 로봇산업 실태조사 보고서·로봇·피지컬 AI 이슈 리포트", "h_": "파일 내려받기", "y": "발간본", "z": "파일 8개 · 60.40 MB", "r": "", "v": "", "vl": ""}, {"id": "107", "t": "반도체 산업 자료", "a": "대구정책연구원 등", "f": "2020~2025.10", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구경북 반도체 벨트 전략 정책브리프 등 반도체 산업 관련 문헌", "h_": "파일 내려받기", "y": "-", "z": "파일 12개 · 22.25 MB", "r": "", "v": "", "vl": ""}, {"id": "108", "t": "반도체 입지 판정 원자료(전력·용수·생산 통계)", "a": "여러 기관(통계청·한국전력공사·한국전력거래소 등)", "f": "2002~2040", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "국가통계포털·한국전력·전력거래소·산업통상자원부 등 전력·용수·하수도·소재부품 생산 통계 모음 (반도체 입지 판정용 원자료)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 79개 · 69.04 MB", "r": "178,004행", "v": "", "vl": ""}, {"id": "109", "t": "산업 공간전략 연구 문헌", "a": "대구정책연구원 등", "f": "2023~2025.12 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구 산업 공간전략 정책브리프·연구보고서 (신공항 연계 산업 공간 구상, 대구 공간구조 혁신모델, 산업단지 고도화 등)", "h_": "파일 내려받기", "y": "발간본", "z": "파일 7개 · 198.50 MB", "r": "", "v": "", "vl": ""}, {"id": "110", "t": "산업경쟁력 연구 문헌", "a": "대구정책연구원 등", "f": "2021~2022.09 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구 신성장산업 경쟁력·특허 현황 등 산업경쟁력 분석 연구보고서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 3개 · 216.13 MB", "r": "", "v": "", "vl": ""}, {"id": "111", "t": "산업구조 연구 문헌", "a": "대구정책연구원 등", "f": "2022.04~2025.08 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구 기계산업 정책 방향·신산업 육성 전략 등 산업구조 연구보고서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 4개 · 122.19 MB", "r": "", "v": "", "vl": ""}, {"id": "112", "t": "산업단지 현황 통계", "a": "한국산업단지공단", "f": "2013~2026 (최신 통계 2025.09 기준)", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "한국산업단지공단 전국·시도별 산업단지 현황(입주업체·가동·고용 등) 분기 통계", "h_": "파일 내려받기", "y": "분기", "z": "파일 21개 · 8.56 MB", "r": "61,106행", "v": "", "vl": ""}, {"id": "113", "t": "의료기기·첨단의료 산업 자료", "a": "케이메디허브(대구경북첨단의료산업진흥재단)", "f": "2025.07~2026.05 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "케이메디허브 의료기기·바이오 산업 자료 (연구성과 연차보고서, 연차보고서, 보도자료 등)", "h_": "파일 내려받기", "y": "발간본", "z": "파일 9개 · 133.04 MB", "r": "", "v": "", "vl": ""}, {"id": "114", "t": "지역 정보통신·디지털 산업 실태조사", "a": "대구디지털혁신진흥원", "f": "2024.01~2025.04 발간", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "대구디지털혁신진흥원 지역 정보보안·IT/SW·디지털 산업 실태조사 보고서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 5개 · 39.31 MB", "r": "", "v": "", "vl": ""}, {"id": "115", "t": "한국은행 산업연관표", "a": "한국은행", "f": "2014~2020", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "한국은행 경제통계시스템(ECOS) 산업연관표 (산업 간 생산·부가가치 파급효과 분석)", "h_": "API(자동 조회)", "y": "5년", "z": "파일 7개 · 62.33 MB", "r": "147행", "v": "", "vl": ""}, {"id": "116", "t": "한국은행 산업연관표(2020년 표)", "a": "한국은행", "f": "2020", "st": "수집 완료", "g": "산업·상권", "gc": "산업·상권", "m": "산업", "d": "한국은행 2020년 산업연관표 정리본", "h_": "파일 내려받기", "y": "5년", "z": "파일 1개 · 3.97 KB", "r": "33행", "v": "", "vl": ""}, {"id": "117", "t": "사업체·고용·통근 통계(대구, 8개 표)", "a": "국가데이터처(옛 통계청)·대구광역시", "f": "2020~2026 (표별 상이)", "st": "정기 갱신", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "고용·통근", "d": "국가통계포털 전국사업체조사 3표 · 경제총조사 읍면동 1표 · 지역별고용조사 2표 · 인구총조사 통근·통학 이동(OD) 2표", "h_": "API(자동 조회)", "y": "연·반기·5년", "z": "파일 17개 · 39.22 MB", "r": "187,047행", "v": "", "vl": ""}, {"id": "118", "t": "대구시 서비스인구 통계", "a": "대구광역시", "f": "2017~2025", "st": "수집 완료", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "생활·유동인구", "d": "대구시 빅데이터 플랫폼 서비스인구(생활인구) 통계", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 42개 · 19.17 MB", "r": "18,252행", "v": "", "vl": ""}, {"id": "119", "t": "동성로 유동인구·매출(대구시·대구교통공사)", "a": "대구광역시·대구교통공사", "f": "2017.01~2026.10", "st": "수집 완료", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "생활·유동인구", "d": "대구시 빅데이터 플랫폼·대구교통공사 동성로 유동인구·매출 자료", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 7개 · 367.14 KB", "r": "1,564행", "v": "", "vl": ""}, {"id": "120", "t": "대구 중구 주민등록 인구", "a": "행정안전부", "f": "2026.08 기준", "st": "수집 완료", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "인구 및 가구", "d": "행정안전부 주민등록 인구 통계 대구 중구 자료", "h_": "파일 내려받기", "y": "월", "z": "파일 4개 · 340.33 KB", "r": "2,681행", "v": "", "vl": ""}, {"id": "121", "t": "시군구별 인구(국가통계포털)", "a": "통계청", "f": "2024.12 기준", "st": "수집 완료", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "인구 및 가구", "d": "국가통계포털 시군구별 인구 통계", "h_": "-", "y": "월", "z": "파일 2개 · 6.51 KB", "r": "96행", "v": "", "vl": ""}, {"id": "122", "t": "인구·가구 통계(종전부지 검토용)", "a": "통계청", "f": "2016~2025 · 장래추계 2025~2052", "st": "수집 완료", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "인구 및 가구", "d": "국가통계포털 주민등록인구(성·연령)·세대수·평균 가구원 수·대구 장래인구추계", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 8개 · 2.91 MB", "r": "3,308행", "v": "", "vl": ""}, {"id": "123", "t": "인구·세대·인구이동 통계(월 1회 자동 수집)", "a": "통계청", "f": "2026.11.11~ 매월 수집", "st": "정기 갱신", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "인구 및 가구", "d": "국가통계포털 인구·세대·인구이동 통계 매월 자동 수집·누적 자료", "h_": "API(자동 조회)", "y": "매월", "z": "파일 40개 · 2.67 MB", "r": "3,537행", "v": "", "vl": ""}, {"id": "124", "t": "주민등록 인구·세대(시군구·법정동·행정동·통반)", "a": "행정안전부", "f": "2022.09~2026.09", "st": "수집 완료", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "인구 및 가구", "d": "행정안전부 주민등록 인구·세대수 시군구~통·반 단위 정리 자료 (작은 지역 단위 인구 변화 확인)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 4개 · 153.68 MB", "r": "1,264,090행", "v": "", "vl": ""}, {"id": "125", "t": "통계청 마이크로데이터(인구주택총조사 등)", "a": "통계청", "f": "2000~2026", "st": "수집 완료", "g": "인구·생활인구", "gc": "인구·생활인구", "m": "인구 및 가구", "d": "통계청 마이크로데이터 서비스(MDIS) 인구주택총조사·지역별고용조사·경제활동인구조사 원자료", "h_": "신청·승인 후 제공", "y": "수시(신청형)", "z": "파일 10개 · 237.50 KB", "r": "1,639행", "v": "", "vl": ""}, {"id": "126", "t": "공항 운영비 자료", "a": "제공기관 미표기", "f": "-", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "교통", "d": "공항 운영비 관련 자료 목록 (단일 표)", "h_": "파일 내려받기", "y": "-", "z": "파일 1개 · 7.09 KB", "r": "", "v": "", "vl": ""}, {"id": "127", "t": "공항·교통 연구 문헌", "a": "한국교통연구원", "f": "2005~2024.01 발간", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "교통", "d": "한국교통연구원 지방공항 운영체계·경제적 파급효과 지침·항공소음 모니터링 지침·공항부문 투자평가 지침 등", "h_": "파일 내려받기", "y": "발간본", "z": "파일 6개 · 36.26 MB", "r": "", "v": "", "vl": ""}, {"id": "128", "t": "국가교통 데이터베이스 교통분석 자료", "a": "한국교통연구원", "f": "2000~2035", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "교통", "d": "한국교통연구원 국가교통DB(KTDB) 교통 수요 분석용 자료 (기준·장래 연도 포함)", "h_": "신청·승인 후 제공", "y": "수시(신청형)", "z": "파일 156개 · 404.59 MB", "r": "4,219,642행", "v": "", "vl": ""}, {"id": "129", "t": "국가교통 데이터베이스 교통분석 자료(2001~2050 판)", "a": "한국교통연구원", "f": "2001~2050", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "교통", "d": "한국교통연구원 국가교통DB 교통분석 자료 (기준·장래 연도 2001~2050)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 52개 · 1.79 GB", "r": "", "v": "", "vl": ""}, {"id": "130", "t": "대구 도시철도 역별 승하차 인원", "a": "대구교통공사", "f": "2019.01~2026.09", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "교통", "d": "대구교통공사 도시철도 역별 승하차 인원 (역세권 이용량·유동 흐름 파악)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 111.96 MB", "r": "591,146행", "v": "", "vl": ""}, {"id": "131", "t": "한국교통연구원 문헌 원자료", "a": "한국교통연구원", "f": "2005~2024", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "교통", "d": "한국교통연구원 문헌 원자료 묶음", "h_": "파일 내려받기", "y": "-", "z": "파일 5개 · 4.55 KB", "r": "", "v": "", "vl": ""}, {"id": "132", "t": "항공 통계", "a": "제공기관 미표기", "f": "-", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "교통", "d": "항공 통계 자료 목록 (단일 표)", "h_": "파일 내려받기", "y": "-", "z": "파일 1개 · 6.76 KB", "r": "", "v": "", "vl": ""}, {"id": "133", "t": "기초생활 인프라 공간자료(대구)", "a": "국토교통부", "f": "2015", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "기반시설", "d": "국토교통부 기초생활 인프라(생활 편의시설) 공간자료 대구 자료", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 121개 · 186.29 MB", "r": "12,951행", "v": "", "vl": ""}, {"id": "134", "t": "도시공원 정보(대구)", "a": "공공데이터포털(표준데이터)", "f": "2025.08~2026.09", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "기반시설", "d": "공공데이터포털 표준데이터 대구 도시공원 위치·면적 등 정보 (공원 접근성 분석)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 164.17 KB", "r": "660행", "v": "", "vl": ""}, {"id": "135", "t": "상수도·전력·하수처리 통계(대구)", "a": "통계청", "f": "2026.07 기준", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "기반시설", "d": "국가통계포털 대구 상수도 정수시설·보급현황·용도별 판매전력량·하수처리장 통계", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 8개 · 138.84 KB", "r": "220행", "v": "", "vl": ""}, {"id": "136", "t": "생활 SOC 시설 현황(대구 전역)", "a": "공공데이터포털(여러 기관)", "f": "2022.10~2026.09", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "기반시설", "d": "공공데이터포털 등 수집 도서관·공원 등 생활 사회기반시설 위치·현황·용도지역 자료 (시설 접근성 분석)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 135개 · 397.70 MB", "r": "593,827행", "v": "", "vl": ""}, {"id": "137", "t": "전력·용수 공급 자료(한국전력·한국수자원공사)", "a": "한국전력공사·한국수자원공사", "f": "2024.05", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "기반시설", "d": "한국전력공사 지역별 공급 가능 변전소 정보·전력 사용량, 한국수자원공사 용수 공급·댐 운영 자료", "h_": "파일 내려받기", "y": "-", "z": "파일 6개 · 247.41 KB", "r": "4,755행", "v": "", "vl": ""}, {"id": "138", "t": "초·중·고등학교 위치(대구)", "a": "공공데이터포털(표준데이터)", "f": "2026.10 기준", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "기반시설", "d": "공공데이터포털 표준데이터 대구 초·중·고등학교 위치 자료 (학교 접근성 분석)", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 148.89 KB", "r": "455행", "v": "", "vl": ""}, {"id": "139", "t": "통합 생활서비스 시설 위치 자료(대구, 시범판)", "a": "행정안전부·교육부·문화체육관광부·국토교통부·소방청·경찰청·대구시·구군, 오픈스트리트맵", "f": "2021.10~2026.07", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "기반시설", "d": "행정안전부·교육부·문화체육관광부·국토교통부·소방청·경찰청·대구시·구·군·오픈스트리트맵 공공 서비스 시설 위치 대구 통합본", "h_": "파일 내려받기", "y": "수시", "z": "파일 86개 · 46.33 MB", "r": "98,707행", "v": "", "vl": ""}, {"id": "140", "t": "군 소음대책 기본계획·소음 피해 현황", "a": "국방부", "f": "2026.01~2026.05 · 계획기간 2026~2030", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "환경", "d": "국방부 소음대책 기본계획 지침·기본계획(2026~2030)·대구시 군공항 소음피해 현황 통계", "h_": "파일 내려받기", "y": "발간본", "z": "파일 6개 · 2.41 MB", "r": "43행", "v": "", "vl": ""}, {"id": "141", "t": "에너지 전환·소형모듈원전(SMR) 문헌", "a": "제공기관 미표기", "f": "2024.08 발간", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "환경", "d": "에너지 전환·소형모듈원전(SMR) 이슈 보고서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 1개 · 10.03 MB", "r": "", "v": "", "vl": ""}, {"id": "142", "t": "토양정화업 등록 현황", "a": "환경부", "f": "2010~2029", "st": "수집 완료", "g": "기반시설·교통·환경", "gc": "기반시설·교통·환경", "m": "환경", "d": "환경부 토양지하수정보시스템 토양정화업 등록 현황", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 22개 · 5.05 MB", "r": "1,084행", "v": "", "vl": ""}, {"id": "143", "t": "공항 이전·후적지 개발 비교사례", "a": "대구광역시", "f": "2022", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "개발사업", "d": "비교사례 자료 (마곡(김포공항 후적지), 광주 군공항 이전, 덴버·뮌헨공항 이전, 홍콩 카이탁 재개발, 서대구역세권 등)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 9개 · 12.50 MB", "r": "", "v": "", "vl": ""}, {"id": "144", "t": "구별 정비사업 현황(동구·서구·남구)", "a": "대구 동구·서구·남구", "f": "2019~2026", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "개발사업", "d": "대구 동구·서구·남구 공개 정비사업 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 3개 · 54.97 KB", "r": "361행", "v": "", "vl": ""}, {"id": "145", "t": "군공항(K-2) 종전부지 개발 관련 발간·보고 자료", "a": "대구광역시", "f": "2022.07~2025.06", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "개발사업", "d": "대구광역시 군공항 종전부지 개발 관련 발간·보고 자료 (협의면제 검토·마스터플랜·재무성 검토 문서·부속 표)", "h_": "파일 내려받기", "y": "발간본", "z": "파일 52개 · 535.23 MB", "r": "39,539행", "v": "", "vl": ""}, {"id": "146", "t": "군위 스카이시티 조성사업 추진상황 보고", "a": "대구광역시", "f": "2026.05 보고", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "개발사업", "d": "군위 스카이시티 조성사업 추진상황 보고 문서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 1개 · 3.44 MB", "r": "", "v": "", "vl": ""}, {"id": "147", "t": "대구 정비사업 추진 현황", "a": "대구광역시", "f": "2022.01~2026.09", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "개발사업", "d": "대구광역시 공개 재개발·재건축 등 정비사업 추진 현황", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 1개 · 3.25 MB", "r": "12,557행", "v": "", "vl": ""}, {"id": "148", "t": "대구시 정비·주택 고시 게시판 자료", "a": "대구광역시", "f": "2009~2040 (계획 포함)", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "개발사업", "d": "대구시 홈페이지 게시 자료 (건축허가·착공 현황, 도시계획 소식, 소규모주택정비·주택건설사업 추진현황, 도시기본계획, 주택통계연감 등)", "h_": "웹 화면 수집", "y": "월", "z": "파일 4,203개 · 2.77 GB", "r": "300,158행", "v": "", "vl": ""}, {"id": "149", "t": "도시정비과 정비·소규모 정비사업 목록", "a": "대구광역시(도시정비과)", "f": "2026.12 기준", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "개발사업", "d": "대구광역시 도시정비과 정비사업·소규모 정비사업 목록 (정비사업 추진 현황 파악)", "h_": "파일 내려받기", "y": "-", "z": "파일 3개 · 114.52 KB", "r": "", "v": "", "vl": ""}, {"id": "150", "t": "도시쇠퇴 진단 등급(시군구·읍면동·집계구)", "a": "국토교통부", "f": "2000~2025 (단위별 상이)", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "도시재생", "d": "국토교통부 도시쇠퇴 진단 결과 등급 시군구·읍면동·집계구 단위 모음", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 38개 · 20.87 MB", "r": "162,830행", "v": "", "vl": ""}, {"id": "151", "t": "도시쇠퇴 진단 지표(시군구·읍면동·집계구)", "a": "국토교통부", "f": "2000~2025 (단위별 상이)", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "도시재생", "d": "국토교통부 도시쇠퇴 진단 지표(인구·산업·건축물 노후도 등) 시군구·읍면동·집계구 단위 모음", "h_": "API(자동 조회)", "y": "월(항목별 상이)", "z": "파일 34개 · 16.77 MB", "r": "134,107행", "v": "", "vl": ""}, {"id": "152", "t": "관련 법령 원문(공항·재정·국유재산 등)", "a": "법제처", "f": "-", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "법제처 국가법령정보 법령 원문 (공항시설법, 군공항 이전 특별법, 대구경북통합신공항 특별법, 국가재정법·지방재정법·국유재산법)", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 8개 · 1.43 MB", "r": "", "v": "", "vl": ""}, {"id": "153", "t": "국가균형성장 추진전략·지역공약 참고 원문", "a": "정부(국가균형성장 추진전략) 등", "f": "2026.07 수집", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "「5극3특 국가균형성장 추진전략」 인쇄본·지역공약 관련 언론 원문·공약 원문 수집 자료", "h_": "파일 내려받기", "y": "발간본", "z": "파일 4개 · 11.57 MB", "r": "", "v": "", "vl": ""}, {"id": "154", "t": "국가정책 문서", "a": "정부 관계부처·한국과학기술기획평가원 등", "f": "2024~2026", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "정부·관계부처·한국과학기술기획평가원·항공안전기술원 등 국가정책 문서", "h_": "파일 내려받기", "y": "-", "z": "파일 9개 · 35.29 MB", "r": "", "v": "", "vl": ""}, {"id": "155", "t": "국토정책 브리프(국토연구원)", "a": "국토연구원", "f": "2026.03~2026.05 발간", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "국토연구원 국토정책 브리프 (제1056~1061호)", "h_": "파일 내려받기", "y": "수시(새 호 발간)", "z": "파일 6개 · 19.85 MB", "r": "", "v": "", "vl": ""}, {"id": "156", "t": "근현대문화유산지구 지구단위계획 가이드라인", "a": "국가유산청(근대역사문화공간 활성화 사업 주관)", "f": "2026.06 (최종본)", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "근대역사문화공간 활성화 사업 개편 안내 · 근현대문화유산지구 지구단위계획 수립 가이드라인·디자인 가이드", "h_": "파일 내려받기", "y": "-", "z": "파일 3개 · 109.91 MB", "r": "", "v": "", "vl": ""}, {"id": "157", "t": "농어촌 취약지역 생활여건 개조사업 지침", "a": "농림축산식품부(사업 주관)", "f": "2024~2025", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "농어촌 취약지역 생활여건 개조사업 지침서(2024)·가이드라인(2025)", "h_": "파일 내려받기", "y": "-", "z": "파일 9개 · 19.41 MB", "r": "", "v": "", "vl": ""}, {"id": "158", "t": "농촌 빈집정비 지원사업 지침", "a": "농림축산식품부(사업 주관)", "f": "2027년도 사업", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "농촌 빈집정비 지원사업 시행지침·신청서류·사업 공고문", "h_": "파일 내려받기", "y": "-", "z": "파일 5개 · 8.87 MB", "r": "", "v": "", "vl": ""}, {"id": "159", "t": "대구 도시기본계획·도시브랜드 기본계획", "a": "대구광역시", "f": "2024.12 등", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "2040 대구 도시기본계획(안)·대구 도시브랜드 기본계획(2025~2028) 문서", "h_": "파일 내려받기", "y": "-", "z": "파일 2개 · 168.97 MB", "r": "", "v": "", "vl": ""}, {"id": "160", "t": "대구 시정 현황 자료", "a": "대구광역시", "f": "2024.12~2025 발간", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "대구시 시정백서(2024)·시정성과집·시정현황(2025)·보도자료 원문", "h_": "파일 내려받기", "y": "발간본", "z": "파일 15개 · 142.67 MB", "r": "1,378행", "v": "", "vl": ""}, {"id": "161", "t": "사업 평가 지침·방법론 문서", "a": "한국교통연구원·한국개발연구원·기획재정부·행정안전부", "f": "2005~2024", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "평가 기준 문서 (한국교통연구원 공항 방법론, 한국개발연구원 예비타당성 지침, 기획재정부 총사업비 지침, 행정안전부 지방재정 매뉴얼, 국정과제 등)", "h_": "파일 내려받기", "y": "-", "z": "파일 21개 · 896.41 KB", "r": "", "v": "", "vl": ""}, {"id": "162", "t": "세계보건기구 보고서", "a": "세계보건기구(WHO)", "f": "2025.05 발간", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "세계보건기구(WHO) 발간 보고서", "h_": "파일 내려받기", "y": "발간본", "z": "파일 1개 · 5.65 MB", "r": "", "v": "", "vl": ""}, {"id": "163", "t": "언론보도 모니터링(대구 건축·주택 분야)", "a": "언론 보도(뉴스 검색·RSS)", "f": "2026.10~ (매시간 갱신)", "st": "정기 갱신", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "대구 건축·주택 분야 관련 언론 기사·이슈 게재일별 목록", "h_": "웹 화면 수집", "y": "매시간", "z": "파일 561개 · 150.35 MB", "r": "3,930행", "v": "", "vl": ""}, {"id": "164", "t": "예비타당성·타당성 조사 문서", "a": "한국개발연구원·국토연구원", "f": "2024", "st": "수집 완료", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·계획", "d": "한국개발연구원·국토연구원 예비타당성·타당성 조사 관련 문서", "h_": "파일 내려받기", "y": "-", "z": "파일 5개 · 11.11 MB", "r": "", "v": "", "vl": ""}, {"id": "165", "t": "창업·기업지원 사업 공고 누적(K-Startup·기업마당 등)", "a": "중소벤처기업부·창업진흥원·대구광역시·국토교통부", "f": "2009.06~2026.12", "st": "정기 갱신", "g": "정책·계획·개발사업", "gc": "정책·계획·개발사업", "m": "정책·공모", "d": "K-Startup·기업마당·재정 정보 포털·국토교통부 보도 RSS 사업 공고 통합 32,028건 (대구 관련 1,482건 · 비수도권 6,168건)", "h_": "API·웹 화면 수집", "y": "매일", "z": "파일 8개 · 53.07 MB", "r": "64,161행", "v": "", "vl": ""}, {"id": "166", "t": "미국 금리", "a": "미국 연방준비제도", "f": "1954.07~2026.10", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "거시경제", "d": "미국 연방준비제도 경제통계(FRED) 미국 금리 시계열", "h_": "API(자동 조회)", "y": "월", "z": "파일 3개 · 2.32 MB", "r": "17,779행", "v": "", "vl": ""}, {"id": "167", "t": "외부 경제 논평(개인 블로그)", "a": "개인 블로그(메르)", "f": "2026.08 게시", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "거시경제", "d": "개인 경제 블로그(메르) 경제·산업 논평 글 원문 (공식 통계 아닌 참고용 논평)", "h_": "파일 내려받기", "y": "발간본", "z": "파일 25개 · 131.19 MB", "r": "", "v": "", "vl": ""}, {"id": "168", "t": "한국은행 주택금리·거시경제 통계", "a": "한국은행", "f": "1964.05~2026.10", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "거시경제", "d": "한국은행 경제통계시스템(ECOS) 주택담보대출 금리·거시경제 지표 시계열", "h_": "API(자동 조회)", "y": "월", "z": "파일 19개 · 6.78 MB", "r": "59,904행", "v": "", "vl": ""}, {"id": "169", "t": "금리·대출 통계(영업일 자동 수집)", "a": "한국은행", "f": "2026.11.11~ 영업일 수집", "st": "정기 갱신", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "금융", "d": "한국은행 경제통계시스템(ECOS) 금리·대출 통계 영업일별 자동 수집·누적 자료", "h_": "API(자동 조회)", "y": "영업일", "z": "파일 247개 · 1.27 MB", "r": "305행", "v": "", "vl": ""}, {"id": "170", "t": "금융감독원 금융통계(금융기관 대출·연체 등)", "a": "금융감독원", "f": "2008.03~2026.06", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "금융", "d": "금융감독원 금융통계정보시스템(FISIS) 금융기관 통계", "h_": "API(자동 조회)", "y": "월", "z": "파일 3개 · 8.24 MB", "r": "50,966행", "v": "", "vl": ""}, {"id": "171", "t": "금융위원회 가계대출 행정지도 목록", "a": "금융위원회", "f": "2015.03~2026.06", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "금융", "d": "금융위원회 행정지도(가계대출 관련) 예고·시행 목록·원본 응답", "h_": "-", "y": "-", "z": "파일 201개 · 21.60 MB", "r": "1,359행", "v": "", "vl": ""}, {"id": "172", "t": "주택금융 금리·연체율", "a": "은행연합회·금융감독원 등 여러 기관", "f": "~2026.12", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "금융", "d": "주택금융 자료 (은행연합회 주택담보대출 금리 공시, 금융감독원 연체율, 주택도시보증공사 보증통계, 전세사기 피해 결정 보도자료 등)", "h_": "API(자동 조회)", "y": "월", "z": "파일 1,534개 · 709.27 MB", "r": "69,933행", "v": "", "vl": ""}, {"id": "173", "t": "주택금융 통계(한국주택금융공사)", "a": "한국주택금융공사", "f": "2004~2026.09", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "금융", "d": "한국주택금융공사 주택금융통계시스템(HOUSTAT) 주택금융·주택구입부담 통계", "h_": "API(자동 조회)", "y": "월", "z": "파일 11개 · 378.91 KB", "r": "2,372행", "v": "", "vl": ""}, {"id": "174", "t": "조세부담률·지방세 통계", "a": "통계청·행정안전부", "f": "2022", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "재정·투자", "d": "국가통계포털·행정안전부 조세부담률·지방세통계연감 자료·마곡 고시문", "h_": "파일 내려받기", "y": "1회 수집(시점 고정)", "z": "파일 6개 · 18.80 MB", "r": "1,124행", "v": "", "vl": ""}, {"id": "175", "t": "지방재정365 세부사업별 세출 현황(대구 본청·9개 구·군)", "a": "행정안전부(지방재정365)", "f": "2023~2025 회계연도", "st": "정기 갱신", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "재정·투자", "d": "대구시 본청·9개 구·군 세부사업별 세출 43,885건 (2023년 14,897 · 2024년 14,400 · 2025년 14,588)", "h_": "API(자동 조회)", "y": "연(회계연도 확정)", "z": "파일 15개 · 15.64 MB", "r": "58,049행", "v": "", "vl": ""}, {"id": "176", "t": "지방재정·투자심사 자료", "a": "대구광역시·행정안전부", "f": "2022~2030", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "재정·투자", "d": "대구시 재정 자료·행정안전부 지방재정 투자심사 관련 자료", "h_": "파일 내려받기", "y": "-", "z": "파일 26개 · 84.93 MB", "r": "66행", "v": "", "vl": ""}, {"id": "177", "t": "총사업비 관리 지침", "a": "기획재정부", "f": "-", "st": "수집 완료", "g": "금융·재정·거시경제", "gc": "금융·재정·거시경제", "m": "재정·투자", "d": "기획재정부 총사업비 관리 관련 문서", "h_": "파일 내려받기", "y": "-", "z": "파일 3개 · 1.91 MB", "r": "", "v": "", "vl": ""}]};</script>
+<script>
+(function(){
+var D=window.__D,items=D.items,cur='',idx=-1,shown=[];
+var ls=document.getElementById('ls'),q=document.getElementById('q'),cnt=document.getElementById('cnt');
+var s1=document.getElementById('s1'),s2=document.getElementById('s2');
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function hay(it){return (it._h||(it._h=[it.id,it.t,it.a,it.f,it.st,it.g,it.m||'',it.d||'',it.h_||'',it.vl||''].join(' ').toLowerCase()))}
+function render(){
+ var words=q.value.toLowerCase().split(/\s+/).filter(Boolean),a=s1?s1.value:'',b=s2?s2.value:'';
+ shown=items.filter(function(it){if(cur&&it.gc!==cur)return false;if(a&&it[D.f1]!==a)return false;if(b&&it[D.f2]!==b)return false;
+  var h=hay(it);for(var i=0;i<words.length;i++)if(h.indexOf(words[i])<0)return false;return true;});
+ var out=[],lastG=null;
+ shown.forEach(function(it,i){
+  if(it.g!==lastG){lastG=it.g;var gn=shown.filter(function(x){return x.g===it.g}).length;out.push('<div class="gh">'+esc((it.p?it.p+' · ':'')+it.g)+' <small>'+gn+'건</small></div>');}
+  var tg=[];if(it.st)tg.push('<span class="tg'+(/운영|정기|확정|접수/.test(it.st)?' op':'')+'">'+esc(it.st)+'</span>');if(it.vl)tg.push('<span class="tg v">'+esc(it.vl)+'</span>');
+  out.push('<button type="button" class="mc" data-i="'+i+'"><span class="h"><span class="id">'+esc(it.id)+'</span>'+tg.join('')+'</span><span class="t">'+esc(it.t)+'</span><span class="m">'+esc([it.a,D.code==='01-04'?it.f:'',D.code!=='01-04'?it.f:''].filter(Boolean).join(' · '))+'</span>'+(it.d?'<span class="m2">'+esc(it.d)+'</span>':'')+'</button>');
+ });
+ ls.innerHTML=out.join('')||'<div class="empty">조건에 맞는 항목 없음</div>';
+ cnt.textContent=shown.length+'건 / 전체 '+items.length+'건';
+ [].forEach.call(document.querySelectorAll('#chips button'),function(c){c.classList.toggle('on',c.getAttribute('data-c')===cur)});
+}
+ls.addEventListener('click',function(e){var b=e.target.closest('.mc');if(b)open(+b.getAttribute('data-i'),true)});
+document.getElementById('chips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cur=b.getAttribute('data-c');render();b.scrollIntoView({inline:'center',block:'nearest'});window.scrollTo(0,0);});
+q.addEventListener('input',render);if(s1)s1.onchange=render;if(s2)s2.onchange=render;
+document.getElementById('clr').onclick=function(){q.value='';cur='';if(s1)s1.value='';if(s2)s2.value='';render();};
+// 바텀시트
+var sh=document.getElementById('sh'),bd=sh.querySelector('.bd'),tt=sh.querySelector('.ph b'),pc=sh.querySelector('.ph a'),pv=document.getElementById('pv'),nx=document.getElementById('nx');
+function body(it){
+ if(D.code==='01-04'){var f=[['자료명',it.t],['분류',it.g+(it.m?' · '+it.m:'')],['제공기관(관할)',it.a],['대상기간·기준시점',it.f],['핵심 내용',it.d],['수집 방식',it.h_],['갱신 주기',it.y],['수집 상태',it.st],['규모',it.z],['행 수',it.r]];
+  return '<div class="dg"><h2>'+esc(it.t)+'</h2><dl>'+f.filter(function(x){return x[1]&&x[1]!=='-'}).map(function(x){return '<div><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>'}).join('')+'</dl></div>';}
+ return it.h;
+}
+function open(i,push){idx=i;var it=shown[i];if(!it)return;tt.textContent=it.id+' '+it.t;bd.innerHTML=body(it);bd.scrollTop=0;
+ if(it.url){pc.href=it.url;pc.style.display='';}else pc.style.display='none';
+ pv.disabled=i<=0;nx.disabled=i>=shown.length-1;
+ [].forEach.call(bd.querySelectorAll('video'),function(v){v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');});
+ if(!sh.classList.contains('on')){sh.classList.add('on');document.body.style.overflow='hidden';if(push&&history.pushState)history.pushState({sh:1},'');}}
+function close(back){sh.classList.remove('on');document.body.style.overflow='';bd.innerHTML='';if(back&&history.state&&history.state.sh)history.back();}
+sh.querySelector('.bk').onclick=sh.querySelector('.ph button').onclick=function(){close(true)};
+pv.onclick=function(){open(idx-1)};nx.onclick=function(){open(idx+1)};
+window.addEventListener('popstate',function(){if(sh.classList.contains('on'))close(false)});
+window.yt=function(b){var m=b.parentNode,id=m.getAttribute('data-yt');m.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="공식 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0"></iframe>';};
+render();window.__mlist={total:items.length,shown:function(){return shown.length},open:open,close:close};
+})();
+</script>
+</body></html>

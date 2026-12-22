@@ -1,0 +1,331 @@
+bc39b286ce0828a963be765f7f607342dc3c9193f17af67af432a630149c192f  index.html
+f51eff92ba0234cd4dadb0700ac5e13d0211ca6d68c6e4b9d69cb10742a62b46  사례 영상(89개)/OV-감리-004_Sundt - 자율 드론으로 현장 점검 시간 90퍼센트 단축.jpg
+e67ae95483d6c54c5fb28f3ffd9576d0643b1028b1fd3dad99071c9b97c047ff  사례 영상(89개)/OV-감리-004_Sundt - 자율 드론으로 현장 점검 시간 90퍼센트 단축.mp4
+3dfc8572f6d7debd8490c6faafea4a42c12b585cc57e6a13edc3655066988ffa  사례 영상(89개)/OV-감리-005_스윈어턴 - 4족 로봇 스캔+AI로 공정 진척·오차 확인.jpg
+e83f2e1a6b3b86eeeebe8e9336f198035d463bad923567db2226f3f866b37a37  사례 영상(89개)/OV-감리-005_스윈어턴 - 4족 로봇 스캔+AI로 공정 진척·오차 확인.mp4
+6a9a2cb58487a4d56dba33072ff8cfac09b0937c3997ca897692fe90db09b063  사례 영상(89개)/OV-감리-006_OpenSpace - 걷기만 하면 현장 360도 기록.jpg
+c6568f8f3b43e4a37c88e388e2cfe4ca8d82623e8eabdd81b04d59a07c131052  사례 영상(89개)/OV-감리-006_OpenSpace - 걷기만 하면 현장 360도 기록.mp4
+67aad77f8969a94045e90a194a811b29b3ce4ef638de24d01fd2249bf58b1160  사례 영상(89개)/OV-감리-007_포메로 - Spot 로봇이 주 5천 장 현장 자동 촬영.jpg
+d6161be981214740766260f4808ac73db64165dc3058bdfd03f6b5bb521ad7bb  사례 영상(89개)/OV-감리-007_포메로 - Spot 로봇이 주 5천 장 현장 자동 촬영.mp4
+0983541e7fe8eecb52eddda9fce4e38d224a4964ab7e1c7b1d1c2467bc7430c6  사례 영상(89개)/OV-기획-003_Niantic Spatial - 드론 영상으로 디지털트윈.jpg
+2cc60c7de26895d71c784c0680eb3fab5f570f456fcc81e812000ec4e9630985  사례 영상(89개)/OV-기획-003_Niantic Spatial - 드론 영상으로 디지털트윈.mp4
+23de5a5e5a5ae3c1f83424a3f285ea722e8b89cbc247c269d9f3adc670a96532  사례 영상(89개)/OV-기획-005_GeoLibre - 브라우저에서 CityGML 직접 읽기.jpg
+acbb3f7ad6bdc0e4e3086923e5d6d60d2f365ed304bf53b016475faf9510e11f  사례 영상(89개)/OV-기획-005_GeoLibre - 브라우저에서 CityGML 직접 읽기.mp4
+7e92c95bce7fd2296b2bf14f14b05eeacc8bf3a23cd2e6f6508faa233d92b6b9  사례 영상(89개)/OV-기획-007_TestFit - 부지 타당성 검토 3-4주-10분.jpg
+f40597be597a86c5c32a56e56ab1f9c6ca2ac683cd25a09c497926ecfecec3bf  사례 영상(89개)/OV-기획-007_TestFit - 부지 타당성 검토 3-4주-10분.mp4
+796ba26a242dc9a61367b47e6d5f57922e53f884476c1f3ec5e2d6b6ce412db5  사례 영상(89개)/OV-기획-008_Archistar - AI 부지 탐색·개발 가능성 평가.jpg
+8ce1a8889a2fda6e46d7f357665d75469bbbb53116c6a03016bfd7bc1a526a3e  사례 영상(89개)/OV-기획-008_Archistar - AI 부지 탐색·개발 가능성 평가.mp4
+d7c9434838284e445cec0ada3ce05433a7c9faf1ee7f46fbe86a2e31ed3db778  사례 영상(89개)/OV-기획-009_오토데스크 Forma - 기획 단계 실시간 환경 분석.jpg
+20c48805b903212b20f195950f29a7163e6f3e7471fa13ffc400acfd2b2a660b  사례 영상(89개)/OV-기획-009_오토데스크 Forma - 기획 단계 실시간 환경 분석.mp4
+1b4d81db6a1521f468e8de0516fa593a73ac863526f7368dff2b70b63a85c916  사례 영상(89개)/OV-설계-004_Arent - 채팅 지시로 Revit 조작을 대행하는 AI.jpg
+b216d9ab13a291aa6d9e824900c7ce982c791027410c92765a7e3c344fd8145b  사례 영상(89개)/OV-설계-004_Arent - 채팅 지시로 Revit 조작을 대행하는 AI.mp4
+0099b3cb60c0239475c44b5b00b896844feb8faabb07978cc1e9edc39461851b  사례 영상(89개)/OV-설계-013_KIWARI - 손그림 한 장에서 BIM 모델 생성.jpg
+9e91d7d65779397497c8fac944f125b6f1f3bb9538e9fe66996267a73e727008  사례 영상(89개)/OV-설계-013_KIWARI - 손그림 한 장에서 BIM 모델 생성.mp4
+053aed63a747291330901b03c03a939659e31737cbad518ff0fac83ea799b536  사례 영상(89개)/OV-설계-018_Nomic - 심사 지적 읽고 도면 수정까지 하는 AI.jpg
+57dbd35d9a303345a2dc729edbd117a381ed88e960acca479f9c53057958ab34  사례 영상(89개)/OV-설계-018_Nomic - 심사 지적 읽고 도면 수정까지 하는 AI.mp4
+e423898fbbeb26d8089153f12eacbf6fe9b1afc1d90b5957d83eeb5f72a7163b  사례 영상(89개)/OV-설계-019_AI 도면·사양서 대조 리뷰.jpg
+312bfb72f4f4933ffccbe48dc9c9166b1c79a615110737eaea87bcf1e300ad70  사례 영상(89개)/OV-설계-019_AI 도면·사양서 대조 리뷰.mp4
+cc77c6aa315c5a78b41c48431538f3fabf417638b242a37839efbd645a34eed0  사례 영상(89개)/OV-설계-020_OmniCAD - AI 자동 제도 + 자기 합격 차단 검증.jpg
+9436bc9c567eb731afecd452e50010b6b8b4a7a71877c3c7c283f040a9066c51  사례 영상(89개)/OV-설계-020_OmniCAD - AI 자동 제도 + 자기 합격 차단 검증.mp4
+9114cc261bb741968fe0324b1747de838d5f71c3e8e67a782c376db3d2d7bc1d  사례 영상(89개)/OV-설계-022_Architecture Studio - IFC-30초 영상.jpg
+8d9f49a15fa6ff74462a4f834848d6b9723496d64c36aed2f17b28135bc59cda  사례 영상(89개)/OV-설계-022_Architecture Studio - IFC-30초 영상.mp4
+70c4200a5340eb5fa77050ab4dcb184b2fa46a42cfddfca69f463e30309cfe92  사례 영상(89개)/OV-설계-023_OpenCalque - 사람·AI 공동 편집 JSON 도면.jpg
+5c1dc09bbbfcbc98357c0d5025f6486664d1a2de0b7c9c71d62142048dc0546b  사례 영상(89개)/OV-설계-023_OpenCalque - 사람·AI 공동 편집 JSON 도면.mp4
+eb0dd8a94c3452c1edaee1d5a946302d3fc7ca25a7abd102b2a8ec8343264648  사례 영상(89개)/OV-설계-024_Finch - 사내 평면 300개+로 AI 평면 생성.jpg
+f63c6467c0df69f58dbc654dffb4ed93178091ff07b81180fae41d92ffca4655  사례 영상(89개)/OV-설계-024_Finch - 사내 평면 300개+로 AI 평면 생성.mp4
+ce415d19fcd8b67dc1b06c361f97c2914f00e97fa8c0f6c79b3a757860bab99b  사례 영상(89개)/OV-설계-025_Snaptrude - 프롬프트 한 줄로 BIM 설계 초안.jpg
+17b549ecc64592e71b5eca3840be5302bc91a0a6271ed597f35e16f37e20f5e9  사례 영상(89개)/OV-설계-025_Snaptrude - 프롬프트 한 줄로 BIM 설계 초안.mp4
+c023c70f74447aaf743a9727bf1077fc6b0ce3ec3ed3002bec6f59aae499ad83  사례 영상(89개)/OV-설계-026_Maket - 조건 입력으로 주택 평면 생성.jpg
+60c819d39588b94b56a6b8f0cd482bd18dadc25dfd23d05c7b0a4324355afa07  사례 영상(89개)/OV-설계-026_Maket - 조건 입력으로 주택 평면 생성.mp4
+a4c0428bf0a3dc283479e67f439c781e19f8d1b2066f8b17e6c5ac6ff210a709  사례 영상(89개)/OV-설계-027_개인 개발 도구 - 평면 입력으로 실시설계도 일식 생성.jpg
+34c092864d18a6e302b2c46b5403b98e774574c6b01f2bb6a64eb81b6363cd72  사례 영상(89개)/OV-설계-027_개인 개발 도구 - 평면 입력으로 실시설계도 일식 생성.mp4
+85a125cbf0f9565507761cf60a64a4b2f31e151d00bcca79a50405d19fdcf464  사례 영상(89개)/OV-시공-007_FBR Hadrian X - 블록 자동 조적 로봇.jpg
+ba3c0ae9897266c4ba772a15052eb7cb97a3efab2c8447237eb37170d1a30ce6  사례 영상(89개)/OV-시공-007_FBR Hadrian X - 블록 자동 조적 로봇.mp4
+b5935b65bc5e9bdae7ccd8dc9002905a68bbd91963f1dd1ce9a4a240f8ffdc45  사례 영상(89개)/OV-시공-008_EstiPro - 국토교통성 단가로 견적 적정성 AI 진단.jpg
+2bb7ef864f0a58321ae715d0622bf4f29b48fb906de51c63151ba98e2c8333ae  사례 영상(89개)/OV-시공-008_EstiPro - 국토교통성 단가로 견적 적정성 AI 진단.mp4
+64c04bd12c86d3502b1a7c455d879b219f8b1688a3559cd8a0841e626d79d598  사례 영상(89개)/OV-시공-010_Buildots - 360도 현장 영상으로 공정 자동 추적.jpg
+b69b7b430c0daf8d8551b3fbd312430aa1ecac89830031c5c7015c76b205d32d  사례 영상(89개)/OV-시공-010_Buildots - 360도 현장 영상으로 공정 자동 추적.mp4
+59719d9d253a091f26e11d691f5148e9e560c6223f8e2a98888dbcfed23ca88e  사례 영상(89개)/OV-시공-012_ALICE - AI 공정 시뮬레이션으로 지연 42일 만회.jpg
+e65a6ad97a0c296631619e2cf6f32b7640e4f56cd3c09c1ddf89a148ac0865dd  사례 영상(89개)/OV-시공-012_ALICE - AI 공정 시뮬레이션으로 지연 42일 만회.mp4
+043add9b5c314f4bade4a682126c0b7f4e6423d2106ba33d3a26f8f80851e824  사례 영상(89개)/OV-시공-013_Dusty - BIM 먹매김 로봇, 인시당 12배 빠름.jpg
+0f43aa245ef9121549a3b8b5c9092bd4db257775d08375d18d8d4e825ecbd56a  사례 영상(89개)/OV-시공-013_Dusty - BIM 먹매김 로봇, 인시당 12배 빠름.mp4
+ab851e242ecc4890631f68a88a13acee6e55b5f18ffd2571b5a13a29d6f318bc  사례 영상(89개)/OV-시공-014_Canvas - 석고보드 마감 로봇, 공기 34퍼센트 단축.jpg
+2eeb4b93e5b333414c9f72ea292d20d6de558d7974e8efb1f48965ddd92009fc  사례 영상(89개)/OV-시공-014_Canvas - 석고보드 마감 로봇, 공기 34퍼센트 단축.mp4
+f4fb66ff70d486e7cb2f91c26c7d662de714d74d0f5aef8a40f3cce2ebd968a5  사례 영상(89개)/OV-시공-015_Okibo - 자율 도장 로봇으로 샌딩 생산량 3배.jpg
+a2dcfd4a3128f1fa18f9b681647eadf00094677969ccdf02bb21f1a71ba10298  사례 영상(89개)/OV-시공-015_Okibo - 자율 도장 로봇으로 샌딩 생산량 3배.mp4
+6d1cee93e111caa3459cf045b9c189f20f42b5d9bf612dac682fcfa57f5b4a20  사례 영상(89개)/OV-시공-016_Smartvid.io - 현장 사진 AI 사고 위험 예측.jpg
+4ef8af46942a2f18b4af9c6832899c75915b999da0d649ef73bfe4ec1186c875  사례 영상(89개)/OV-시공-016_Smartvid.io - 현장 사진 AI 사고 위험 예측.mp4
+346246750ad8fe72791f2ef23a6637ffa562bfc2373e1dd2b603711be4a036aa  사례 영상(89개)/OV-시공-017_drawing-axi - 배관 PDF 도면 물량 자동 산출.jpg
+ff47390bbe3aa2c4e62f77e97b5c6cabad6c0189f1b14b8493e062bbdaafb4b2  사례 영상(89개)/OV-시공-017_drawing-axi - 배관 PDF 도면 물량 자동 산출.mp4
+5aee299539eadb435e1a2046c076d6dcaf82df3f0186b5943fd901dcb83e0b0e  사례 영상(89개)/OV-유지-003_BrainBox AI - 매장 616곳 냉난방 자율 제어.jpg
+c90f1ac5e24cae6b1b37a959f8c7893b8bbd73582d959b90ad6812cc5091d2ac  사례 영상(89개)/OV-유지-003_BrainBox AI - 매장 616곳 냉난방 자율 제어.mp4
+d6199bb54fd3278557a5809dfd0703850c3063c5395c57778a5a4af7ea057c1f  사례 영상(89개)/OV-유지-005_Willow - DFW 공항 자산 17만 개 디지털 트윈.jpg
+1c4e1fdc78ca251c948cd43c6754b1b0f9cf7c972660b95e05d10159453f18a9  사례 영상(89개)/OV-유지-005_Willow - DFW 공항 자산 17만 개 디지털 트윈.mp4
+e2b02045bb291b09ed95714f6152654e87989072658726d8acc72abf8462d111  사례 영상(89개)/OV-유지-006_75F - 공유오피스 냉방 에너지 19.7퍼센트 절감.jpg
+b3a4a1eebbee2a1a61b271cc3a7c222d5fd1791ef4f578cd1c44dc0c11780d03  사례 영상(89개)/OV-유지-006_75F - 공유오피스 냉방 에너지 19.7퍼센트 절감.mp4
+171b25e8c9d6c1a04df38be4610621bdd5678c794cdd7031559fa5d6911a37ed  사례 영상(89개)/OV-인테리어-001_평면도 한 장 - 2D·3D 인테리어 설계 웹페이지.jpg
+1f050abee3cd8ec7177350653e2efd7113438a0003209dec9c788ced84ef6676  사례 영상(89개)/OV-인테리어-001_평면도 한 장 - 2D·3D 인테리어 설계 웹페이지.mp4
+2705ad5f4ef8044392b053ffa1f50eca74158b73135ec685d36ec6c596c4b192  사례 영상(89개)/OV-인테리어-002_이케아 Kreativ - 내 방 가구 지우고 AI 배치.jpg
+caf1161d77e7649d7ef0a3b7e792103e9dedeca275f9f1f5efbd334c33849920  사례 영상(89개)/OV-인테리어-002_이케아 Kreativ - 내 방 가구 지우고 AI 배치.mp4
+ea99feae018614c9928b24fa893f64274d994b4499644f5d1b826aa2cd07fb5d  사례 영상(89개)/OV-인테리어-003_Hover - 휴대폰 촬영으로 실내 실측 자동화.jpg
+a06c702fe84cb4405d0aa91f3be23153949cefcafb0334f81de31a9f8e4ad7c4  사례 영상(89개)/OV-인테리어-003_Hover - 휴대폰 촬영으로 실내 실측 자동화.mp4
+ee1aecad93aae1f63b25dfd7d9c553752e086a6e896918515a210c7ecccd7baa  사례 영상(89개)/OV-인테리어-004_Houzz Pro - AI 도면 물량산출·견적 초안 작성.jpg
+cd73d1536c2ec48e266b74b75e1639668c13bf32af4083e9612a7ec86de2bf17  사례 영상(89개)/OV-인테리어-004_Houzz Pro - AI 도면 물량산출·견적 초안 작성.mp4
+c94816dc9e8114d371759832ed83ef39fc4946d4504ec7f8603b0411aa12ab72  사례 영상(89개)/OV-인테리어-005_플래너 5D - AI 인테리어·평면 도구.jpg
+113871b2c065aa50e8affc68f96db8fa82a9a39a597f005adbb705dcb3531cac  사례 영상(89개)/OV-인테리어-005_플래너 5D - AI 인테리어·평면 도구.mp4
+9b11c2899a50b1bdb5253d9fc0fa18855b3501b33382158fd2a2ce862a09ee80  사례 영상(89개)/OV-행정-001_싱가포르 - 7개 기관 인허가를 BIM 제출 하나로 통합.jpg
+6d7c878185f7c59fa045a4001c2c062378ee4b95076af58cae544554d08d6b42  사례 영상(89개)/OV-행정-001_싱가포르 - 7개 기관 인허가를 BIM 제출 하나로 통합.mp4
+eddeaeea74add49bd7a45f5f8f1173b46ce939854a6aaa23170aa8f3ae9abc18  사례 영상(89개)/OV-행정-002_일본 국토교통성 - 건축확인 신청도서 AI 사전 점검.jpg
+d4eb79f7d8a4266b118828ef0c43b3f844c56ab21747fc9d4443e3eee4d64c51  사례 영상(89개)/OV-행정-002_일본 국토교통성 - 건축확인 신청도서 AI 사전 점검.mp4
+1f144986a2804059646d33a8868ed7004cdee72d4e5fb61892b406a318d41e9f  사례 영상(89개)/OV-행정-003_호놀룰루 - AI 도면 사전검토로 허가 결정 73일-32.5일.jpg
+03c0d0a4ec6a0d75062477ec77c3c48dacc578ecb8b4d58b7ca81534555f080a  사례 영상(89개)/OV-행정-003_호놀룰루 - AI 도면 사전검토로 허가 결정 73일-32.5일.mp4
+c527ed710debca5dcaccb46f442527175d90331ae6b93d0c0d038b15cd3be823  사례 영상(89개)/OV-행정-004_LA - 산불 재건 주택 도면 AI 사전 점검(베타).jpg
+e94f18df7f46a602c992b4391427bc17d4cec5533b5072b1a4bb19a854c17477  사례 영상(89개)/OV-행정-004_LA - 산불 재건 주택 도면 AI 사전 점검(베타).mp4
+01112ed4e61499c076c4ed8860ef9e7f35167b7086052431a97753abf8447bd1  사례 영상(89개)/OV-행정-005_빈 BRISE - BIM 모델·AI로 건축허가 절차 디지털화.jpg
+4c81493d38fd4a250900b8eca51560c80cb510e44bcf6010e86ecfdd0e0aab79  사례 영상(89개)/OV-행정-005_빈 BRISE - BIM 모델·AI로 건축허가 절차 디지털화.mp4
+433285fb00e43e915885a49023f9d74d50d542a91bd4342501c1e0c3c39815de  사례 영상(89개)/OV-행정-006_두바이 - AI가 도면 읽고 빌라 건축허가 자동 발급 추진.jpg
+7a245f25ffba8e5d4eea29c9fde966982a620d0287eb0d32f16dc40cf86e3aff  사례 영상(89개)/OV-행정-006_두바이 - AI가 도면 읽고 빌라 건축허가 자동 발급 추진.mp4
+4272aa8e80259b8c1a3d1a4368d7e67585a52b5d7a222539b66615cf81554e60  사례 영상(89개)/OV-행정-008_토론토 - 허가 신청 전 AI 자가 사전점검 파일럿.jpg
+ec6f2f69d550f02f12bffe86d56998cec02102c17ee1f57fdff6acdc75198649  사례 영상(89개)/OV-행정-008_토론토 - 허가 신청 전 AI 자가 사전점검 파일럿.mp4
+2eabb023358d0033ce97b295e582366bfdb871c35398a4ed61d036d016c233be  사례 영상(89개)/OV-행정-009_시애틀 - 도입 전 AI 사전심사 정확도부터 검증.jpg
+e8d89ce14365b9bbfad08016ce940d7408d8257002d08ff7294468e8ea1bde4c  사례 영상(89개)/OV-행정-009_시애틀 - 도입 전 AI 사전심사 정확도부터 검증.mp4
+fcc00b668bd6bdf491ec790849c7a545f2b13386b7b220e754b58d3787b5ca36  사례 영상(89개)/OV-행정-010_상하이 - BIM 시공도 AI 1차 심사 후 심사기관 재확인.jpg
+04113bbac08cf8cb8730cd2f4d6ace506e2b773ef0b510f19ca5a6c47c2e136d  사례 영상(89개)/OV-행정-010_상하이 - BIM 시공도 AI 1차 심사 후 심사기관 재확인.mp4
+fa25f9f22f401ef4a2799f25b14742a9545d4f12d112cde192dac798d0527145  사례 영상(89개)/OV-행정-011_영국 - 소규모 증축 허가 AI 분류·요약, 결정은 담당관.jpg
+757f3d03682a6719d572bc8b65ebcb22f36fa6be5c6bd6462a842565c1339c2f  사례 영상(89개)/OV-행정-011_영국 - 소규모 증축 허가 AI 분류·요약, 결정은 담당관.mp4
+1325a18db2aeb7958ac4c0fd61dbd4da2cbf6c432a326eaa723637f80edbe19f  사례 영상(89개)/OV-행정-013_유마시 - AI 사전점검(PreCheck)으로 허가 신청 보완.jpg
+2eb622d840739877df068b129994eb67f041a682fe10140fbe57457a04d6b6fc  사례 영상(89개)/OV-행정-013_유마시 - AI 사전점검(PreCheck)으로 허가 신청 보완.mp4
+1eeb2b171f81e2843f05e534ef3aa1c9727a5363cd303fe3f664188a539cfbd0  사례 영상(89개)/OV-행정-015_NSW주 - 기초지자체 AI 인허가 도입 보조금·공동 조달.jpg
+3d2c7110a3f1692f9734f0ed9135ebb27245ead9f7a0717017635e74cdc8dd10  사례 영상(89개)/OV-행정-015_NSW주 - 기초지자체 AI 인허가 도입 보조금·공동 조달.mp4
+fd134ab897a697825c5c0dbc37e04bd638282106c202500ca31eb8729ca329c7  사례 영상(89개)/OV-행정-016_밀턴킨스 - AI로 계획허가 신청 접수검토 자동화.jpg
+f08d5b16d0b30a00e480157c060deffe7bbf0da81a8df1121e9cc95bd21237d2  사례 영상(89개)/OV-행정-016_밀턴킨스 - AI로 계획허가 신청 접수검토 자동화.mp4
+6bddcf1df950dad0c8f5c37d15603400121d740540c979682bc1a6a92fdbb7ff  사례 영상(89개)/OV-행정-017_리즈 시의회 - LLM 계획허가 검토 작업공간 시범.jpg
+4bb440d434e19e3b35fb1ae44f007c7ed03ceee7f49ba07a7b4bf600d1bdc5c7  사례 영상(89개)/OV-행정-017_리즈 시의회 - LLM 계획허가 검토 작업공간 시범.mp4
+e5d0f64f5d6da9c31859086da201601d7fa53d63f5c9de4ec422cc0fcdc0ced4  사례 영상(89개)/OV-행정-018_독일 튀링겐 2개 군 - AI 건축허가 서류 분류·완결성 검토.jpg
+06acc6b73277be5f399467f4157ffd24f11af4e463ce15874328e7cad4530bd5  사례 영상(89개)/OV-행정-018_독일 튀링겐 2개 군 - AI 건축허가 서류 분류·완결성 검토.mp4
+230d70b7ebafdfee2ac7e8c2c16c18edc5dd08e380dbd3b4d6ed0b5187c5400e  사례 영상(89개)/OV-행정-019_덴마크 - 정부 AI 대형과제, 첫 분야 건축허가.jpg
+b499a9f3e597cf3e214ba61f8f043b70f4bb8948013aa4127607f71914f360dc  사례 영상(89개)/OV-행정-019_덴마크 - 정부 AI 대형과제, 첫 분야 건축허가.mp4
+1deccc2808c3eb3efa982727d40cd5db1b2006847704817993c848e547174747  사례 영상(89개)/OV-행정-020_쿵스바카시 - 이미지인식 AI 건축허가 검토 실험.jpg
+68f51934869d2093ff892e6121b328aa675d31ab814a223c9ec197967104283d  사례 영상(89개)/OV-행정-020_쿵스바카시 - 이미지인식 AI 건축허가 검토 실험.mp4
+c7786a59fdc491fd23ca036021e0ff9b6856e89ddf7ccc0db0cf8e5680318e02  사례 영상(89개)/OV-행정-021_바르셀로나 - BIM+AI 건축허가 자동검토 시범.jpg
+c0bab351a4d0808b5ff61f8cfacf413549093517602aa59e7a52a871b5a27eb5  사례 영상(89개)/OV-행정-021_바르셀로나 - BIM+AI 건축허가 자동검토 시범.mp4
+bf200eba69b72c38d130dfef219c4c61da521a2c61a145ebd128a4c6968dbd32  사례 영상(89개)/OV-행정-022_허트시 - 건축허가 서류 AI 검증 비서.jpg
+3e5bca60cb617c8b748e95d7821abd811f225c7c712e603b86365a94b8ce8cbd  사례 영상(89개)/OV-행정-022_허트시 - 건축허가 서류 AI 검증 비서.mp4
+9f1d860337f136bec7c865c9550c593770a83ca1887e68069fc070d0f63d4a23  사례 영상(89개)/OV-행정-023_사우디 - 발라디 건축허가 처리 전 과정에 AI 적용.jpg
+d2b81507b24f5e5e2e05944ab0da082268f590a8598b96d73126b16c66e3f197  사례 영상(89개)/OV-행정-023_사우디 - 발라디 건축허가 처리 전 과정에 AI 적용.mp4
+bc7ad2d6f95efd29e10c38176264ff269389a06650ae86a7cbd6cf88f9047625  사례 영상(89개)/OV-행정-024_일본 국토교통성 - AI로 3D 도시모델 자동 생성.jpg
+443d304c939039f3908759f67f9800b01cfffe77ed43dd2ede8d3805def7b400  사례 영상(89개)/OV-행정-024_일본 국토교통성 - AI로 3D 도시모델 자동 생성.mp4
+1fc0839b9fc75c2676455dd2b6e586926ab9f705320d6e802b5dbef828a91f02  사례 영상(89개)/OV-행정-025_영국 Extract - 옛 계획 문서·지도를 AI로 데이터화.jpg
+ab9afeff2936d73de4d73b338b89424aeb27383c5bb0e13a460bc8cff16c595f  사례 영상(89개)/OV-행정-025_영국 Extract - 옛 계획 문서·지도를 AI로 데이터화.mp4
+55a0e49a8d4e99e25a8a20797ac9b5a7090d86c2235e043c831e4b208ae82b1e  사례 영상(89개)/OV-행정-026_헬싱키 - 항공사진 AI 건물 탐지·옛 지구계획 도면 정합.jpg
+14a13e662a6bcd627f9b7894a26b3d09bfc9e941e61dbbfe555bb4b4534f02b8  사례 영상(89개)/OV-행정-026_헬싱키 - 항공사진 AI 건물 탐지·옛 지구계획 도면 정합.mp4
+1ec78ab217cad122b296e5895591e95f6b178e7863c2ef9f66269dbc7bd404d3  사례 영상(89개)/OV-행정-027_두바이 - 허가-준공을 한 화면에, Dubai Live.jpg
+a277997374fe47c4de67673a5112a0a9d35a3e10fe55a5f67e5766f4f7b57f34  사례 영상(89개)/OV-행정-027_두바이 - 허가-준공을 한 화면에, Dubai Live.mp4
+0bc61b96291d696db3c5d6671b9f8160d90d2e36deb28dc301f33bfea3de7f22  사례 영상(89개)/OV-행정-028_NSW주 - 대형 개발사업(SSD) 심사에 AI 도입.jpg
+323dcffef4f25a7c02d1ba2ec5b289400150a525fce8e8c041762e26a077c6ba  사례 영상(89개)/OV-행정-028_NSW주 - 대형 개발사업(SSD) 심사에 AI 도입.mp4
+f5c7adfda1d328f0f56feb338ad22cce5e966383e39605907652fb73cd1f70bb  사례 영상(89개)/OV-행정-029_영국 PlanAI - 주민의견 분석 18.5시간-16분.jpg
+465020ea2131c6244e68215b11691842c6b1c9852bfac9bcd4ba16bf9886d0e0  사례 영상(89개)/OV-행정-029_영국 PlanAI - 주민의견 분석 18.5시간-16분.mp4
+0b168015f2e4a1a3f0b146ac7d84f68da33c4c2f4ce453c52419e69a18690b06  사례 영상(89개)/OV-행정-030_히로시마현 ATLAS - 수도 데이터 AI 빈집 추정.jpg
+a499ee7204f94fba720bc314af8685eb2681f11a2fa979fd2a3e8bd32342e46d  사례 영상(89개)/OV-행정-030_히로시마현 ATLAS - 수도 데이터 AI 빈집 추정.mp4
+751dd68fe2b12744da5d5df5e076cb64a3bcfe37c007598ee8d909cc49fb4926  사례 영상(89개)/OV-행정-031_도요타시 - 수도 사용량 AI로 2050년 빈집 예측.jpg
+9c34b6fad5d24a09b6feac09fe52b987b9bc9f004ac671000dbd13ca311f0161  사례 영상(89개)/OV-행정-031_도요타시 - 수도 사용량 AI로 2050년 빈집 예측.mp4
+bce3b518685d2e6b065fde87882f1f2174ddf5ae21f218cf8d2e0f9232f5e459  사례 영상(89개)/OV-행정-032_도쿄도 - 항공·거리사진·등기 AI로 빈집 후보 특정.jpg
+d6dde0b1608e8eaa934ffc53f4e7fdd52ccaa16de9ad560db5f9cef29edf8e40  사례 영상(89개)/OV-행정-032_도쿄도 - 항공·거리사진·등기 AI로 빈집 후보 특정.mp4
+15e70f2bf676888a451792222b2cf928b01fe8b972e448e92745817cdbbff352  사례 영상(89개)/OV-행정-033_암스테르담 - 불법 숙박임대 신고 위험도 AI(중단).jpg
+59e5b88fbf8794ce4fcd3b53b0dfd61113988c8a4befc12cdb8460bc38740938  사례 영상(89개)/OV-행정-033_암스테르담 - 불법 숙박임대 신고 위험도 AI(중단).mp4
+1dca7d66a00b5cf97609dffe93f0b7fc4e8700756837b2170355bee880517ebc  사례 영상(89개)/OV-행정-035_상하이 - CIM 기반 AI 주택 안전위험 예측 계획.jpg
+86aa7788fae976e7170cb62b26af30495c0464c7044e0b0a59e109e6ccb2e6b0  사례 영상(89개)/OV-행정-035_상하이 - CIM 기반 AI 주택 안전위험 예측 계획.mp4
+69f2a878cbb5cb71ef2ad7b8301b7affe52596698eda2cecf40f380fd4c47709  사례 영상(89개)/OV-행정-036_홍콩 건축처 - 드론 사진 AI로 외벽 결함 보고서 생성.jpg
+14834626224a63a0f6206d3d5ffd32a2e289f0cee0ade396dc44c1607b0b0699  사례 영상(89개)/OV-행정-036_홍콩 건축처 - 드론 사진 AI로 외벽 결함 보고서 생성.mp4
+c1865921401172ec45e080e8be72d1a2f57b30c9c8ba287dc4e1a77abfa328e4  사례 영상(89개)/OV-행정-037_볼티모어시 - 항공사진 AI로 붕괴위험 빈집 지붕 탐지.jpg
+b0bace79e2cf77bfeacf398566547ef10d7edf56c142aa9a5d794262f6a05964  사례 영상(89개)/OV-행정-037_볼티모어시 - 항공사진 AI로 붕괴위험 빈집 지붕 탐지.mp4
+4d02c60817c1c8cc665429c991be96ac9e61a86537cb7183c30730cc3ed68c4b  사례 영상(89개)/OV-행정-038_홍콩 - 공사장 스마트 안전시스템(4S) 의무화·인증.jpg
+37b38e6dfd8d9218a849794a81d2ebd4c2aa48f1723a903fc184b80bdad4b619  사례 영상(89개)/OV-행정-038_홍콩 - 공사장 스마트 안전시스템(4S) 의무화·인증.mp4
+8250ba2e15bec11fd9e98b6a105860cb3babf052ffbf7368ccf773b878929eda  사례 영상(89개)/OV-행정-039_저장성 - AI 공사현장 위험 27종 식별·조치 관리.jpg
+dfff39144f272e54d502d1c15fd8fc9257dbde372fa74a59115bd5477a2a1a8c  사례 영상(89개)/OV-행정-039_저장성 - AI 공사현장 위험 27종 식별·조치 관리.mp4
+594fd67586d3d0f2b0a9106478f0e3b12464cddfa3fa0ac02ae387fc956cb429  사례 영상(89개)/OV-행정-040_선전 뤄후 - 시간외 공사 처분서 AI 자동 작성·사건 검토.jpg
+c035bf4363c99cf3f20764c4bcca26617f2c1ed4b3f65bb047b1e4916ebaa56f  사례 영상(89개)/OV-행정-040_선전 뤄후 - 시간외 공사 처분서 AI 자동 작성·사건 검토.mp4
+f187b73413ec7b0da4d138c65a709ebbf554366fb36b76dd1105f40288eebd2e  사례 영상(89개)/OV-행정-041_선전시 - 위성·항공 AI 판독으로 건물 변화 탐지.jpg
+5cff3c051ff92acbc82258dd05ff4001e3edace34f7ef8133bfbbe7928d61031  사례 영상(89개)/OV-행정-041_선전시 - 위성·항공 AI 판독으로 건물 변화 탐지.mp4
+1a699fab3f4d1bfb509dae3b86c0a25ee4da2b901c6b9a429f64fc4bac5f93b6  사례 영상(89개)/OV-행정-043_두바이 - 약 900쪽 건축법규를 묻고 답하는 생성형 AI.jpg
+b13113fa909c55983e60e67aa9d120ede697af4261fc0ea7c36af0bacbe4838a  사례 영상(89개)/OV-행정-043_두바이 - 약 900쪽 건축법규를 묻고 답하는 생성형 AI.mp4
+754d18960c028f44d7ea3a2ed41894e516b2b98fff4e6d04fcd4649aa5063de1  사례 영상(89개)/OV-행정-044_싱가포르 URA - 개발규제 지침 안내 LLM 도우미.jpg
+e0c30eccc347ba8c873c0a2c24f7117bf77fc770ed3fe8b8e430797a791fec18  사례 영상(89개)/OV-행정-044_싱가포르 URA - 개발규제 지침 안내 LLM 도우미.mp4
+5b235b5f3b8dd4eecdc52ef096a07b06ad2b8ccc6ec86d5428dfae2620a977d5  사례 영상(89개)/OV-행정-045_야라레인지스 - 생성형 AI 필지별 계획 상담창구(myLot).jpg
+6f234226b9da396ce0ef7ad74740e1e30881e6fcc7dd3b093fae0fc348b9653c  사례 영상(89개)/OV-행정-045_야라레인지스 - 생성형 AI 필지별 계획 상담창구(myLot).mp4
+b9d18b7d5d0725962a50b9a0f75d176b033fee23b3e6c5072d419981cebf647f  사례 영상(89개)/OV-행정-046_뉴욕시 MyCity 챗봇 - 오답 논란 끝에 폐지.jpg
+0b007f13e79aa1dcd6e7d8029e07c7b286faf4a4a98c751e88ee05c151f5a336  사례 영상(89개)/OV-행정-046_뉴욕시 MyCity 챗봇 - 오답 논란 끝에 폐지.mp4
+aa666da8ad707dadaa3ee9582a08116637b70ab0c0bdae3dfc84cb1a31a4836b  사례 영상(89개)/OV-행정-047_오클랜드 - AI 비서로 소음·불법투기 신고 접수.jpg
+5a4d1656524678a2329b48ad7ad7a08790869369ba1f5189019c2e16cc41e207  사례 영상(89개)/OV-행정-047_오클랜드 - AI 비서로 소음·불법투기 신고 접수.mp4
+8ab8badb80560b5402d075609ced4d92888f641f4f010f1245da18a0cb6f696d  사례 영상(89개)/OV-행정-048_서리시 - 건축허가 문의 AI 응답(DIA) 시범.jpg
+dafbb6791bebf5156d62721b4cfb0921557144d5b0fb528a3639b7675b6b2a03  사례 영상(89개)/OV-행정-048_서리시 - 건축허가 문의 AI 응답(DIA) 시범.mp4
+4a40a8400a765a37abbdcc3c4725fd3ad8d828b84477bc9b1ff49b9b3202258f  사례 영상(89개)/OV-행정-049_스페인 지적청 - AI 가상비서 CATIA 민원 안내.jpg
+c20a6a6011094a5b7bf3a6f0f33d2255f147e9fa6df7cca6451038584db879b8  사례 영상(89개)/OV-행정-049_스페인 지적청 - AI 가상비서 CATIA 민원 안내.mp4
+074079f3813d3688e2c4da661e2c8fb591f32733163ee201367dfa32a78e9a48  사례 영상(89개)/OV-행정-050_선전 푸톈구 - DeepSeek 기반 AI 행정직원 70명.jpg
+c3c8d91df6c9d68032c7600bc5e9829e23820d9953b1d033ada126d1184dd2cc  사례 영상(89개)/OV-행정-050_선전 푸톈구 - DeepSeek 기반 AI 행정직원 70명.mp4
+5e91c6189c4d08342ed52dbf2249510a186e3ed1e329863201021d0922f3bb9c  사례 영상(89개)/OV-행정-052_스페인 지적청 - 위성·라이다 AI로 미신고 건물 탐지.jpg
+9f7da5fc01a6b0b82f1f88220bfb11a781f25aa7dee1dfb7434402ef590e0d34  사례 영상(89개)/OV-행정-052_스페인 지적청 - 위성·라이다 AI로 미신고 건물 탐지.mp4
+4e54fd12e6ae992a671e489d7498d5bbad62509b3073d33ebf8f60ca77164d71  사례 영상(89개)/OV-행정-053_호놀룰루·LA - AI 건축허가 사전검토(X 주장 대조).jpg
+efe497c9634b9c77fb093543147cd2566657da8e2497c15a7b4e0231d7f3737b  사례 영상(89개)/OV-행정-053_호놀룰루·LA - AI 건축허가 사전검토(X 주장 대조).mp4
+d6016ac246ffb1e96cab1a991792a2e377bb893f5e554ef9cdd4326da401ea4b  사례 영상(89개)/OV-환경-001_딥마인드 - AI로 데이터센터 냉각 에너지 40퍼센트 절감.jpg
+a85467e139c0a082c978ca0035783721352256c18c092f273ded72b170328bda  사례 영상(89개)/OV-환경-001_딥마인드 - AI로 데이터센터 냉각 에너지 40퍼센트 절감.mp4
+c2ac3a9d9d63f0194dcff664a4005f2912015f6981a3a6d4e4ec13ab36b415b8  사례 영상(89개)/OV-환경-002_cove.tool - 기계학습 설계대안으로 에너지 40퍼센트 절감.jpg
+494c634b73479a0e97054ce4728db18394c910cebd79e7a490f17618da89fde8  사례 영상(89개)/OV-환경-002_cove.tool - 기계학습 설계대안으로 에너지 40퍼센트 절감.mp4
+59f2572ce7d307382b53f2b21914ec710009defb182e023c6f47f9d4f5e566ce  사례 영상(89개)/OV-환경-003_원클릭LCA - AI로 자재 탄소 데이터 자동 매칭.jpg
+90f33c4bb849d7dcebc79cd53b428cedb765694f699c8396c3bcb84583c32f16  사례 영상(89개)/OV-환경-003_원클릭LCA - AI로 자재 탄소 데이터 자동 매칭.mp4
+741caaa8ed4ae45fbeab57a0eb87ab4399a99dd96b6b12e5c06a61ea41f4a7dc  사례 영상(89개)/OV-환경-004_Preoptima - 구조 방식별 내재탄소를 설계 초기에 비교.jpg
+77c94cb4da20b5eb6630ef33b468e608ce2f8d71fd968f876d07a4368475a314  사례 영상(89개)/OV-환경-004_Preoptima - 구조 방식별 내재탄소를 설계 초기에 비교.mp4
+29125003385a44540e3afac0cb6c2cf64fd1cdd0e4acb11f4f0b7910cad67a68  사례 영상(89개)/OV-환경-005_메타 - AI 설계 저탄소 콘크리트 데이터센터 타설.jpg
+1bfe7292309af2036192507628a8ab75f7c0a8866f1326de8abe7026833abce6  사례 영상(89개)/OV-환경-005_메타 - AI 설계 저탄소 콘크리트 데이터센터 타설.mp4
+638c35b3c23f40a0627264f0d398f4d016f098a220606aa8efb92b9ea1a101fa  출처 목록(엑셀·CSV)/사례 영상 출처 목록.csv
+589a23c43a7fc0d9006485dc4573e8f7f24cd9dbfd7db486b8a8336394d092e8  출처 목록(엑셀·CSV)/사례 영상 출처 목록.xlsx
+8a756dbcd19191f8aa324832a9d3b3230decea5f7bba6a0f8f387db124391639  출처 목록(엑셀·CSV)/자료 출처 목록.csv
+d4c7b24ab08782718796b03c6181354d58c11c9849817a6cf27f22d275bc117c  출처 목록(엑셀·CSV)/자료 출처 목록.xlsx
+68560c85cce6ab4081eb25709006f2a08aca034ff83e9e8036e9377c54948845  출처 원문 PDF(3건)/OV-행정-010_상하이시_BIM_지능보조심사_통지.pdf
+97572572e84823b6225d852bb68693cd29ae973459cc572878f8224ea26d82be  출처 원문 PDF(3건)/OV-행정-032_도쿄도_스타트업_협업_자료.pdf
+617bd0834677d80143dac5f1dfc07c2b941c3e7f03206cbab03344147bf787d4  출처 원문 PDF(3건)/OV-행정-035_상하이시_CIM_3개년_행동계획_통지.pdf
+b9f5cae27699aa5ec2997732460561eff0f0ae6e141c0b0ec1110c28a76dd34e  해외 사례 상세(132건)/OV-감리-001_드론 영상 속 안전모·조끼를 AI가 찾아 표시.html
+b29babdf3cb4d4483f50ed8b01fde925fc7873cb5107e3c792667d8b27be5b47  해외 사례 상세(132건)/OV-감리-002_휴대폰 한 번 훑기로 현장 지도·안전 위험 목록.html
+b1e61cd4dd389f817a4d906d8c6a8dc9a5f6cc2dbeaf0f7ffa04b44f6229a873  해외 사례 상세(132건)/OV-감리-004_Sundt - 자율 드론으로 현장 점검 시간 90퍼센트 단축.html
+dae6ff7bf5baf4fede2cb99a1c3237304d9a52ee7c9b182c83cad6c347fe6cc3  해외 사례 상세(132건)/OV-감리-005_스윈어턴 - 4족 로봇 스캔+AI로 공정 진척·오차 확인.html
+3ddbae40b0cf5b1d187ed353460dbaaae2ba2ccbbf9467d436e32e24fc7e04b9  해외 사례 상세(132건)/OV-감리-006_OpenSpace - 걷기만 하면 현장 360도 기록.html
+5221abb9f22a9f615d6770d98639ade900c46bfd691e7abee9f8a4711021a05a  해외 사례 상세(132건)/OV-감리-007_포메로 - Spot 로봇이 주 5천 장 현장 자동 촬영.html
+57585b8e0376ca8fc53c573c7a2853b8cbbbf269ae485cebb0a81c7b4f901f36  해외 사례 상세(132건)/OV-기획-001_일본 PLATEAU 3D 도시모델로 만든 AI 경관 영상.html
+25ee173bfcb9c34e550eb015b68f76fac3a010ab57a1f136ff11c0c8fe3f30ff  해외 사례 상세(132건)/OV-기획-002_나가레야마 - AI와 만든 항공사진 30초 동네 변화 영상.html
+6d9323a81c68bef4ff8955dbcb09c7dae39b90c24882e30eb957cf9930adf585  해외 사례 상세(132건)/OV-기획-003_Niantic Spatial - 드론 영상으로 디지털트윈.html
+725508054a4502b16ae3034b3416761222a13125edfae6f1440227b1b4320c79  해외 사례 상세(132건)/OV-기획-004_Google 3D 지도-Blender 도시 장면 애드온.html
+29e2dceb2972e5e7ba7bb9d5a499c4d693b28e1a1f9b7259ca4b351ddf547755  해외 사례 상세(132건)/OV-기획-005_GeoLibre - 브라우저에서 CityGML 직접 읽기.html
+e56076bf303cbfddb4be3ae3317bc1bcff2947a55af8bcb66d621e41d94acf50  해외 사례 상세(132건)/OV-기획-006_질로우 - 신경망 Zestimate로 1억여 채 시세 추정.html
+8ac55d6abd24977c3914bc41c0238a65c1b6446f2100c73dbe8fcda439519b72  해외 사례 상세(132건)/OV-기획-007_TestFit - 부지 타당성 검토 3-4주-10분.html
+5a5a2bf9e104cf8c305010800a534dfec5e193c8010d7d2c2efb97c79422e05a  해외 사례 상세(132건)/OV-기획-008_Archistar - AI 부지 탐색·개발 가능성 평가.html
+4c93d50ff9a52159d4f9f5b999b00db706ee9ba57ef1d7c48037d86ade8f8d3a  해외 사례 상세(132건)/OV-기획-009_오토데스크 Forma - 기획 단계 실시간 환경 분석.html
+8a2089c72576593c0c5f63e7bd08d2a08da94ec51edb61b503a4262094c62215  해외 사례 상세(132건)/OV-기획-010_생성 이미지 - Anthropic 생성형 AI가 Blender로 거리.html
+a1a4fb3f0c10550742d39c1bf00f539fc08f6cd9ea495d23bcb822710d733ad8  해외 사례 상세(132건)/OV-설계-001_Blueprints AI - 스케치로 허가 도면 생성.html
+468171ff7a615792c262dd03e6b9434871933b47b2c53b6557eb6737e29b5493  해외 사례 상세(132건)/OV-설계-002_That Open - 수백 개 BIM 모델을 웹 한 화면에서.html
+10aebdf61e2c9d262163e0d0df7d19946f57bb3f05f758835d0b687a2d6f2c1b  해외 사례 상세(132건)/OV-설계-003_BIMCraft - AI가 MCP로 다루는 오픈소스 BIM.html
+914c50d1b94faa1d042a6aa3e3a029783194301a2da3d0b9e32767e7b701c780  해외 사례 상세(132건)/OV-설계-004_Arent - 채팅 지시로 Revit 조작을 대행하는 AI.html
+110d430aeea2bdad0028a65489a72482a5d53491cf76439a46658822b2a4e253  해외 사례 상세(132건)/OV-설계-005_평면도 한 장에서 입면도 4면 - AI가 CAD 직접 조작.html
+f7a196bd5792eff35ad5a02172e2f54c63eb74c514a5e2e739ab9bc6a6b3ecad  해외 사례 상세(132건)/OV-설계-006_TU 뮌헨 - 손 스케치로 BIM을 만드는 AI.html
+8aa5215eeebfb020782f2131905a70d3334a6debcbb7034540a513c718249d31  해외 사례 상세(132건)/OV-설계-007_가도면을 보고 AI가 SketchUp으로 주택 3D화.html
+00cab5ce77f2f79f4c45b15778999d35c3cabe9b9b6c7088bad90532d239deea  해외 사례 상세(132건)/OV-설계-008_Pascal Editor - 대화로 브라우저 3D 건물 설계.html
+790424cf98dbc40c5903b00b223535c0a39693f70eb106f0eb0f66216dcaedf7  해외 사례 상세(132건)/OV-설계-009_덕트·배관·스프링클러 3D를 AI가 Blender로.html
+89a6507f8a55aff082e34efb420dc4393fe9b44a0488632a047e1c685df30900  해외 사례 상세(132건)/OV-설계-010_계단 PDF 판독·검산 후 Tekla 철골 계단 3D 생성.html
+4c1018f2febc9c9bf6a27737b93b3a0357a100aa59ade32f004f778131feef3b  해외 사례 상세(132건)/OV-설계-011_글 지시만으로 AI 에이전트가 Revit에서 주택 모델링.html
+41b22c5ad96c218a433a7078237d26914eaf85c7bb4f98733339effb4a8a2a9f  해외 사례 상세(132건)/OV-설계-012_브라우저 CAD - 실제 위성 지형 반영 2D·3D 설계.html
+9b4bfaffbb89f35fa75c99fe5f623c6823e2c31e98524bfbb31e64cffc4b854c  해외 사례 상세(132건)/OV-설계-013_KIWARI - 손그림 한 장에서 BIM 모델 생성.html
+b07acd665de0fdd91e546f6b9481b5abd71cc803d429fea6961a5b7ed5735c17  해외 사례 상세(132건)/OV-설계-014_AI 5개가 설비 분담 설계, 6번째 AI가 검토.html
+d3c023d7036054ea651bd2496975b40360501166e8386fca82541d26c50fd7fb  해외 사례 상세(132건)/OV-설계-015_MVRDV - 7역 AI 토론, 핵심 단계는 사람 승인.html
+cd1ec12c631e2f103f2e846cfa87d06a3121d2ee8e760424da55b1f5d51fb2ed  해외 사례 상세(132건)/OV-설계-016_LiveRenderAI - 러프 모델을 실사 사진으로(로컬).html
+510cedcd9918bede5725fb73b1b9a38c07c338ca2d48d303848fd3d25f9b387c  해외 사례 상세(132건)/OV-설계-017_AI가 Twinmotion 조작해 건축 투시도·영상 제작.html
+299871af3ffe9c8756ded929c11d2642e4d7b172d703384d76974fdf9d6843b4  해외 사례 상세(132건)/OV-설계-018_Nomic - 심사 지적 읽고 도면 수정까지 하는 AI.html
+66749bb762320aed66543b2510d1e0d84ce3053c02c8ded7b17f6bd40e4c7634  해외 사례 상세(132건)/OV-설계-019_AI 도면·사양서 대조 리뷰.html
+82c677145e18844c23a40a4b7dd2947808f2dbbe2fe6467198b86d03a654ed64  해외 사례 상세(132건)/OV-설계-020_OmniCAD - AI 자동 제도 + 자기 합격 차단 검증.html
+ff67dde88e85fb0d3b852a0d8801189b3b3ddeeb181ecda8638c028f8f5ebd6e  해외 사례 상세(132건)/OV-설계-021_DesignFirst Pro - 요구사항에서 CAD 평면까지.html
+10ff66cc26b4fa58612f3d854f2662af5caafa48d2004b9831f4ebf035cb1ce3  해외 사례 상세(132건)/OV-설계-022_Architecture Studio - IFC-30초 영상.html
+5e39fff9a4a98a771925037c9fa8ad622adfbc63028d027c57a4e30ecb2575cb  해외 사례 상세(132건)/OV-설계-023_OpenCalque - 사람·AI 공동 편집 JSON 도면.html
+dfee2eb445af6ffbabeaf497490ddb15c9efe9666052c5896c129248af1eb7b6  해외 사례 상세(132건)/OV-설계-024_Finch - 사내 평면 300개+로 AI 평면 생성.html
+f372b0cdab4f9ad1adb2c74f90e3df18c0f6bd8818181ee3c37dc1a37caae1c6  해외 사례 상세(132건)/OV-설계-025_Snaptrude - 프롬프트 한 줄로 BIM 설계 초안.html
+ee5d5e52cf35deb5967d6480815fad98fb2fc562bc48b7b8646fc0d1f2be8e7e  해외 사례 상세(132건)/OV-설계-026_Maket - 조건 입력으로 주택 평면 생성.html
+c62ec57fd51ad8ac02050dfaa06663dece9dbf142ef341dbf534fd76e747668b  해외 사례 상세(132건)/OV-설계-027_개인 개발 도구 - 평면 입력으로 실시설계도 일식 생성.html
+f5a2d54e344bbd8f5abde31704dbb85844e121ff3eba163a5fbaaffb1108ab96  해외 사례 상세(132건)/OV-설계-028_Ploterr - 사람·AI 에이전트 공동 설계 앱.html
+34bc310bcbe623890ca8361aec481c0d052bf4a7766ac08bdc82699ef1662d39  해외 사례 상세(132건)/OV-설계-029_NITACO - AI가 AutoCAD로 법면 법틀 재배치.html
+fb6405f95f63abb218eb2f091606290c4d9f40acfdb8d4e330e433c3701b0036  해외 사례 상세(132건)/OV-시공-001_Ailytics - 공사장 CCTV 영상 AI 안전 위반 감지.html
+bbe00c60e55a092f2a4c3480ed02aa375577e5495f696265d9aec1e9ebd4bff1  해외 사례 상세(132건)/OV-시공-002_공정표 날짜를 움직이면 그날의 현장 3D - AI 4D.html
+585edc20b2cc115305cfc678130f4bd315d335b568e1a17f036543db263f2f50  해외 사례 상세(132건)/OV-시공-003_AI가 AutoCAD로 토량계산서·토적도 작성.html
+3969e7f54188d58e426f8c84c5019453ce7fb4c45b389d9af6d9e382beec8818  해외 사례 상세(132건)/OV-시공-004_OpenTakeoff - AI의 PDF 도면 수량 측정·계수.html
+33a4a7eced42346c0e47976fc7ef1553f990652e51eb57803723a68858c165b5  해외 사례 상세(132건)/OV-시공-005_AI가 목조주택 부재를 1본씩 배치해 수량표 작성.html
+bb705a6be0620530c4794b0edf0c15bc8f3c24b8722a42e306a4de5485bdd1af  해외 사례 상세(132건)/OV-시공-006_ASIBA ARX - 비계 공정·도면·부재 산출 AI 앱.html
+8c2aa281e5771304bb05b828381685dcf2a9fa385d5ed6002f61356edd685d9e  해외 사례 상세(132건)/OV-시공-007_FBR Hadrian X - 블록 자동 조적 로봇.html
+1bbc6b64981514092316f5c6bb2f5fc843047e1b8df1103fb36582937d364c59  해외 사례 상세(132건)/OV-시공-008_EstiPro - 국토교통성 단가로 견적 적정성 AI 진단.html
+c30b7a725ada05b36648bec989f2b8e7b372620a176e0ad0ab72e27abdedfd44  해외 사례 상세(132건)/OV-시공-009_벽면 마감 로봇 - SNS 게시 영상(진위 확인 자료 없음).html
+b31e0683d10b4462e478637be9bf267dcfc8b8ee65980ab2f7b25c5c1015cca8  해외 사례 상세(132건)/OV-시공-010_Buildots - 360도 현장 영상으로 공정 자동 추적.html
+0bb5d429c2e469c15ef464aaf60bbe2c24a8a7fbc910e13794781421d5350b6b  해외 사례 상세(132건)/OV-시공-011_Doxel - AI 공정 추적으로 노동생산성 38퍼센트 향상.html
+6991f13bb1eddd1cfe18451990581180e5bf54e89a1c00f7869d6581dc4a9722  해외 사례 상세(132건)/OV-시공-012_ALICE - AI 공정 시뮬레이션으로 지연 42일 만회.html
+dcffad1566547f7f523146ece5cfb3be0c87b89f026b6668caee6af5eaf013f5  해외 사례 상세(132건)/OV-시공-013_Dusty - BIM 먹매김 로봇, 인시당 12배 빠름.html
+42c1f7f40f3030e208878edfa9b08b9498ea39ea7a0879ca6aa04a733b748414  해외 사례 상세(132건)/OV-시공-014_Canvas - 석고보드 마감 로봇, 공기 34퍼센트 단축.html
+2bdb2db32b622361620b84bbcc0d393debf404dfac76712dde77207cbe419e76  해외 사례 상세(132건)/OV-시공-015_Okibo - 자율 도장 로봇으로 샌딩 생산량 3배.html
+a467ea31dfd2e607bb86bcee2d6adbd3c384d889e56018a271e83dff7c133e52  해외 사례 상세(132건)/OV-시공-016_Smartvid.io - 현장 사진 AI 사고 위험 예측.html
+aac3fde4601e93a70b9492b7733258b7f1bda6466a75328d15a90743f78122d2  해외 사례 상세(132건)/OV-시공-017_drawing-axi - 배관 PDF 도면 물량 자동 산출.html
+1c072f38cfdc9a17e7e65caa4f3aff3d672c1c3ed0effd39f831511ccc03907b  해외 사례 상세(132건)/OV-유지-001_레이저 스캔 점군을 편집 가능한 Revit BIM으로 변환.html
+7ca7a3b0dc01ccc7dcce9fecd664c7b8a2eb3e889cae412f33c3b9b0dab2fe35  해외 사례 상세(132건)/OV-유지-002_종이 도면 이미지 - CAD(JWW) 데이터 변환.html
+0d31e0a003791dde3fd65fec8fb028b4cc528d6b95c6d1c800efd18a2fdf7a97  해외 사례 상세(132건)/OV-유지-003_BrainBox AI - 매장 616곳 냉난방 자율 제어.html
+53272f094c44ac8eeb80747c81081a1e6ac6847e5baf72b031178ddbac8b442a  해외 사례 상세(132건)/OV-유지-004_존슨컨트롤즈 - AI 자율제어로 냉수플랜트 10.2퍼센트 절감.html
+8b129084c76cf6c1afb26c09b8749dfeab62b972cc11feca86042591de5f5e6a  해외 사례 상세(132건)/OV-유지-005_Willow - DFW 공항 자산 17만 개 디지털 트윈.html
+689f84e2c4284f1a99d7ace5638a5492fc59bbfd8f4ebe9b11d1181e36495864  해외 사례 상세(132건)/OV-유지-006_75F - 공유오피스 냉방 에너지 19.7퍼센트 절감.html
+5f6f121f3ece1635324671ab7e8e7b5979f3beec9be80c2c88d4fdd0cdb2f3f8  해외 사례 상세(132건)/OV-인테리어-001_평면도 한 장 - 2D·3D 인테리어 설계 웹페이지.html
+90006897f2640a7fe496a0c8b760e0975c4d0c249bdd977120d6bca0d3b9e2ff  해외 사례 상세(132건)/OV-인테리어-002_이케아 Kreativ - 내 방 가구 지우고 AI 배치.html
+d58c7d515d201b549b954a9c6f82e4a585b3433977fe3792a74402f840db4b3c  해외 사례 상세(132건)/OV-인테리어-003_Hover - 휴대폰 촬영으로 실내 실측 자동화.html
+64970182b188ac97898b388cb49a4365e6d782dddcb5f82fb2567a948f1afd93  해외 사례 상세(132건)/OV-인테리어-004_Houzz Pro - AI 도면 물량산출·견적 초안 작성.html
+d9fc6f0eb47e4a3d493be0ccb475deab9daa0a4998d88200ce8473172a9112c0  해외 사례 상세(132건)/OV-인테리어-005_플래너 5D - AI 인테리어·평면 도구.html
+45955fbba2becb4f7bd69887b9e1907171d2b324be8ddb6646000931d82511e3  해외 사례 상세(132건)/OV-인테리어-006_흑백 평면도 한 장 - Gemini로 20초 3D 실내 영상.html
+e108120bf33ef4c00c71615dff4346e368b419ed8102c13361b23a5917d536fb  해외 사례 상세(132건)/OV-인테리어-007_Polycam - 스캔 1회로 바닥 재시공 8단계 계획.html
+873e2dffafb3e68f2e8710b0689cc94c9752bbc3c49332bfc11ee65af987a6b0  해외 사례 상세(132건)/OV-행정-001_싱가포르 - 7개 기관 인허가를 BIM 제출 하나로 통합.html
+44ee015b37441cd21c8fe285f743e97f1efd638730208178f47dffb049979e58  해외 사례 상세(132건)/OV-행정-002_일본 국토교통성 - 건축확인 신청도서 AI 사전 점검.html
+47d7052a7ac4960f74c36a4f3a3bf30d7cdab88e98c26af46a3fec92cae4ee99  해외 사례 상세(132건)/OV-행정-003_호놀룰루 - AI 도면 사전검토로 허가 결정 73일-32.5일.html
+271f719d9d3665ebbb09a42d7fbb2287c24112d671119239db50ae146bf55b1e  해외 사례 상세(132건)/OV-행정-004_LA - 산불 재건 주택 도면 AI 사전 점검(베타).html
+d3ef923f4a1d9b4bf3e9f94803a87ef6bafd9d0a7283ffc3ae752dd24f9a7c49  해외 사례 상세(132건)/OV-행정-005_빈 BRISE - BIM 모델·AI로 건축허가 절차 디지털화.html
+31080b8d679ad553428a06d62df80608b2fc47560cd3c6103ed198b1876da4c2  해외 사례 상세(132건)/OV-행정-006_두바이 - AI가 도면 읽고 빌라 건축허가 자동 발급 추진.html
+8f2631be03c0a3d1c320ecc727746b45a9fb2eb8aea6c8b2fe9cd9d9a7a85b25  해외 사례 상세(132건)/OV-행정-007_아부다비 - 건축허가에 AI 도면심사·챗봇 2종 도입.html
+45ab07f2c42697cb021516f40d8ce5fe90108826fcef57ab814f4ba19cef25e9  해외 사례 상세(132건)/OV-행정-008_토론토 - 허가 신청 전 AI 자가 사전점검 파일럿.html
+e1879dc4876e83d6fd7279120ec614bcd0140fd8562d4343fb6cd045e3d38a68  해외 사례 상세(132건)/OV-행정-009_시애틀 - 도입 전 AI 사전심사 정확도부터 검증.html
+fec1f73b291f2fbb20a8365f2aaad011e38a5344253f7576af418a851c0817ba  해외 사례 상세(132건)/OV-행정-010_상하이 - BIM 시공도 AI 1차 심사 후 심사기관 재확인.html
+1f2e8789fbc27ca17662aec1de421a9c6b2483fae8467d2a991da6e7a8515f82  해외 사례 상세(132건)/OV-행정-011_영국 - 소규모 증축 허가 AI 분류·요약, 결정은 담당관.html
+6d4defb0639c351629b8f1539ad2dea518f6788d89dae6e312649f14614b4f5a  해외 사례 상세(132건)/OV-행정-012_오스틴시 - AI로 단독주택 허가 도면 사전점검.html
+ebffb56b84aab6b066f8d0778420f79ba679d6a1b1c818dfeef00a33fab255e8  해외 사례 상세(132건)/OV-행정-013_유마시 - AI 사전점검(PreCheck)으로 허가 신청 보완.html
+70d3000407b1ef26124ce0fde314912c3187a75fdcaa39bfc4cc3d0dc1e16185  해외 사례 상세(132건)/OV-행정-014_덴버 - AI 도면 사전검토로 1차 승인률 제고.html
+ca712239d4ee28628f35add29580db00360c3c53b078ffb239739d984a31fae3  해외 사례 상세(132건)/OV-행정-015_NSW주 - 기초지자체 AI 인허가 도입 보조금·공동 조달.html
+f2f08ab93bb73b961dd45a7e6ebf3100bb82d87665a53c4fd851d8f5e8b63d5a  해외 사례 상세(132건)/OV-행정-016_밀턴킨스 - AI로 계획허가 신청 접수검토 자동화.html
+b9f415f5ad10bf35232af081a82ae9c0dae9776bf8b7463b73844acb710836b8  해외 사례 상세(132건)/OV-행정-017_리즈 시의회 - LLM 계획허가 검토 작업공간 시범.html
+d092c2a75a171b227992b7bb36df9eab0c85b5c60551c21911bc0b4122c806fd  해외 사례 상세(132건)/OV-행정-018_독일 튀링겐 2개 군 - AI 건축허가 서류 분류·완결성 검토.html
+ae71bfcc279a5fe945e838793c4ee1b15d71fa8d8283d35cd495a41415b0cff8  해외 사례 상세(132건)/OV-행정-019_덴마크 - 정부 AI 대형과제, 첫 분야 건축허가.html
+3f8c10f5488a6cd9e0e6726afcb5d47ac9ade5656ba360b544956f67ddf523c7  해외 사례 상세(132건)/OV-행정-020_쿵스바카시 - 이미지인식 AI 건축허가 검토 실험.html
+88ee9ed967239fdd11b44ecf487369959e463f491cf005e0d72fc8d1f1d12caa  해외 사례 상세(132건)/OV-행정-021_바르셀로나 - BIM+AI 건축허가 자동검토 시범.html
+b9def0aa65caf4407f97ce33848d7cd3dad9d46dc77547cf69dfdd4654911d54  해외 사례 상세(132건)/OV-행정-022_허트시 - 건축허가 서류 AI 검증 비서.html
+1fe008ab700d4c157290b9dd87ead9defe3c96f536334f65ea813663a677f428  해외 사례 상세(132건)/OV-행정-023_사우디 - 발라디 건축허가 처리 전 과정에 AI 적용.html
+e87c0913f0e041108b0de4f18d717d0fffc94b55f5c0af57bffa038755e32c24  해외 사례 상세(132건)/OV-행정-024_일본 국토교통성 - AI로 3D 도시모델 자동 생성.html
+b31d02800a9b8f765072c9174727457939c1ff9d9af979f2167d610c63b4c139  해외 사례 상세(132건)/OV-행정-025_영국 Extract - 옛 계획 문서·지도를 AI로 데이터화.html
+0f26c468764a1b48af300d39fa8406a484fb22934f81ab9098c7f71cb1a97408  해외 사례 상세(132건)/OV-행정-026_헬싱키 - 항공사진 AI 건물 탐지·옛 지구계획 도면 정합.html
+53d6cb77af5142f0fce31c045a9e610b657fa678c1823b5aa7a0d0e852d5ae56  해외 사례 상세(132건)/OV-행정-027_두바이 - 허가-준공을 한 화면에, Dubai Live.html
+abd7fdc24e1ab9b8d26d8ee416d6e8cf14eb12761638ff4e85ed27ffb21abf3c  해외 사례 상세(132건)/OV-행정-028_NSW주 - 대형 개발사업(SSD) 심사에 AI 도입.html
+b12cdca3037c659db743e909573d9abc703b1724f6dfcdcff6ef6ad27b16b190  해외 사례 상세(132건)/OV-행정-029_영국 PlanAI - 주민의견 분석 18.5시간-16분.html
+5b0ce1cb0a477220d0392762ab98e65167204f138d43f7c96998ca58a54965a5  해외 사례 상세(132건)/OV-행정-030_히로시마현 ATLAS - 수도 데이터 AI 빈집 추정.html
+1b22d8a63157c6bad1224a34ef6d7315c00a61ed8dad182906858f6383e59752  해외 사례 상세(132건)/OV-행정-031_도요타시 - 수도 사용량 AI로 2050년 빈집 예측.html
+e775c57f2317b9d8fee3ad96dbc00faac510cc7396d5186f5264bae5a5b8c97c  해외 사례 상세(132건)/OV-행정-032_도쿄도 - 항공·거리사진·등기 AI로 빈집 후보 특정.html
+0d080ec89e202aca052ea4fd4c0b618a69d7ca8732a5e0b72bf5b53b04900860  해외 사례 상세(132건)/OV-행정-033_암스테르담 - 불법 숙박임대 신고 위험도 AI(중단).html
+c225420ec63df6bfc1648e6e665a6a4620601f97e09d198155387250e46dd1a9  해외 사례 상세(132건)/OV-행정-035_상하이 - CIM 기반 AI 주택 안전위험 예측 계획.html
+62d3caa096c473b0871e95a3ea99395b4231a4ddb9f3c701f2881dba76955158  해외 사례 상세(132건)/OV-행정-036_홍콩 건축처 - 드론 사진 AI로 외벽 결함 보고서 생성.html
+508380de0444b559535528418815a3f73a9e20708cea66c898a9f21cc3d93829  해외 사례 상세(132건)/OV-행정-037_볼티모어시 - 항공사진 AI로 붕괴위험 빈집 지붕 탐지.html
+19ef7b68bc95f8f831358c4b4f7690d3f38543d74409dfbf90d22e49997ca278  해외 사례 상세(132건)/OV-행정-038_홍콩 - 공사장 스마트 안전시스템(4S) 의무화·인증.html
+41ad30d53452c4d6b77077436c3cf36d4091cc5b2945ab28312e2d87dcc4491b  해외 사례 상세(132건)/OV-행정-039_저장성 - AI 공사현장 위험 27종 식별·조치 관리.html
+793e7c5c9b1de76c00f2e185d65085ff5042b3a22d2160cf167a3427923d8846  해외 사례 상세(132건)/OV-행정-040_선전 뤄후 - 시간외 공사 처분서 AI 자동 작성·사건 검토.html
+2b1e1fbd4e6f03fda2fef13046eed8a039d92f2606eeaddc2afde4e16e3dd6dc  해외 사례 상세(132건)/OV-행정-041_선전시 - 위성·항공 AI 판독으로 건물 변화 탐지.html
+5f715c0dcc02f80dc5fdaeeba676caffb49e16368c2c211ff6a26de5ae7f9536  해외 사례 상세(132건)/OV-행정-042_사우디 - AI 발라디 렌즈 도시 시각공해 탐지.html
+bbb73a9eb90e87ac626adbc8be46cb451321838877138b26633a905000c3c2d9  해외 사례 상세(132건)/OV-행정-043_두바이 - 약 900쪽 건축법규를 묻고 답하는 생성형 AI.html
+476727d7b566bb73c0f5e8977363931e262f777f69711f6b8c0fa8539fce803b  해외 사례 상세(132건)/OV-행정-044_싱가포르 URA - 개발규제 지침 안내 LLM 도우미.html
+7be7593297478b4ff93aab9b901724ec99282f1a337820821c80ffbb6b777d29  해외 사례 상세(132건)/OV-행정-045_야라레인지스 - 생성형 AI 필지별 계획 상담창구(myLot).html
+9f64947c4e691e672a172e17c52198f646a9d000c0f79f5ea2f299828e500833  해외 사례 상세(132건)/OV-행정-046_뉴욕시 MyCity 챗봇 - 오답 논란 끝에 폐지.html
+216e523d3548de4e2ac9ad29cc4e8e50a803ad6cc107d5abea9e38719439aba1  해외 사례 상세(132건)/OV-행정-047_오클랜드 - AI 비서로 소음·불법투기 신고 접수.html
+eecd9702bca2b5d37eef032ff2eff6b3cf58c1e130f79393fc85c93cc01d549c  해외 사례 상세(132건)/OV-행정-048_서리시 - 건축허가 문의 AI 응답(DIA) 시범.html
+68294217d3d9e3048d1ba8b7708dffc426af0131f20fd01cd51528cb2f947601  해외 사례 상세(132건)/OV-행정-049_스페인 지적청 - AI 가상비서 CATIA 민원 안내.html
+91ba833452a092c0931efb875f10521316d572260d2ba0b55f0f10cb6f5eaebf  해외 사례 상세(132건)/OV-행정-050_선전 푸톈구 - DeepSeek 기반 AI 행정직원 70명.html
+0ce93c1fb51fde902de8b2857d25e14b48c159ae2f9139c0ffc9ac9e6885c0b5  해외 사례 상세(132건)/OV-행정-051_프랑스 국세청 - 항공사진 AI로 미신고 수영장 과세.html
+064b489ee08ea40f9271f86f9965200de8366d7e8d84c1ff26fff33a894826a1  해외 사례 상세(132건)/OV-행정-052_스페인 지적청 - 위성·라이다 AI로 미신고 건물 탐지.html
+26c7bdd8ba832ae0063d5ff47624aaf259a372bfb4e135a7cc1d8495e4ba5bc3  해외 사례 상세(132건)/OV-행정-053_호놀룰루·LA - AI 건축허가 사전검토(X 주장 대조).html
+574c39833c6f1c25076136790991e645d53a36ebb203a3a1bba637b98e46927d  해외 사례 상세(132건)/OV-환경-001_딥마인드 - AI로 데이터센터 냉각 에너지 40퍼센트 절감.html
+08f7a9620357947c7da978d1b7ca9324369c0b4cd5f25dea8fc042f8f804f820  해외 사례 상세(132건)/OV-환경-002_cove.tool - 기계학습 설계대안으로 에너지 40퍼센트 절감.html
+c51b19a536af30d72c3730a3c9ce24653fcce10f680c87ce81fa5a5caec2e54d  해외 사례 상세(132건)/OV-환경-003_원클릭LCA - AI로 자재 탄소 데이터 자동 매칭.html
+31e002eb843beeb0454c00cf1de8d170ffafa78cf0b1dc74c0c6981444773ef7  해외 사례 상세(132건)/OV-환경-004_Preoptima - 구조 방식별 내재탄소를 설계 초기에 비교.html
+1e24b4a64b48ce507bf21c0a7185896ac87dad6e67e22275411953c71e02b863  해외 사례 상세(132건)/OV-환경-005_메타 - AI 설계 저탄소 콘크리트 데이터센터 타설.html
+67960261b862581c5b89211006cc088c44d2f6b063c1670e5a43c22576de08ea  화면 표시용 파일(지우지 마세요)/04_사례 영상 출처 목록.html
+bff6c44e9cdc6c8d244d4a9d2b5843e794f7d4cd8f1051c38ff09b66ae26c203  화면 표시용 파일(지우지 마세요)/05_자료 출처 목록.html
+5176d58c3b198096ad87159dc8ef5cd43ae37b8cd1008eea880fbf661d6ffd63  화면 표시용 파일(지우지 마세요)/app.js
+f788939a6853aad29b3303b8fc2eb8e8e51c5e9500be03a7ec0f177dbca4f77b  화면 표시용 파일(지우지 마세요)/style.css
+7150c0ec5ad356453013d11affec1fbab95de0dd2dcecb043b4f1cb7f87c4ba4  화면 표시용 파일(지우지 마세요)/글꼴/Archivo-latin.woff2
+108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b  화면 표시용 파일(지우지 마세요)/글꼴/OFL_Archivo.txt
+82e9c8a4b203261f10ddba1296422d64914ff3d4b7bd8a12896d03f0f088d70a  화면 표시용 파일(지우지 마세요)/글꼴/OFL_Pretendard.txt
+50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215  화면 표시용 파일(지우지 마세요)/글꼴/OFL_RobotoMono.txt
+786d79ebfd11f9dabf909b22f903724d749233beb85dba14bc22dedcad79b1fb  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-Bold.woff2
+9f86d4ab52d193a5a23b7fa884d1406b38ffcb5a186a62872e174b47c6a53566  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-ExtraBold.woff2
+aace6e64c931010aa2f37df01479c9b57368b04959253e78debf4260087807fd  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-Regular.woff2
+39755de82d5612f26ee8b447076322a4d67c4db48785adcc6d732d44f8c26fe3  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-SemiBold.woff2
+2ed6ac9efae6d21f51b2946176a0eef79a4043d643f9ac976e66d7fc4d57803a  화면 표시용 파일(지우지 마세요)/글꼴/RobotoMono-latin.woff2

@@ -1,0 +1,92 @@
+﻿사례ID,제목,수록,영상 구분,기관·채널,원 영상 제목·바탕 자료,링크,게시일,길이(초)
+OV-기획-003,Niantic Spatial — 드론 영상으로 디지털트윈,동봉,공식 영상(작동 구간),Niantic Spatial,Niantic Spatial and HMCI Are Building Rancho Cordova's First Digital Twin for Physical AI,https://www.youtube.com/watch?v=TbPaQw-xLVc,2026-08-04,12
+OV-기획-005,GeoLibre — 브라우저에서 CityGML 직접 읽기,동봉,공식 영상 발췌(작동 장면),Open Geospatial Solutions,GeoLibre v3.10.0 demo,https://www.youtube.com/watch?v=3s2_hfbQxec,2026-11-25,18
+OV-기획-006,질로우 — 신경망 Zestimate로 1억여 채 시세 추정,온라인 삽입,공식 영상(온라인 재생),Zillow,Updated Zestimate Tool Wins Zillow Prize | Zillow,https://www.youtube.com/watch?v=rXpqZie1BRY,2019-01-30,
+OV-기획-007,TestFit — 부지 타당성 검토 3~4주→10분,동봉,공식 영상 발췌(작동 장면),TestFit,Optimize Your Real Estate Feasibility with TestFit: Create a Site Plan in Minutes,https://www.youtube.com/watch?v=ltgO44s2lyQ,2025-08-06,36
+OV-기획-008,Archistar — AI 부지 탐색·개발 가능성 평가,동봉,공식 영상 발췌(작동 장면),Archistar AI,Archistar - Property Development Platform,https://www.youtube.com/watch?v=5pdK9gVHKWo,2022-11-07,22
+OV-기획-009,오토데스크 Forma — 기획 단계 실시간 환경 분석,동봉,공식 영상 발췌(작동 장면),Design with Forma,Autodesk Forma: Make Tomorrow's Cities,https://www.youtube.com/watch?v=6iKM0fsk_Jw,2023-05-08,21
+OV-설계-004,Arent — 채팅 지시로 Revit 조작을 대행하는 AI,동봉,공식 영상(작동 구간),Arent,"【Lightning BIM AI Agent】Organize worksets automatically, just by giving instructions in chat",https://www.youtube.com/watch?v=8qfxcBNtJZQ,2026-07-24,15
+OV-설계-013,KIWARI — 손그림 한 장에서 BIM 모델 생성,동봉,공식 영상(작동 구간),ACIMUS (アキムス),【BIM自動生成AI】スケッチ・図面・写真からBIMもパースも｜ChatBIM「ACIMUS」,https://www.youtube.com/watch?v=8y7NLZQv8qk,2026-11-12,15
+OV-설계-018,Nomic — 심사 지적 읽고 도면 수정까지 하는 AI,동봉,공식 영상 발췌(작동 장면),Nomic AI,Nomic Individual: get hours back on your next drawing or submittal review,https://www.youtube.com/watch?v=KVMMTTPP6mY,2026-10-08,21
+OV-설계-019,ハルカナ — AI 도면·사양서 대조 리뷰,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),개발 측 SNS 게시물 2026-10-05,,제작 2026-12,17
+OV-설계-020,OmniCAD — AI 자동 제도 + 자기 합격 차단 검증,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),개발자 SNS 게시 2026-12(개발자 발표 수치),,제작 2026-12,17
+OV-설계-022,日 Architecture Studio — IFC→30초 영상,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),"PR TIMES 보도(2026-09, 회사 발표 수치) · 지도: Natural Earth(공개 지도 자료)",,제작 2026-12,22
+OV-설계-023,OpenCalque — 사람·AI 공동 편집 JSON 도면,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),개발자 SNS 게시 2026-12 · GitHub(2026.12.12 확인),,제작 2026-12,16
+OV-설계-024,Finch — 사내 평면 300개+로 AI 평면 생성,동봉,공식 영상 발췌(작동 장면),Finch,Finch Webinar: Generate office layout,https://www.youtube.com/watch?v=dOqiCUK9tDQ,2026-03-04,32
+OV-설계-025,Snaptrude — 프롬프트 한 줄로 BIM 설계 초안,동봉,공식 영상 발췌(작동 장면),Snaptrude,From Envelope to Massing with Cores: Snaptrude AI Agents,https://www.youtube.com/watch?v=Qg96fNK__vs,2026-05-20,32
+OV-설계-026,Maket — 조건 입력으로 주택 평면 생성,동봉,공식 영상 발췌(작동 장면),Maket,Generate a Floor Plan with AI in Minutes | Maket Tutorial,https://www.youtube.com/watch?v=d71_7rfaP0U,2026-04-27,25
+OV-설계-027,개인 개발 도구 — 평면 입력으로 실시설계도 일식 생성,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),개발자 SNS 게시 2026-12-11,,제작 2026-12,17
+OV-시공-007,FBR Hadrian X — 블록 자동 조적 로봇,동봉,공식 영상(작동 구간),FBR,공식 채널,https://www.youtube.com/channel/UCfK41aTB7_VI2DHTJy2l-yg,게시일 미상,15
+OV-시공-008,EstiPro — 국토교통성 단가로 견적 적정성 AI 진단,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),개발사 SNS 게시 2026-07(회사 발표 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-시공-010,Buildots — 360° 현장 영상으로 공정 자동 추적,동봉,공식 영상 발췌(작동 장면),Buildots,Introducing construction intelligence | Buildots,https://www.youtube.com/watch?v=84SESUB2bAM,2026-04-15,20
+OV-시공-012,ALICE — AI 공정 시뮬레이션으로 지연 42일 만회,동봉,공식 영상 발췌(작동 장면),ALICE Technologies,ALICE Technologies - Your Generative Scheduling Platform | Overview 2025,https://www.youtube.com/watch?v=OAYSPK7AEA4,2025-04-23,30
+OV-시공-013,"Dusty — BIM 먹매김 로봇, 인시당 12배 빠름",동봉,공식 영상 발췌(작동 장면),Dusty Robotics,FieldPrinter - Dusty Robotics BIM-driven Layout Solution,https://www.youtube.com/watch?v=-qiap7KThW8,2021-10-06,31
+OV-시공-014,"Canvas — 석고보드 마감 로봇, 공기 34% 단축",동봉,공식 영상 발췌(작동 장면),Canvas,Canvas with Webcor,https://www.youtube.com/watch?v=-8CwvJr-88I,2022-08-24,22
+OV-시공-015,Okibo — 자율 도장 로봇으로 샌딩 생산량 3배↑,동봉,공식 영상 발췌(작동 장면),Okibo,"OKIBO 3,000 sqm (32,000 sqf) in 2 days!",https://www.youtube.com/watch?v=08aoCfTSBEM,2025-03-30,24
+OV-시공-016,Smartvid.io — 현장 사진 AI 사고 위험 예측,동봉,공식 영상 발췌(작동 장면),Newmetrix,Newmetrix Overview: Reducing Risk. Intelligently.,https://www.youtube.com/watch?v=CZuY-XZGpos,2021-07-30,29
+OV-시공-017,drawing-axi — 배관 PDF 도면 물량 자동 산출,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),GitHub comisai/drawing-axi(개발사 발표 수치),,제작 2026-12,22
+OV-감리-004,美 Sundt — 자율 드론으로 현장 점검 시간 90% 단축,동봉,공식 영상 발췌(작동 장면),Skydio,How Sundt Construction uses Skydio drones,https://www.youtube.com/watch?v=GSFer16Z0Hg,2021-07-20,34
+OV-감리-005,스윈어턴 — 4족 로봇 스캔+AI로 공정 진척·오차 확인,동봉,공식 영상 발췌(작동 장면),Swinerton,Innovation at Swinerton: Robots,https://www.youtube.com/watch?v=JK83X9LrwjQ,2024-08-19,20
+OV-감리-006,OpenSpace — 걷기만 하면 현장 360° 기록,동봉,공식 영상 발췌(작동 장면),OpenSpace,How OpenSpace Automates Jobsite Documentation in 360°,https://www.youtube.com/watch?v=xLFgF_93luE,2023-02-08,29
+OV-감리-007,포메로 — Spot 로봇이 주 5천 장 현장 자동 촬영,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),Boston Dynamics 고객 사례(회사 발표) · 지도: Natural Earth(공개 지도 자료)(본사 위치),,제작 2026-12,22
+OV-유지-003,BrainBox AI — 매장 616곳 냉난방 자율 제어,동봉,공식 영상 발췌(작동 장면),BrainBox AI,BrainBox AI: The World's Most Advanced AI for Commercial HVAC,https://www.youtube.com/watch?v=hyS6SyN_k6Y,2021-07-29,30
+OV-유지-004,존슨컨트롤즈 — AI 자율제어로 냉수플랜트 10.2% 절감,온라인 삽입,공식 영상(온라인 재생),Johnson Controls,Johnson Controls OpenBlue Solutions,https://www.youtube.com/watch?v=zt60Bbg7md4,2025-05-14,
+OV-유지-005,Willow — DFW 공항 자산 17만 개 디지털 트윈,동봉,공식 영상 발췌(작동 장면),Willow,Willow x DFW: Pioneering the future of airport operations,https://www.youtube.com/watch?v=yXUhzfjk6Hc,2025-02-10,19
+OV-유지-006,75F — 공유오피스 냉방 에너지 19.7% 절감,동봉,공식 영상 발췌(작동 장면),75F APAC,75F How it Works,https://www.youtube.com/watch?v=KwEIfXPT6VU,2020-10-20,30
+OV-인테리어-001,평면도 한 장 → 2D·3D 인테리어 설계 웹페이지,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),SNS 게시 2026-12-07 · GitHub(2026.12.12 확인),,제작 2026-12,16
+OV-인테리어-002,이케아 Kreativ — 내 방 가구 지우고 AI 배치,동봉,공식 영상 발췌(작동 장면),IKEA India,"Designing, now easier than imagining | IKEA Kreativ",https://www.youtube.com/watch?v=rTugX0knWVA,2024-09-03,15
+OV-인테리어-003,Hover — 휴대폰 촬영으로 실내 실측 자동화,동봉,공식 영상 발췌(작동 장면),Hover,Hover Interior,https://www.youtube.com/watch?v=FE8aB4zLJoE,2026-08-27,20
+OV-인테리어-004,Houzz Pro — AI 도면 물량산출·견적 초안 작성,동봉,공식 영상 발췌(작동 장면),Houzz Pro,Use our AI Assistant to AutoMate your Takeoffs,https://www.youtube.com/watch?v=57GMUPEdDrY,2024-04-09,30
+OV-인테리어-005,플래너 5D — AI 인테리어·평면 도구,동봉,공식 영상 발췌(작동 장면),Planner 5D,AI Studio in Planner 5D Just Changed Interior Design Forever,https://www.youtube.com/watch?v=6GiVcHBLnRA,2026-05-29,28
+OV-환경-001,딥마인드 — AI로 데이터센터 냉각 에너지 40% 절감,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),Google DeepMind 블로그 2016-07-20(회사 발표) · 지도: Natural Earth(공개 지도 자료) · 도식·지수 막대는 설명용 재구성,,제작 2026-12,26
+OV-환경-002,cove.tool — 기계학습 설계대안으로 에너지 40% 절감,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),"UKGBC Network of Building Design Tools(2023.6 등재, 기업 제출) · 지도: Natural Earth(공개 지도 자료) · 도식은 설명용 재구성",,제작 2026-12,26
+OV-환경-003,원클릭LCA — AI로 자재 탄소 데이터 자동 매칭,동봉,공식 영상 발췌(작동 장면),One Click LCA,One Click LCA tutorial: AI mapping,https://www.youtube.com/watch?v=UJF3qLATbs8,2025-02-26,18
+OV-환경-004,Preoptima — 구조 방식별 내재탄소를 설계 초기에 비교,동봉,공식 영상 발췌(작동 장면),Preoptima,Why Use Preoptima CONCEPT,https://www.youtube.com/watch?v=zywXSd3RGbU,2024-01-23,24
+OV-환경-005,메타 — AI 설계 저탄소 콘크리트 데이터센터 타설,동봉,공식 영상 발췌(작동 장면),Meta Open Source,How Meta Built a Greener Data Center Using AI-Engineered Concrete,https://www.youtube.com/watch?v=PHuAG_jZMD8,2025-07-16,25
+OV-행정-001,싱가포르 — 7개 기관 인허가를 BIM 제출 하나로 통합,동봉,공식 영상(작동 구간),싱가포르 건설청(BCA),"BCA Insider - Unveiling CORENET X, a multi-agency collaboration project",https://www.youtube.com/watch?v=WwEuQBuYoG0,2024-07-25,15
+OV-행정-002,일본 국토교통성 — 건축확인 신청도서 AI 사전 점검,동봉,공식 영상(작동 구간),일반재단법인 일본건축방재협회,【建築確認申請図書作成支援サービス】クイックスタート動画,https://www.youtube.com/watch?v=sBRuUlQXuO4,2025-11-10,15
+OV-행정-003,호놀룰루 — AI 도면 사전검토로 허가 결정 73일→32.5일,동봉,공식 영상(작동 구간),호놀룰루시 계획허가국(DPP),Faster Permit Reviews Start Here: Try CivCheck Today,https://www.youtube.com/watch?v=fVPiU5qjaYs,2026-07-18,14
+OV-행정-004,LA — 산불 재건 주택 도면 AI 사전 점검(베타),동봉,공식 영상(작동 구간),Archistar AI,How Archistar AI PreCheck sped up permit review during the Los Angeles wildfire rebuild,https://www.youtube.com/watch?v=-vw7xW_0tm0,2026-08-13,15
+OV-행정-005,빈 BRISE — BIM 모델·AI로 건축허가 절차 디지털화,동봉,공식 영상(작동 구간),EU 도시혁신사업(UIA),Zoom in - Piloting the BRISE building verification system,https://www.youtube.com/watch?v=-2yQLOkHuOQ,2023-07-24,15
+OV-행정-006,두바이 — AI가 도면 읽고 빌라 건축허가 자동 발급 추진,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),두바이 정부 미디어오피스 2026-08-09(시 발표) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-008,토론토 — 허가 신청 전 AI 자가 사전점검 파일럿,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),토론토시 보도자료 2026-08-27 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-009,시애틀 — 도입 전 AI 사전심사 정확도부터 검증,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),시애틀시 Building Connections 2026-06-17(시 평가보고서 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-010,상하이 — BIM 시공도 AI 1차 심사 후 심사기관 재확인,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),상하이시 주택도시농촌건설관리위원회 공문(zjw.sh.gov.cn) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-011,"영국 — 소규모 증축 허가 AI 분류·요약, 결정은 담당관",동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),영국 주택지역사회부 MHCLG Digital 블로그 2026-06-19(정부 발표 목표치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-013,유마시 — AI 사전점검(PreCheck)으로 허가 신청 보완,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),KYMA 보도(애리조나 지역 방송) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,17
+OV-행정-015,NSW주 — 기초지자체 AI 인허가 도입 보조금·공동 조달,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),NSW Planning 「Artificial intelligence in NSW planning」(주정부 발표 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,26
+OV-행정-016,밀턴킨스 — AI로 계획허가 신청 접수검토 자동화,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),영국 지방정부협회(LGA) 사례집 「Milton Keynes City Council and Valon」 · Digital Planning Directory(사례 게재) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,26
+OV-행정-017,英 리즈 시의회 — LLM 계획허가 검토 작업공간 시범,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),"영국 정부 알고리즘 투명성 기록(gov.uk, 리즈 시의회) · 지도: Natural Earth(공개 지도 자료)",,제작 2026-12,22
+OV-행정-018,독일 튀링겐 2개 군 — AI 건축허가 서류 분류·완결성 검토,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),kommunal.de(독일 지방행정 전문지) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-019,"덴마크 — 정부 AI 대형과제, 첫 분야 건축허가",동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),덴마크산업연맹(DI) 공지 2026-02 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,21
+OV-행정-020,쿵스바카시 — 이미지인식 AI 건축허가 검토 실험,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),스웨덴 혁신청 Vinnova 과제 페이지(자체 평가) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-021,바르셀로나 — BIM+AI 건축허가 자동검토 시범,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),바르셀로나시 Info Barcelona(시 발표) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-022,허트시 — 건축허가 서류 AI 검증 비서,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),허트시 시의회 정보공개(LGOIMA) 회신 2025-09(fyi.org.nz) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,26
+OV-행정-023,사우디 — 발라디 건축허가 처리 전 과정에 AI 적용,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),Balady 「Issuing Building Permit」 서비스 안내(balady.gov.sa) · 지도: Natural Earth(공개 지도 자료) · 미검증 수치(90%·60%) 미사용,,제작 2026-12,22
+OV-행정-053,호놀룰루·LA — AI 건축허가 사전검토(X 주장 대조),동봉,공식 영상 발췌(작동 장면),호놀룰루시 계획허가국(DPP),Faster Permit Reviews Start Here: Try CivCheck Today,https://www.youtube.com/watch?v=fVPiU5qjaYs,2026-07-18,20
+OV-행정-024,일본 국토교통성 — AI로 3D 도시모델 자동 생성,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),일본 국토교통성 보도발표 2026-07-17(PLATEAU 비전 2026) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,28
+OV-행정-025,영국 Extract — 옛 계획 문서·지도를 AI로 데이터화,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),영국 주택지역사회부 MHCLG Digital 블로그 2026-06-17 「Extract is here」(정부 발표 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-026,헬싱키 — 항공사진 AI 건물 탐지·옛 지구계획 도면 정합,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),헬싱키시 보도 2026-04(hel.fi) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-027,"두바이 — 허가~준공을 한 화면에, Dubai Live",동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),두바이시청 누리집(dm.gov.ae) GITEX 2025 발표 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-028,NSW주 — 대형 개발사업(SSD) 심사에 AI 도입,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),iTnews(호주 IT 전문지) · NSW Planning(주 발표) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-029,영국 PlanAI — 주민의견 분석 18.5시간→16분,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),영국 주택지역사회부 MHCLG Digital 블로그 2026-07-30(정부 발표 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-030,히로시마현 ATLAS — 수도 데이터 AI 빈집 추정,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),히로시마현 누리집 ATLAS 안내(pref.hiroshima.lg.jp) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-031,도요타시 — 수도 사용량 AI로 2050년 빈집 예측,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),일본 내각관방 디지털전원도시국가구상 사례집 2024(도요타시 발표 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-032,도쿄도 — 항공·거리사진·등기 AI로 빈집 후보 특정,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),"도쿄도 스타트업 협업 사업 보고 PDF(dialogue-startup.metro.tokyo.lg.jp, 도 발표 수치) · 지도: Natural Earth(공개 지도 자료)",,제작 2026-12,22
+OV-행정-033,암스테르담 — 불법 숙박임대 신고 위험도 AI(중단),동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),네덜란드 정부 알고리즘 등록부(algoritmes.overheid.nl) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-035,상하이 — CIM 기반 AI 주택 안전위험 예측 계획,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),상하이시 주택도시농촌건설관리위원회 공문 2025-08-12 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-036,홍콩 건축처 — 드론 사진 AI로 외벽 결함 보고서 생성,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),홍콩 건축처 누리집(bd.gov.hk) 외벽 점검 안내·용역 사양 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-037,볼티모어시 — 항공사진 AI로 붕괴위험 빈집 지붕 탐지,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),Route Fifty 2023-01 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,21
+OV-행정-038,홍콩 — 공사장 스마트 안전시스템(4S) 의무화·인증,동봉,공식 영상(작동 구간),홍콩 개발국(DEVB),【局長隨筆】廣泛應用4S 提升工地安全,https://www.youtube.com/watch?v=WtxjT-lXWoA,2024-05-26,15
+OV-행정-039,저장성 — AI 공사현장 위험 27종 식별·조치 관리,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),항저우망(hangzhou.com.cn) 2026-06-09(지방지 보도 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,23
+OV-행정-040,선전 뤄후 — 시간외 공사 처분서 AI 자동 작성·사건 검토,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),"선전시 인민정부 누리집(sz.gov.cn, 시 발표) · 지도: Natural Earth(공개 지도 자료)",,제작 2026-12,21
+OV-행정-041,선전시 — 위성·항공 AI 판독으로 건물 변화 탐지,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),선전시 인민정부 누리집(sz.gov.cn) 규획·자연자원국 부서 동향(시 발표 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-043,두바이 — 약 900쪽 건축법규를 묻고 답하는 생성형 AI,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),두바이시청 누리집(dm.gov.ae) GITEX 2024 디지털 건설 도구 발표 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,21
+OV-행정-044,싱가포르 URA — 개발규제 지침 안내 LLM 도우미,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),싱가포르 도시재개발청(URA) 보도자료 2026-06 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,17
+OV-행정-045,야라레인지스 — 생성형 AI 필지별 계획 상담창구(myLot),동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),Inside Local Government(호주 지방행정 전문지) · myLot 회사 발표 수치 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-046,뉴욕시 MyCity 챗봇 — 오답 논란 끝에 폐지,동봉,공식 영상 발췌(작동 장면),뉴욕시 기술혁신실(OTI),MyCity Business Launches with First Citywide AI Chatbot,https://www.youtube.com/watch?v=SFd4sqE-5XY,2023-10-17,15
+OV-행정-047,오클랜드 — AI 비서로 소음·불법투기 신고 접수,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),1News(TVNZ) 2026-10-30(시의회 보고 인용 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-048,서리시 — 건축허가 문의 AI 응답(DIA) 시범,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),Daily Hive 2024-04 · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,21
+OV-행정-049,스페인 지적청 — AI 가상비서 CATIA 민원 안내,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),스페인 재무부 보도자료 2024-05-28(CATIA 서비스 개시) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,22
+OV-행정-050,선전 푸톈구 — DeepSeek 기반 AI 행정직원 70명,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),선전시 인민정부 누리집(sz.gov.cn) 푸톈구 동향(구 발표 수치) · 지도: Natural Earth(공개 지도 자료),,제작 2026-12,27
+OV-행정-052,스페인 지적청 — 위성·라이다 AI로 미신고 건물 탐지,동봉,자체 제작 설명 영상,자체 제작(대구광역시 건축주택국 조사 자료 바탕),"JIIDE 2025 발표 요약(idee.es, 지적청 직원 학술 발표) · 지도: Natural Earth(공개 지도 자료)",,제작 2026-12,22

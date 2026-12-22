@@ -1,0 +1,47 @@
+fd75b997d71e150b6f2d9068b21d0b6a7297bdb39934b7f93ee54aa7fe772ec6  index.html
+ffd5598dab2b621e27e81012ae01dda9e59846563ff5e7865ec5c6b45bccd99c  국비·시범사업 공모 상세(32건)/G-01_2027 국토교통 R&D 신규사업 중 건축 AI 3종.html
+1d85dbdf946e6d34ec59fc9ec2b92bb09881330e4a55202c4e9affebbb99481f  국비·시범사업 공모 상세(32건)/G-03_AI 기반 통합인허가 사전진단 서비스.html
+fee701b1da4e97209096f55bbc16a3b79957378cad5da75a488c4b3a90734d9b  국비·시범사업 공모 상세(32건)/G-04_국토안전관리원 스마트 안전장비 지원사업.html
+1e62c2878489a7014c6eefe6ac74c82a095ee1f17d44dbcd07b6a8376e50c9b1  국비·시범사업 공모 상세(32건)/G-05_디지털 트윈국토 플랫폼(K-GeoP·V-World) 및 공장인허가.html
+dda99e4199b48b3fb37d314ef2b67ac4b2ce35a3c0c1a9ebc93a86d8f303ee1e  국비·시범사업 공모 상세(32건)/G-06_스마트도시 조성사업(거점형·스마트도시 특화단지·강소형) 및 스마트도시.html
+0e981652937ad8da737fe540c1b319abb575f3d87bd86510719d34318ff96ed3  국비·시범사업 공모 상세(32건)/G-07_K-AI 시티.html
+1b562000b271a176e25cd6111713da6c708efbc475bddb861b9abc67fafbe7cb  국비·시범사업 공모 상세(32건)/G-08_스마트건설 얼라이언스 기술실증 지원사업 및 스마트건설 강소기업.html
+a8de3990f54e5489b3f7db7b51bdf4676f877b2532d5a36890dc6725a3621037  국비·시범사업 공모 상세(32건)/G-09_CO.AX 건설 피지컬 AI 실증·인증 지원.html
+ce39e958ba3b024c87728397f2da0db250bbe993006a8f63e7ce6a283c410514  국비·시범사업 공모 상세(32건)/G-10_AI시티 혁신기술 발굴사업(구 스마트시티 혁신기술 발굴사업).html
+0d525c1a00d7c8fc271a9d11caf5da4265426739c0130d5180924341676f52c0  국비·시범사업 공모 상세(32건)/G-12_공공부문 AI 서비스 지원사업.html
+1cd3947795350b3189e34e7df7529524057da3058ee4d44e70734547df463ff7  국비·시범사업 공모 상세(32건)/G-13_데이터 기반 지역문제해결사업(공감e가득사업).html
+50cf1cb32d3280e6c83b1b09acdd513af8019e3b0734d5d4b3e4670cdf912dd2  국비·시범사업 공모 상세(32건)/G-14_2027년 첨단 정보기술 활용 공공서비스 촉진사업.html
+de0eaa63b23fda53ba236dcc811870db4ac12341806fb72757eb79647eba8210  국비·시범사업 공모 상세(32건)/G-15_지역현안 AI 학습데이터 구축.html
+b0fd4e1e939141d6574421a284aa9b6286fd39deb4ca16cdfdeba7182eeac729  국비·시범사업 공모 상세(32건)/G-16_지역맞춤형 재난안전 문제해결 기술개발 지원(2단계).html
+1ec825307c4a0f48a8a58480275618c862cbc126d426355eb8bd4f77dc17d77f  국비·시범사업 공모 상세(32건)/G-17_AI 기반 CCTV 관제지원시스템 및 재난안전 분야 AI 데이터.html
+77cd00755dfbb59787d6519b9dff85aeef6d017fc47d2e2d3a7437eef188303c  국비·시범사업 공모 상세(32건)/G-19_공공데이터 개방·이용활성화 지원.html
+0044d5b69d17d320d78a4c2119e1b5b4e31658422f9962e6cfb731bb90836c45  국비·시범사업 공모 상세(32건)/G-20_공공 AI 대전환 챌린지 + AI 정부 실험실(2027 신규 예산).html
+ac41f33664ea4b0f89cd28aec77b4c086ac34532a1c95b37ab181cb5ec650707  국비·시범사업 공모 상세(32건)/G-21_범정부 AI 공통기반·AI 행정업무 적용(온AI) - 공모 아닌 공통.html
+8123ea497c010dc8cac2a63a2cda2d36ef4ad33baba9e26dc20435a82607da67  국비·시범사업 공모 상세(32건)/G-22_공공 AX 프로젝트(AI 민생 10대 프로젝트).html
+8e4034a9f025a00fb8e805d6c145e2419257471a60266fd501ee1fbb6421a01f  국비·시범사업 공모 상세(32건)/G-23_GovTech 창업기업 AI 실증·사업화 지원사업.html
+36a60091dfbb7c445b17174d138b00a4b6c14cb5ec765131cb706be027adfe56  국비·시범사업 공모 상세(32건)/G-24_AI 통합 바우처.html
+9e102de6d3f6996391dd0abe4636a6d32a5cfba3a3fdb188becb555993f5b731  국비·시범사업 공모 상세(32건)/G-26_아태 AI 특화지구(AHAP) 조성 사업.html
+037aa05bc0c1880e9de7bf7a83d01857b7990b2e2bd460eb95bfc9212bde2c54  국비·시범사업 공모 상세(32건)/G-28_온디바이스 AI 서비스 실증·확산 사업.html
+af4d0547dff185804975fe712439c2b344fe2b9a19a7f267079b2b9ffd371d20  국비·시범사업 공모 상세(32건)/G-29_지역 중대재해 예방 사각지대 해소 지원 사업.html
+1764786acd223828d4cee7fc69f16ac7692100396789cfb8d930cbdcc1738cb6  국비·시범사업 공모 상세(32건)/G-32_전통시장 안전관리패키지.html
+128a77c9c885f1fc6a773b4260418f328f92fa5e17eb42854c752e983f44008f  국비·시범사업 공모 상세(32건)/G-34_혁신제품 시범구매(공공기관 시범사용).html
+9240bd420759a71ba4ae2ebf77fce20e251e3a08d71c0448fa1eb05b078c7aa2  국비·시범사업 공모 상세(32건)/G-36_지역정보화(지방정부 AI) 우수사례 발표대회(2026년 제43회).html
+d790ebb510bf0dfd431ff409147ca0013ab08386bf98b0885a30ed7f0e4a2df8  국비·시범사업 공모 상세(32건)/P04_건설기준 디지털화.html
+917aec87d6088be3ecf4cf1c38c969b69ade9f54201eefe04961462fc4834e57  국비·시범사업 공모 상세(32건)/P05_건설산업 BIM 지침.html
+92595012d498a4cc5ecf0eb041dbcb85840c566ff72fb721c5dbfd9dc9a03cd2  국비·시범사업 공모 상세(32건)/P09_지자체 건축행정 평가.html
+e0d917427fec5e02733779cefd63b3f62a6819fce911c515052c030604f6f2ea  국비·시범사업 공모 상세(32건)/P10_건축정책 공감 협의회·ALRIS.html
+8080ceefbe63a9659f38a69f5a60ebe31edb7850c44175a10126b78d9164e020  국비·시범사업 공모 상세(32건)/P13_건축HUB·생애이력관리.html
+8b726e3ff6ae25e2e073ebc67d67f7bbcb0ae0dd87bab2d6c3ca482e6417d3c0  출처 목록(엑셀·CSV)/자료 출처 목록.csv
+87db00d14ac4cea5bbbe3c95456664e2624499d851c9fbfc787c8693e6461a09  출처 목록(엑셀·CSV)/자료 출처 목록.xlsx
+87884481df5b6a7ca8b88443d29157255384c6918690dd63017633cb0b130ba0  화면 표시용 파일(지우지 마세요)/05_자료 출처 목록.html
+5176d58c3b198096ad87159dc8ef5cd43ae37b8cd1008eea880fbf661d6ffd63  화면 표시용 파일(지우지 마세요)/app.js
+f788939a6853aad29b3303b8fc2eb8e8e51c5e9500be03a7ec0f177dbca4f77b  화면 표시용 파일(지우지 마세요)/style.css
+7150c0ec5ad356453013d11affec1fbab95de0dd2dcecb043b4f1cb7f87c4ba4  화면 표시용 파일(지우지 마세요)/글꼴/Archivo-latin.woff2
+108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b  화면 표시용 파일(지우지 마세요)/글꼴/OFL_Archivo.txt
+82e9c8a4b203261f10ddba1296422d64914ff3d4b7bd8a12896d03f0f088d70a  화면 표시용 파일(지우지 마세요)/글꼴/OFL_Pretendard.txt
+50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215  화면 표시용 파일(지우지 마세요)/글꼴/OFL_RobotoMono.txt
+786d79ebfd11f9dabf909b22f903724d749233beb85dba14bc22dedcad79b1fb  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-Bold.woff2
+9f86d4ab52d193a5a23b7fa884d1406b38ffcb5a186a62872e174b47c6a53566  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-ExtraBold.woff2
+aace6e64c931010aa2f37df01479c9b57368b04959253e78debf4260087807fd  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-Regular.woff2
+39755de82d5612f26ee8b447076322a4d67c4db48785adcc6d732d44f8c26fe3  화면 표시용 파일(지우지 마세요)/글꼴/Pretendard-SemiBold.woff2
+2ed6ac9efae6d21f51b2946176a0eef79a4043d643f9ac976e66d7fc4d57803a  화면 표시용 파일(지우지 마세요)/글꼴/RobotoMono-latin.woff2
